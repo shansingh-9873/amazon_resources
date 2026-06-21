@@ -1,0 +1,2001 @@
+order_id,customer_name,courier,shipped_date,expected_delivery_date,actual_delivery_date,shipping_cost,delay_days,delivery_status
+ORD760253,Anjali Joshi,XpressBees,2026-07-29,2026-07-30,2026-07-31,0.0,1,Delayed
+ORD222588,Tanvi Malhotra,Bluedart,2026-04-19,2026-04-22,2026-04-22,0.0,0,On Time
+ORD254985,Arjun Rao,India Post,,2026-05-21,,0.0,0,Not Shipped
+ORD892514,Neha Chopra,Ekart,2026-01-29,2026-01-31,2026-02-03,0.0,3,Delayed
+ORD225151,Nisha Verma,XpressBees,,2026-02-13,,0.0,0,Not Shipped
+ORD817678,Divya Saxena,Delhivery,,2026-01-31,,0.0,0,Not Shipped
+ORD777721,Manish Iyer,XpressBees,2026-02-22,2026-02-25,2026-02-25,0.0,0,On Time
+ORD577715,Meera Singh,DTDC,2026-06-28,2026-07-01,2026-07-01,0.0,0,On Time
+ORD121535,Aarav Agarwal,Delhivery,2026-05-24,2026-05-30,,0.0,0,In Transit
+ORD747034,Riya Verma,DTDC,2026-06-24,2026-06-29,2026-06-29,0.0,0,On Time
+ORD854026,Manish Reddy,XpressBees,2026-03-14,2026-03-19,2026-03-19,0.0,0,On Time
+ORD941641,Rohan Patel,DTDC,2026-02-28,2026-03-02,2026-03-02,0.0,0,On Time
+ORD898207,Ananya Mehta,Ekart,2026-03-10,2026-03-13,,0.0,0,In Transit
+ORD110151,Neha Verma,XpressBees,2026-06-29,2026-07-05,2026-07-05,0.0,0,On Time
+ORD702022,Aditya Gupta,DTDC,2026-01-14,2026-01-15,,0.0,0,In Transit
+ORD344602,Aditya Reddy,Delhivery,2026-02-27,2026-03-05,2026-03-05,0.0,0,On Time
+ORD637531,Saurabh Chopra,Amazon Logistics,2026-01-18,2026-01-19,2026-01-19,0.0,0,On Time
+ORD714973,Rahul Joshi,Delhivery,2026-02-25,2026-03-01,2026-03-01,0.0,0,On Time
+ORD520007,Nisha Agarwal,India Post,2026-05-12,2026-05-16,2026-05-16,0.0,0,On Time
+ORD113729,Saurabh Mehta,Amazon Logistics,2026-06-11,2026-06-17,2026-06-17,0.0,0,On Time
+ORD983758,Meera Sharma,XpressBees,2026-05-05,2026-05-06,,0.0,0,Cancelled
+ORD921375,Rohan Verma,Ekart,2026-03-12,2026-03-15,2026-03-18,0.0,3,Delayed
+ORD314393,Rohan Khanna,Delhivery,2026-05-03,2026-05-07,2026-05-07,0.0,0,On Time
+ORD445623,Riya Pillai,Bluedart,2026-06-29,2026-07-02,2026-07-02,0.0,0,On Time
+ORD662089,Pooja Iyer,Amazon Logistics,,2026-02-24,,0.0,0,Not Shipped
+ORD733964,Sneha Verma,India Post,2026-06-30,2026-07-04,2026-07-04,0.0,0,On Time
+ORD151604,Divya Khanna,Delhivery,2026-04-12,2026-04-14,2026-04-14,0.0,0,On Time
+ORD789472,Meera Rao,Ekart,,2026-04-11,,0.0,0,Not Shipped
+ORD221014,Manish Khanna,Delhivery,2026-06-12,2026-06-16,,45.31,0,Cancelled
+ORD933610,Kavya Sharma,XpressBees,2026-06-16,2026-06-20,2026-06-20,0.0,0,On Time
+ORD460920,Meera Saxena,DTDC,2026-07-29,2026-07-30,,0.0,0,In Transit
+ORD355449,Vikram Iyer,DTDC,2026-04-29,2026-05-01,2026-05-01,0.0,0,On Time
+ORD125850,Rohan Pillai,Amazon Logistics,,2026-07-10,,0.0,0,Not Shipped
+ORD262062,Meera Malhotra,XpressBees,2026-05-28,2026-05-29,,0.0,0,Cancelled
+ORD546380,Harsh Kumar,DTDC,2026-02-15,2026-02-19,,0.0,0,Cancelled
+ORD500244,Divya Malhotra,Bluedart,2026-01-20,2026-01-26,,0.0,0,In Transit
+ORD310174,Kavya Iyer,Delhivery,2026-01-25,2026-01-28,2026-01-30,0.0,2,Delayed
+ORD494152,Aditya Bose,DTDC,2026-05-03,2026-05-04,,0.0,0,Cancelled
+ORD716338,Isha Kumar,DTDC,,2026-01-22,,0.0,0,Not Shipped
+ORD958991,Kabir Reddy,India Post,2026-06-05,2026-06-06,,0.0,0,In Transit
+ORD127607,Kavya Khanna,Bluedart,2026-01-06,2026-01-12,,0.0,0,Cancelled
+ORD585013,Priya Malhotra,DTDC,2026-01-05,2026-01-10,2026-01-10,0.0,0,On Time
+ORD485465,Pooja Khanna,XpressBees,2026-03-26,2026-03-31,,0.0,0,In Transit
+ORD611198,Manish Patel,Amazon Logistics,,2026-07-14,,0.0,0,Not Shipped
+ORD777554,Rohan Malhotra,DTDC,,2026-06-04,,0.0,0,Not Shipped
+ORD648794,Priya Desai,XpressBees,2026-01-06,2026-01-12,,0.0,0,Cancelled
+ORD310922,Shreya Agarwal,India Post,,2026-04-15,,0.0,0,Not Shipped
+ORD353411,Varun Bose,Amazon Logistics,2026-02-22,2026-02-27,2026-02-27,0.0,0,On Time
+ORD470475,Vikram Gupta,Delhivery,,2026-03-16,,0.0,0,Not Shipped
+ORD920375,Pooja Mehta,Delhivery,2026-04-05,2026-04-06,,0.0,0,Cancelled
+ORD465925,Gaurav Singh,Amazon Logistics,2026-05-09,2026-05-13,2026-05-13,0.0,0,On Time
+ORD785413,Ritu Mehta,XpressBees,2026-01-24,2026-01-29,2026-01-29,0.0,0,On Time
+ORD919389,Divya Malhotra,Bluedart,2026-06-20,2026-06-24,,0.0,0,Cancelled
+ORD248150,Karan Bose,India Post,2026-04-28,2026-05-01,2026-05-03,0.0,2,Delayed
+ORD966729,Riya Agarwal,XpressBees,2026-03-02,2026-03-03,2026-03-04,0.0,1,Delayed
+ORD997845,Kabir Singh,India Post,2026-07-26,2026-07-30,2026-07-30,0.0,0,On Time
+ORD848748,Manish Reddy,India Post,,2026-04-16,,0.0,0,Not Shipped
+ORD844421,Shreya Rao,Bluedart,2026-02-26,2026-03-03,2026-03-04,0.0,1,Delayed
+ORD124085,Harsh Chopra,XpressBees,2026-05-03,2026-05-08,2026-05-10,0.0,2,Delayed
+ORD476878,Manish Saxena,Ekart,2026-07-12,2026-07-16,2026-07-16,0.0,0,On Time
+ORD297990,Rahul Singh,DTDC,2026-02-18,2026-02-19,2026-02-19,0.0,0,On Time
+ORD201223,Rahul Nair,India Post,2026-02-13,2026-02-18,2026-02-18,0.0,0,On Time
+ORD669964,Akash Patel,DTDC,2026-07-20,2026-07-23,,0.0,0,Cancelled
+ORD688386,Aditya Joshi,Bluedart,2026-06-01,2026-06-07,2026-06-07,0.0,0,On Time
+ORD815894,Gaurav Rao,Bluedart,,2026-02-07,,0.0,0,Not Shipped
+ORD221183,Tanvi Reddy,Ekart,2026-07-27,2026-07-31,2026-08-02,76.66,2,Delayed
+ORD750171,Neha Bose,XpressBees,,2026-04-15,,67.75,0,Not Shipped
+ORD378297,Pooja Saxena,XpressBees,2026-06-12,2026-06-15,2026-06-15,0.0,0,On Time
+ORD608578,Vikram Chopra,Amazon Logistics,,2026-02-02,,44.18,0,Not Shipped
+ORD907400,Gaurav Nair,Amazon Logistics,2026-01-14,2026-01-19,2026-01-21,111.36,2,Delayed
+ORD451210,Rohan Rao,India Post,2026-04-26,2026-04-28,,0.0,0,In Transit
+ORD471589,Rahul Singh,Amazon Logistics,,2026-04-17,,0.0,0,Not Shipped
+ORD678443,Harsh Agarwal,XpressBees,2026-04-16,2026-04-21,,0.0,0,Cancelled
+ORD727906,Vikram Gupta,Bluedart,2026-05-18,2026-05-20,,0.0,0,Cancelled
+ORD373342,Isha Nair,XpressBees,2026-02-24,2026-02-25,,0.0,0,In Transit
+ORD981822,Ritu Joshi,DTDC,2026-05-22,2026-05-23,,0.0,0,Cancelled
+ORD766641,Gaurav Bose,Amazon Logistics,2026-03-02,2026-03-04,2026-03-04,0.0,0,On Time
+ORD831009,Sneha Sharma,India Post,2026-04-13,2026-04-17,2026-04-17,0.0,0,On Time
+ORD912382,Nisha Saxena,Delhivery,2026-04-14,2026-04-17,,0.0,0,In Transit
+ORD773429,Nisha Agarwal,DTDC,2026-05-06,2026-05-08,2026-05-11,0.0,3,Delayed
+ORD445075,Kavya Iyer,India Post,,2026-04-22,,0.0,0,Not Shipped
+ORD584391,Neha Mehta,XpressBees,2026-03-20,2026-03-23,,0.0,0,In Transit
+ORD418266,Rahul Nair,Ekart,2026-07-09,2026-07-10,,0.0,0,In Transit
+ORD855562,Varun Gupta,Delhivery,2026-05-30,2026-06-04,,0.0,0,In Transit
+ORD412226,Tanvi Gupta,XpressBees,2026-06-22,2026-06-24,2026-06-24,0.0,0,On Time
+ORD748194,Aarav Sharma,Ekart,2026-02-18,2026-02-24,2026-02-24,0.0,0,On Time
+ORD955192,Riya Sharma,DTDC,2026-06-21,2026-06-23,2026-06-23,0.0,0,On Time
+ORD256189,Riya Rao,Delhivery,,2026-03-16,,0.0,0,Not Shipped
+ORD193280,Pooja Malhotra,Amazon Logistics,2026-05-17,2026-05-23,2026-05-23,0.0,0,On Time
+ORD224215,Vikram Bose,XpressBees,2026-06-15,2026-06-18,2026-06-18,0.0,0,On Time
+ORD708969,Rahul Agarwal,Ekart,2026-06-19,2026-06-24,,144.12,0,In Transit
+ORD440615,Tanvi Joshi,Bluedart,2026-03-03,2026-03-04,2026-03-04,0.0,0,On Time
+ORD701636,Meera Rao,India Post,2026-05-04,2026-05-10,2026-05-10,0.0,0,On Time
+ORD197331,Nisha Mehta,Amazon Logistics,2026-04-19,2026-04-20,,0.0,0,Cancelled
+ORD779587,Anjali Kumar,Ekart,2026-04-02,2026-04-05,2026-04-05,0.0,0,On Time
+ORD857886,Harsh Rao,Ekart,2026-02-09,2026-02-15,2026-02-15,0.0,0,On Time
+ORD458660,Isha Nair,Delhivery,2026-03-02,2026-03-04,2026-03-04,0.0,0,On Time
+ORD307081,Rahul Verma,XpressBees,,2026-03-06,,174.74,0,Not Shipped
+ORD492052,Neha Sharma,Amazon Logistics,2026-02-09,2026-02-11,,0.0,0,Cancelled
+ORD491108,Aditya Chopra,Amazon Logistics,2026-02-12,2026-02-16,2026-02-21,0.0,5,Delayed
+ORD615551,Manish Agarwal,DTDC,2026-03-30,2026-04-03,2026-04-03,0.0,0,On Time
+ORD332881,Arjun Patel,XpressBees,,2026-04-25,,0.0,0,Not Shipped
+ORD403680,Nisha Joshi,Amazon Logistics,2026-06-26,2026-07-01,2026-07-01,0.0,0,On Time
+ORD906010,Anjali Iyer,India Post,,2026-07-21,,0.0,0,Not Shipped
+ORD706368,Ananya Rao,XpressBees,2026-03-25,2026-03-31,2026-04-02,0.0,2,Delayed
+ORD737099,Aditya Khanna,Bluedart,2026-06-14,2026-06-18,2026-06-18,0.0,0,On Time
+ORD211430,Harsh Verma,XpressBees,2026-04-20,2026-04-22,2026-04-25,0.0,3,Delayed
+ORD730888,Isha Rao,Amazon Logistics,2026-01-10,2026-01-11,2026-01-11,0.0,0,On Time
+ORD954383,Kavya Kumar,DTDC,,2026-07-05,,0.0,0,Not Shipped
+ORD486065,Sneha Pillai,India Post,2026-07-28,2026-07-31,2026-07-31,0.0,0,On Time
+ORD184858,Riya Mehta,Bluedart,2026-01-25,2026-01-31,2026-01-31,0.0,0,On Time
+ORD192295,Anjali Malhotra,DTDC,2026-07-14,2026-07-16,2026-07-16,0.0,0,On Time
+ORD265258,Pooja Nair,India Post,,2026-01-18,,0.0,0,Not Shipped
+ORD121953,Kabir Gupta,XpressBees,2026-04-04,2026-04-06,,0.0,0,Cancelled
+ORD774757,Harsh Bose,Ekart,2026-01-26,2026-01-30,2026-02-04,0.0,5,Delayed
+ORD237196,Ananya Mehta,Delhivery,2026-01-20,2026-01-23,2026-01-25,0.0,2,Delayed
+ORD440424,Siddharth Iyer,DTDC,,2026-07-12,,0.0,0,Not Shipped
+ORD823048,Saurabh Kumar,Ekart,2026-03-01,2026-03-07,2026-03-07,0.0,0,On Time
+ORD282615,Ananya Pillai,Delhivery,2026-07-23,2026-07-25,2026-07-25,0.0,0,On Time
+ORD680804,Kabir Saxena,XpressBees,,2026-01-14,,0.0,0,Not Shipped
+ORD649706,Pooja Malhotra,DTDC,,2026-03-28,,0.0,0,Not Shipped
+ORD463378,Rahul Sharma,DTDC,2026-01-24,2026-01-28,,0.0,0,Cancelled
+ORD818439,Kavya Sharma,Bluedart,2026-07-24,2026-07-29,2026-07-29,0.0,0,On Time
+ORD596395,Tanvi Sharma,Ekart,2026-06-30,2026-07-05,2026-07-05,0.0,0,On Time
+ORD482299,Isha Patel,Amazon Logistics,2026-04-05,2026-04-11,,0.0,0,In Transit
+ORD622370,Meera Singh,Amazon Logistics,,2026-04-11,,0.0,0,Not Shipped
+ORD371221,Meera Iyer,Bluedart,2026-02-13,2026-02-17,2026-02-17,0.0,0,On Time
+ORD512596,Meera Bose,Bluedart,2026-03-30,2026-03-31,2026-03-31,0.0,0,On Time
+ORD328305,Arjun Chopra,Amazon Logistics,2026-03-25,2026-03-30,2026-03-30,0.0,0,On Time
+ORD576937,Harsh Pillai,Amazon Logistics,2026-05-01,2026-05-03,2026-05-03,0.0,0,On Time
+ORD490234,Ananya Malhotra,Ekart,2026-03-19,2026-03-21,,0.0,0,In Transit
+ORD847980,Kabir Gupta,Bluedart,2026-04-11,2026-04-13,2026-04-13,0.0,0,On Time
+ORD615409,Ananya Reddy,Amazon Logistics,2026-04-14,2026-04-15,2026-04-15,0.0,0,On Time
+ORD456708,Siddharth Nair,Ekart,2026-04-13,2026-04-19,,0.0,0,In Transit
+ORD305222,Riya Nair,DTDC,2026-07-10,2026-07-13,2026-07-14,178.01,1,Delayed
+ORD329967,Siddharth Sharma,India Post,2026-05-28,2026-05-29,2026-05-29,0.0,0,On Time
+ORD961784,Saurabh Malhotra,Bluedart,2026-07-18,2026-07-24,2026-07-24,0.0,0,On Time
+ORD734169,Aditya Pillai,Bluedart,2026-02-15,2026-02-20,,0.0,0,Cancelled
+ORD236142,Vikram Sharma,Amazon Logistics,,2026-04-07,,0.0,0,Not Shipped
+ORD787894,Tanvi Desai,Ekart,2026-02-24,2026-02-28,2026-02-28,0.0,0,On Time
+ORD160713,Kabir Chopra,Ekart,2026-06-24,2026-06-29,2026-06-29,0.0,0,On Time
+ORD482179,Karan Saxena,XpressBees,2026-06-26,2026-06-27,,0.0,0,Cancelled
+ORD986368,Sneha Reddy,Bluedart,2026-03-11,2026-03-14,,0.0,0,In Transit
+ORD388548,Varun Kumar,DTDC,2026-04-21,2026-04-23,2026-04-23,0.0,0,On Time
+ORD704118,Vikram Joshi,XpressBees,2026-05-01,2026-05-06,,0.0,0,Cancelled
+ORD420768,Meera Iyer,Amazon Logistics,,2026-06-20,,0.0,0,Not Shipped
+ORD590872,Nisha Gupta,Bluedart,2026-02-15,2026-02-20,,0.0,0,In Transit
+ORD347044,Arjun Patel,Amazon Logistics,,2026-02-12,,0.0,0,Not Shipped
+ORD363175,Ritu Reddy,Bluedart,2026-02-24,2026-02-25,2026-02-25,0.0,0,On Time
+ORD651357,Kabir Mehta,XpressBees,2026-06-10,2026-06-15,2026-06-15,0.0,0,On Time
+ORD426683,Rohan Reddy,XpressBees,,2026-03-26,,0.0,0,Not Shipped
+ORD149534,Meera Kumar,Ekart,2026-06-12,2026-06-18,2026-06-18,0.0,0,On Time
+ORD375454,Sneha Iyer,DTDC,,2026-01-23,,0.0,0,Not Shipped
+ORD133907,Kavya Verma,XpressBees,2026-05-19,2026-05-20,2026-05-22,0.0,2,Delayed
+ORD921846,Sneha Reddy,DTDC,,2026-01-24,,0.0,0,Not Shipped
+ORD532915,Aarav Singh,XpressBees,2026-05-14,2026-05-15,,157.89,0,In Transit
+ORD530801,Ananya Verma,Amazon Logistics,2026-05-17,2026-05-23,,0.0,0,In Transit
+ORD705711,Riya Kumar,Ekart,2026-06-22,2026-06-26,,0.0,0,Cancelled
+ORD695847,Arjun Iyer,Amazon Logistics,2026-01-24,2026-01-25,2026-01-25,0.0,0,On Time
+ORD501954,Saurabh Kumar,Bluedart,2026-05-16,2026-05-20,2026-05-20,0.0,0,On Time
+ORD147862,Nisha Chopra,XpressBees,2026-01-17,2026-01-21,2026-01-21,0.0,0,On Time
+ORD612856,Sneha Singh,Amazon Logistics,,2026-04-18,,0.0,0,Not Shipped
+ORD779654,Priya Iyer,Amazon Logistics,,2026-04-25,,0.0,0,Not Shipped
+ORD445852,Nisha Agarwal,Bluedart,2026-07-21,2026-07-26,,99.72,0,In Transit
+ORD194073,Rahul Joshi,Amazon Logistics,2026-03-17,2026-03-21,2026-03-21,0.0,0,On Time
+ORD154167,Harsh Singh,India Post,2026-03-17,2026-03-18,2026-03-20,0.0,2,Delayed
+ORD869794,Sneha Chopra,DTDC,2026-05-01,2026-05-05,,0.0,0,In Transit
+ORD612306,Siddharth Verma,DTDC,2026-05-01,2026-05-02,2026-05-02,0.0,0,On Time
+ORD979881,Karan Agarwal,Bluedart,2026-07-23,2026-07-29,2026-07-31,0.0,2,Delayed
+ORD419385,Tanvi Verma,Amazon Logistics,2026-05-02,2026-05-07,2026-05-07,0.0,0,On Time
+ORD247600,Akash Saxena,India Post,2026-02-10,2026-02-15,,0.0,0,Cancelled
+ORD305633,Isha Pillai,Bluedart,2026-02-21,2026-02-25,2026-02-25,0.0,0,On Time
+ORD767090,Rahul Singh,Ekart,2026-03-09,2026-03-15,2026-03-15,0.0,0,On Time
+ORD734930,Harsh Saxena,XpressBees,,2026-04-24,,0.0,0,Not Shipped
+ORD443321,Siddharth Iyer,Bluedart,2026-04-23,2026-04-24,,0.0,0,Cancelled
+ORD253520,Anjali Iyer,India Post,2026-04-17,2026-04-21,2026-04-23,0.0,2,Delayed
+ORD915556,Arjun Kumar,Bluedart,2026-07-17,2026-07-21,2026-07-21,0.0,0,On Time
+ORD827213,Siddharth Malhotra,Bluedart,2026-06-04,2026-06-09,2026-06-09,0.0,0,On Time
+ORD683346,Rohan Bose,DTDC,2026-05-17,2026-05-19,,0.0,0,In Transit
+ORD373646,Anjali Pillai,DTDC,2026-05-25,2026-05-30,2026-05-30,0.0,0,On Time
+ORD609255,Nisha Sharma,DTDC,2026-01-20,2026-01-23,2026-01-23,0.0,0,On Time
+ORD881878,Divya Khanna,Bluedart,2026-05-08,2026-05-12,2026-05-12,0.0,0,On Time
+ORD835783,Riya Rao,Bluedart,2026-07-19,2026-07-20,2026-07-21,0.0,1,Delayed
+ORD435376,Vikram Bose,India Post,2026-04-16,2026-04-21,,0.0,0,Cancelled
+ORD112892,Gaurav Patel,Ekart,2026-03-04,2026-03-07,2026-03-08,0.0,1,Delayed
+ORD259382,Varun Saxena,XpressBees,2026-06-06,2026-06-10,2026-06-10,0.0,0,On Time
+ORD723952,Akash Joshi,India Post,2026-01-22,2026-01-26,,0.0,0,In Transit
+ORD397120,Varun Patel,Amazon Logistics,2026-03-11,2026-03-15,2026-03-15,0.0,0,On Time
+ORD522868,Siddharth Rao,Bluedart,2026-03-21,2026-03-24,2026-03-24,0.0,0,On Time
+ORD998746,Kavya Reddy,India Post,,2026-07-09,,0.0,0,Not Shipped
+ORD560661,Nisha Singh,Bluedart,,2026-08-01,,0.0,0,Not Shipped
+ORD630894,Pooja Reddy,XpressBees,2026-07-19,2026-07-25,2026-07-25,0.0,0,On Time
+ORD687508,Sneha Malhotra,Ekart,2026-01-22,2026-01-27,2026-01-27,0.0,0,On Time
+ORD754018,Vikram Verma,Delhivery,2026-04-27,2026-05-01,2026-05-02,0.0,1,Delayed
+ORD724086,Priya Agarwal,Bluedart,2026-05-31,2026-06-04,,0.0,0,Cancelled
+ORD289453,Saurabh Agarwal,Bluedart,2026-03-12,2026-03-16,,0.0,0,Cancelled
+ORD117007,Aarav Desai,India Post,2026-07-22,2026-07-24,2026-07-27,0.0,3,Delayed
+ORD809798,Pooja Agarwal,Amazon Logistics,2026-02-02,2026-02-03,2026-02-03,0.0,0,On Time
+ORD285695,Varun Iyer,DTDC,2026-04-16,2026-04-21,,0.0,0,Cancelled
+ORD301762,Gaurav Singh,Amazon Logistics,2026-07-13,2026-07-18,2026-07-18,0.0,0,On Time
+ORD228431,Tanvi Saxena,Bluedart,2026-03-16,2026-03-20,,0.0,0,In Transit
+ORD153922,Rahul Chopra,India Post,2026-03-30,2026-04-02,2026-04-02,0.0,0,On Time
+ORD902644,Varun Patel,India Post,2026-03-18,2026-03-24,,0.0,0,Cancelled
+ORD900230,Arjun Rao,Ekart,,2026-07-12,,0.0,0,Not Shipped
+ORD196901,Kabir Chopra,DTDC,2026-06-18,2026-06-20,,0.0,0,In Transit
+ORD274044,Harsh Desai,India Post,,2026-08-05,,0.0,0,Not Shipped
+ORD227205,Arjun Khanna,Ekart,2026-07-16,2026-07-22,2026-07-22,0.0,0,On Time
+ORD338733,Vikram Gupta,Amazon Logistics,2026-03-17,2026-03-19,,0.0,0,Cancelled
+ORD878881,Meera Joshi,India Post,,2026-04-19,,0.0,0,Not Shipped
+ORD624524,Siddharth Iyer,Amazon Logistics,2026-07-13,2026-07-15,2026-07-20,0.0,5,Delayed
+ORD705725,Akash Verma,India Post,2026-06-03,2026-06-08,,0.0,0,Cancelled
+ORD857120,Varun Joshi,Amazon Logistics,2026-04-19,2026-04-20,,0.0,0,In Transit
+ORD336621,Manish Agarwal,India Post,2026-07-03,2026-07-07,,0.0,0,In Transit
+ORD423092,Neha Khanna,Amazon Logistics,2026-01-24,2026-01-30,2026-01-30,0.0,0,On Time
+ORD438943,Shreya Sharma,Ekart,2026-07-15,2026-07-19,,0.0,0,Cancelled
+ORD394869,Aarav Malhotra,India Post,2026-04-30,2026-05-01,,0.0,0,Cancelled
+ORD732107,Tanvi Nair,Delhivery,2026-05-16,2026-05-17,,0.0,0,In Transit
+ORD125488,Ananya Rao,Delhivery,2026-05-07,2026-05-10,2026-05-11,0.0,1,Delayed
+ORD718578,Meera Gupta,Amazon Logistics,2026-06-11,2026-06-12,2026-06-12,71.6,0,On Time
+ORD225777,Priya Joshi,XpressBees,2026-07-22,2026-07-27,,0.0,0,Cancelled
+ORD870651,Sneha Saxena,XpressBees,,2026-06-11,,0.0,0,Not Shipped
+ORD943721,Anjali Patel,XpressBees,2026-07-15,2026-07-21,2026-07-21,0.0,0,On Time
+ORD598949,Isha Desai,Amazon Logistics,2026-02-20,2026-02-26,2026-02-26,0.0,0,On Time
+ORD384026,Meera Nair,XpressBees,2026-02-20,2026-02-26,,0.0,0,Cancelled
+ORD864306,Shreya Verma,DTDC,2026-03-10,2026-03-14,2026-03-14,0.0,0,On Time
+ORD919121,Aditya Gupta,India Post,2026-03-16,2026-03-17,2026-03-17,0.0,0,On Time
+ORD471197,Ritu Joshi,India Post,2026-05-18,2026-05-22,2026-05-23,0.0,1,Delayed
+ORD909294,Divya Saxena,XpressBees,2026-04-03,2026-04-08,,0.0,0,In Transit
+ORD823622,Vikram Rao,Delhivery,2026-06-12,2026-06-18,,0.0,0,In Transit
+ORD862723,Rohan Iyer,DTDC,2026-02-11,2026-02-13,2026-02-18,0.0,5,Delayed
+ORD678319,Karan Reddy,Delhivery,2026-03-25,2026-03-31,,0.0,0,Cancelled
+ORD263903,Pooja Kumar,DTDC,2026-04-11,2026-04-12,,0.0,0,Cancelled
+ORD239088,Kabir Iyer,India Post,,2026-06-01,,0.0,0,Not Shipped
+ORD963812,Aarav Verma,India Post,2026-05-18,2026-05-21,,0.0,0,Cancelled
+ORD296384,Priya Singh,DTDC,2026-06-28,2026-07-04,2026-07-07,0.0,3,Delayed
+ORD536218,Ritu Saxena,Ekart,2026-02-06,2026-02-11,2026-02-11,0.0,0,On Time
+ORD731031,Divya Joshi,XpressBees,2026-06-26,2026-06-30,2026-07-01,141.52,1,Delayed
+ORD569540,Isha Iyer,Bluedart,2026-04-27,2026-05-03,2026-05-03,0.0,0,On Time
+ORD181300,Ananya Chopra,India Post,2026-06-06,2026-06-07,2026-06-08,0.0,1,Delayed
+ORD822755,Kavya Patel,India Post,2026-06-03,2026-06-08,2026-06-08,0.0,0,On Time
+ORD846995,Arjun Verma,Delhivery,2026-01-26,2026-02-01,,0.0,0,Cancelled
+ORD188934,Varun Saxena,Ekart,2026-03-22,2026-03-25,2026-03-25,0.0,0,On Time
+ORD576102,Divya Sharma,India Post,,2026-03-25,,0.0,0,Not Shipped
+ORD868089,Isha Saxena,Bluedart,2026-05-27,2026-06-02,2026-06-02,0.0,0,On Time
+ORD375540,Tanvi Verma,India Post,2026-03-08,2026-03-10,2026-03-13,0.0,3,Delayed
+ORD284025,Rahul Kumar,DTDC,2026-01-05,2026-01-06,,0.0,0,Cancelled
+ORD182011,Ritu Desai,India Post,2026-03-07,2026-03-13,2026-03-13,0.0,0,On Time
+ORD764406,Karan Desai,XpressBees,2026-07-01,2026-07-04,,0.0,0,In Transit
+ORD354630,Priya Rao,DTDC,2026-06-26,2026-06-30,,0.0,0,Cancelled
+ORD622887,Sneha Iyer,Amazon Logistics,2026-01-23,2026-01-28,2026-01-28,61.73,0,On Time
+ORD894424,Siddharth Mehta,XpressBees,2026-06-19,2026-06-24,2026-06-24,0.0,0,On Time
+ORD983925,Vikram Chopra,Delhivery,2026-01-09,2026-01-15,2026-01-15,0.0,0,On Time
+ORD305927,Vikram Khanna,XpressBees,2026-02-04,2026-02-05,,0.0,0,Cancelled
+ORD535708,Neha Chopra,XpressBees,2026-04-04,2026-04-10,2026-04-12,0.0,2,Delayed
+ORD499731,Kabir Sharma,Amazon Logistics,2026-05-30,2026-05-31,2026-05-31,167.85,0,On Time
+ORD939014,Rohan Mehta,DTDC,2026-07-21,2026-07-27,2026-07-27,0.0,0,On Time
+ORD715357,Divya Mehta,Bluedart,2026-01-29,2026-01-31,2026-02-01,0.0,1,Delayed
+ORD534439,Pooja Malhotra,India Post,2026-07-19,2026-07-21,2026-07-23,0.0,2,Delayed
+ORD217543,Rahul Chopra,DTDC,2026-03-06,2026-03-12,,0.0,0,In Transit
+ORD814357,Aarav Saxena,Ekart,2026-04-09,2026-04-15,2026-04-15,31.87,0,On Time
+ORD197177,Akash Mehta,Bluedart,2026-07-18,2026-07-24,2026-07-24,0.0,0,On Time
+ORD949257,Shreya Rao,Ekart,2026-06-23,2026-06-28,2026-06-28,0.0,0,On Time
+ORD943468,Meera Bose,India Post,2026-04-02,2026-04-03,,0.0,0,Cancelled
+ORD388928,Aarav Pillai,DTDC,2026-05-12,2026-05-16,2026-05-17,0.0,1,Delayed
+ORD179537,Neha Malhotra,Delhivery,2026-02-28,2026-03-05,2026-03-05,0.0,0,On Time
+ORD571785,Meera Singh,XpressBees,2026-01-27,2026-02-01,,164.57,0,Cancelled
+ORD406474,Shreya Joshi,Ekart,2026-03-10,2026-03-16,2026-03-18,0.0,2,Delayed
+ORD224303,Anjali Khanna,Bluedart,2026-05-04,2026-05-09,,0.0,0,In Transit
+ORD882894,Manish Saxena,Delhivery,2026-06-29,2026-06-30,2026-06-30,0.0,0,On Time
+ORD946118,Rohan Rao,DTDC,2026-05-10,2026-05-15,2026-05-15,0.0,0,On Time
+ORD281391,Neha Joshi,Delhivery,2026-07-06,2026-07-12,2026-07-12,0.0,0,On Time
+ORD233362,Anjali Desai,Delhivery,2026-05-31,2026-06-04,2026-06-06,0.0,2,Delayed
+ORD601781,Ananya Patel,Delhivery,,2026-07-27,,0.0,0,Not Shipped
+ORD169699,Vikram Reddy,India Post,,2026-07-10,,0.0,0,Not Shipped
+ORD435316,Anjali Nair,Delhivery,2026-05-30,2026-06-05,2026-06-06,0.0,1,Delayed
+ORD157792,Saurabh Khanna,XpressBees,,2026-06-09,,0.0,0,Not Shipped
+ORD658690,Aditya Reddy,Bluedart,2026-06-24,2026-06-27,2026-06-27,0.0,0,On Time
+ORD109784,Arjun Joshi,Delhivery,2026-04-26,2026-05-02,2026-05-02,0.0,0,On Time
+ORD619992,Siddharth Patel,Delhivery,2026-05-25,2026-05-31,,0.0,0,Cancelled
+ORD813733,Riya Mehta,Bluedart,,2026-02-08,,0.0,0,Not Shipped
+ORD663022,Nisha Bose,Delhivery,2026-06-28,2026-07-01,,0.0,0,Cancelled
+ORD262202,Tanvi Rao,Ekart,2026-03-28,2026-04-02,,0.0,0,In Transit
+ORD666709,Kabir Agarwal,Amazon Logistics,2026-05-01,2026-05-06,,0.0,0,Cancelled
+ORD606743,Pooja Iyer,India Post,2026-06-30,2026-07-03,2026-07-04,0.0,1,Delayed
+ORD363537,Isha Patel,Bluedart,,2026-07-14,,0.0,0,Not Shipped
+ORD820715,Aditya Joshi,Amazon Logistics,2026-07-16,2026-07-22,2026-07-22,0.0,0,On Time
+ORD496453,Harsh Pillai,Delhivery,2026-03-14,2026-03-20,2026-03-20,0.0,0,On Time
+ORD245249,Meera Pillai,DTDC,2026-07-06,2026-07-10,2026-07-10,0.0,0,On Time
+ORD646300,Riya Mehta,India Post,2026-01-30,2026-01-31,2026-01-31,0.0,0,On Time
+ORD823895,Kabir Khanna,XpressBees,2026-04-27,2026-04-30,2026-05-02,0.0,2,Delayed
+ORD354352,Rohan Mehta,Delhivery,,2026-05-23,,73.75,0,Not Shipped
+ORD702883,Gaurav Agarwal,Bluedart,2026-04-15,2026-04-20,2026-04-20,0.0,0,On Time
+ORD125216,Vikram Nair,India Post,2026-05-27,2026-05-31,2026-06-01,0.0,1,Delayed
+ORD143267,Divya Pillai,India Post,2026-04-26,2026-04-29,2026-04-29,0.0,0,On Time
+ORD206560,Kavya Malhotra,Amazon Logistics,2026-03-05,2026-03-07,,0.0,0,Cancelled
+ORD669508,Neha Rao,Delhivery,2026-04-03,2026-04-08,,0.0,0,In Transit
+ORD419224,Karan Desai,Delhivery,2026-06-30,2026-07-04,,0.0,0,Cancelled
+ORD177572,Aarav Patel,Bluedart,2026-06-09,2026-06-13,2026-06-13,0.0,0,On Time
+ORD212180,Varun Desai,XpressBees,2026-05-19,2026-05-24,2026-05-24,0.0,0,On Time
+ORD852742,Manish Agarwal,Delhivery,2026-05-06,2026-05-10,2026-05-10,0.0,0,On Time
+ORD835663,Nisha Joshi,Amazon Logistics,2026-06-29,2026-07-01,2026-07-01,0.0,0,On Time
+ORD733136,Isha Mehta,Bluedart,2026-06-19,2026-06-21,2026-06-22,0.0,1,Delayed
+ORD843555,Tanvi Gupta,Ekart,2026-03-10,2026-03-13,2026-03-13,0.0,0,On Time
+ORD998881,Ritu Bose,India Post,2026-04-14,2026-04-17,2026-04-17,0.0,0,On Time
+ORD655372,Arjun Reddy,Bluedart,2026-06-30,2026-07-01,2026-07-06,0.0,5,Delayed
+ORD114159,Aditya Kumar,Amazon Logistics,2026-06-03,2026-06-08,2026-06-08,0.0,0,On Time
+ORD157327,Manish Iyer,India Post,,2026-01-29,,0.0,0,Not Shipped
+ORD897350,Manish Mehta,DTDC,2026-05-26,2026-06-01,2026-06-01,0.0,0,On Time
+ORD592209,Karan Malhotra,India Post,,2026-01-29,,71.77,0,Not Shipped
+ORD927687,Nisha Saxena,Ekart,2026-07-02,2026-07-05,2026-07-05,0.0,0,On Time
+ORD871242,Saurabh Iyer,Bluedart,2026-05-12,2026-05-17,2026-05-19,0.0,2,Delayed
+ORD903477,Aditya Gupta,Delhivery,2026-04-11,2026-04-12,2026-04-12,0.0,0,On Time
+ORD293807,Riya Reddy,Delhivery,2026-02-01,2026-02-03,2026-02-03,0.0,0,On Time
+ORD654447,Pooja Verma,Amazon Logistics,2026-04-02,2026-04-04,,0.0,0,In Transit
+ORD112412,Nisha Pillai,Amazon Logistics,,2026-07-30,,0.0,0,Not Shipped
+ORD919017,Siddharth Chopra,DTDC,2026-06-27,2026-06-29,2026-06-29,0.0,0,On Time
+ORD830779,Manish Agarwal,Bluedart,2026-06-29,2026-07-01,2026-07-01,0.0,0,On Time
+ORD912599,Siddharth Desai,Delhivery,2026-06-29,2026-07-01,,0.0,0,Cancelled
+ORD253708,Ananya Kumar,Bluedart,2026-03-29,2026-04-03,2026-04-03,0.0,0,On Time
+ORD446265,Riya Agarwal,Delhivery,2026-02-27,2026-03-04,2026-03-07,0.0,3,Delayed
+ORD633541,Neha Rao,Amazon Logistics,2026-01-16,2026-01-17,2026-01-19,0.0,2,Delayed
+ORD755017,Nisha Pillai,Bluedart,2026-03-05,2026-03-07,2026-03-07,0.0,0,On Time
+ORD100096,Gaurav Chopra,Delhivery,2026-01-07,2026-01-09,,0.0,0,In Transit
+ORD932045,Shreya Agarwal,India Post,2026-07-18,2026-07-20,,0.0,0,In Transit
+ORD762584,Riya Desai,XpressBees,2026-02-28,2026-03-02,,0.0,0,Cancelled
+ORD344694,Arjun Bose,Ekart,2026-04-06,2026-04-12,,57.51,0,Cancelled
+ORD973614,Rohan Patel,India Post,2026-01-20,2026-01-25,,0.0,0,Cancelled
+ORD126638,Aarav Gupta,DTDC,2026-03-04,2026-03-08,2026-03-08,0.0,0,On Time
+ORD773930,Gaurav Singh,India Post,2026-07-13,2026-07-18,2026-07-18,0.0,0,On Time
+ORD612229,Harsh Saxena,India Post,2026-06-23,2026-06-24,2026-06-24,0.0,0,On Time
+ORD625180,Divya Desai,India Post,2026-06-01,2026-06-02,2026-06-04,0.0,2,Delayed
+ORD661623,Tanvi Singh,XpressBees,2026-05-25,2026-05-26,2026-05-26,0.0,0,On Time
+ORD359896,Harsh Chopra,India Post,2026-07-12,2026-07-17,2026-07-18,0.0,1,Delayed
+ORD311219,Priya Desai,India Post,2026-01-20,2026-01-24,2026-01-24,0.0,0,On Time
+ORD988355,Shreya Pillai,DTDC,,2026-01-11,,0.0,0,Not Shipped
+ORD894236,Kavya Agarwal,XpressBees,2026-06-25,2026-06-29,,0.0,0,Cancelled
+ORD968576,Ritu Agarwal,XpressBees,2026-04-02,2026-04-08,,0.0,0,Cancelled
+ORD241725,Nisha Patel,Bluedart,2026-06-06,2026-06-10,2026-06-10,0.0,0,On Time
+ORD604140,Meera Saxena,XpressBees,,2026-03-24,,0.0,0,Not Shipped
+ORD954902,Aditya Gupta,India Post,2026-03-17,2026-03-21,,0.0,0,Cancelled
+ORD628434,Sneha Desai,Bluedart,2026-01-07,2026-01-08,2026-01-08,149.56,0,On Time
+ORD593156,Akash Verma,Bluedart,2026-05-04,2026-05-08,2026-05-08,0.0,0,On Time
+ORD446650,Pooja Agarwal,DTDC,2026-05-05,2026-05-08,2026-05-08,0.0,0,On Time
+ORD660745,Anjali Khanna,Ekart,2026-05-29,2026-06-01,,0.0,0,In Transit
+ORD210338,Aditya Malhotra,DTDC,2026-04-07,2026-04-12,2026-04-12,0.0,0,On Time
+ORD576935,Pooja Khanna,XpressBees,2026-07-26,2026-07-28,,0.0,0,Cancelled
+ORD398593,Nisha Iyer,XpressBees,2026-01-31,2026-02-05,,0.0,0,In Transit
+ORD400050,Aditya Rao,Ekart,2026-02-06,2026-02-11,2026-02-11,0.0,0,On Time
+ORD704168,Rahul Singh,India Post,2026-05-31,2026-06-03,2026-06-04,0.0,1,Delayed
+ORD616959,Isha Bose,XpressBees,2026-04-06,2026-04-12,2026-04-12,0.0,0,On Time
+ORD711212,Ananya Reddy,XpressBees,2026-04-09,2026-04-15,,0.0,0,In Transit
+ORD115775,Rahul Verma,Delhivery,,2026-05-20,,0.0,0,Not Shipped
+ORD360703,Tanvi Nair,XpressBees,2026-05-30,2026-06-04,2026-06-04,0.0,0,On Time
+ORD641604,Siddharth Sharma,Delhivery,2026-05-01,2026-05-05,,0.0,0,Cancelled
+ORD630524,Gaurav Singh,XpressBees,2026-06-23,2026-06-24,,0.0,0,In Transit
+ORD458163,Rohan Kumar,DTDC,2026-03-28,2026-04-02,2026-04-02,0.0,0,On Time
+ORD109417,Priya Malhotra,Delhivery,2026-06-02,2026-06-05,2026-06-05,0.0,0,On Time
+ORD205758,Siddharth Desai,DTDC,,2026-06-22,,0.0,0,Not Shipped
+ORD565497,Priya Iyer,Ekart,2026-06-28,2026-07-04,2026-07-07,0.0,3,Delayed
+ORD899665,Saurabh Sharma,Amazon Logistics,2026-05-20,2026-05-24,,0.0,0,Cancelled
+ORD930321,Ritu Desai,Delhivery,2026-03-05,2026-03-11,,0.0,0,In Transit
+ORD636005,Priya Saxena,Ekart,2026-07-13,2026-07-15,,0.0,0,Cancelled
+ORD946539,Riya Iyer,India Post,2026-07-19,2026-07-24,2026-07-24,0.0,0,On Time
+ORD786398,Siddharth Sharma,Amazon Logistics,2026-06-02,2026-06-03,2026-06-03,0.0,0,On Time
+ORD350772,Varun Malhotra,Delhivery,2026-05-30,2026-05-31,2026-06-05,0.0,5,Delayed
+ORD947038,Manish Gupta,Ekart,2026-04-15,2026-04-21,2026-04-21,0.0,0,On Time
+ORD977141,Neha Mehta,India Post,,2026-03-27,,0.0,0,Not Shipped
+ORD924764,Gaurav Khanna,Bluedart,2026-06-14,2026-06-19,2026-06-19,0.0,0,On Time
+ORD218020,Kavya Kumar,India Post,2026-02-05,2026-02-08,,0.0,0,Cancelled
+ORD344062,Saurabh Malhotra,Delhivery,2026-05-02,2026-05-07,2026-05-10,0.0,3,Delayed
+ORD603601,Pooja Desai,India Post,2026-05-11,2026-05-12,2026-05-12,0.0,0,On Time
+ORD694088,Meera Verma,Bluedart,2026-07-08,2026-07-13,2026-07-13,0.0,0,On Time
+ORD765282,Harsh Khanna,Bluedart,2026-03-02,2026-03-07,2026-03-10,0.0,3,Delayed
+ORD821276,Aditya Bose,XpressBees,,2026-07-27,,0.0,0,Not Shipped
+ORD632530,Nisha Patel,DTDC,2026-02-22,2026-02-27,,0.0,0,Cancelled
+ORD945586,Varun Bose,XpressBees,2026-06-12,2026-06-15,,0.0,0,In Transit
+ORD940845,Harsh Agarwal,Amazon Logistics,2026-03-19,2026-03-23,,0.0,0,Cancelled
+ORD593409,Aditya Mehta,XpressBees,2026-05-11,2026-05-12,2026-05-12,0.0,0,On Time
+ORD141290,Isha Patel,DTDC,2026-06-08,2026-06-14,2026-06-15,0.0,1,Delayed
+ORD433713,Aarav Kumar,XpressBees,2026-06-28,2026-07-01,2026-07-01,82.67,0,On Time
+ORD897008,Rohan Malhotra,Delhivery,,2026-01-24,,0.0,0,Not Shipped
+ORD645326,Rohan Khanna,Amazon Logistics,2026-06-19,2026-06-25,2026-06-26,0.0,1,Delayed
+ORD479548,Vikram Agarwal,Delhivery,2026-04-07,2026-04-11,2026-04-11,0.0,0,On Time
+ORD144083,Neha Gupta,Ekart,2026-07-03,2026-07-05,,0.0,0,In Transit
+ORD786642,Vikram Patel,DTDC,2026-05-24,2026-05-30,,0.0,0,In Transit
+ORD892569,Anjali Kumar,Amazon Logistics,2026-02-24,2026-02-26,,0.0,0,In Transit
+ORD180439,Vikram Patel,Delhivery,2026-03-24,2026-03-26,,0.0,0,Cancelled
+ORD301828,Kavya Singh,XpressBees,2026-05-23,2026-05-28,,0.0,0,In Transit
+ORD723121,Rohan Pillai,XpressBees,2026-04-16,2026-04-17,2026-04-17,0.0,0,On Time
+ORD619725,Varun Khanna,India Post,2026-07-05,2026-07-06,,0.0,0,Cancelled
+ORD669165,Kavya Saxena,Bluedart,,2026-07-06,,0.0,0,Not Shipped
+ORD508548,Harsh Agarwal,Ekart,2026-03-24,2026-03-28,2026-03-30,0.0,2,Delayed
+ORD236823,Varun Desai,XpressBees,2026-06-21,2026-06-24,2026-06-24,0.0,0,On Time
+ORD493992,Manish Singh,Ekart,2026-03-04,2026-03-08,2026-03-08,0.0,0,On Time
+ORD495958,Nisha Khanna,Bluedart,2026-02-16,2026-02-21,2026-02-22,0.0,1,Delayed
+ORD745179,Kavya Malhotra,Bluedart,2026-01-06,2026-01-11,,0.0,0,Cancelled
+ORD538399,Sneha Desai,XpressBees,2026-05-26,2026-05-28,2026-05-28,145.68,0,On Time
+ORD948910,Akash Sharma,DTDC,2026-06-11,2026-06-14,,0.0,0,Cancelled
+ORD533112,Manish Reddy,Bluedart,2026-05-13,2026-05-19,2026-05-19,0.0,0,On Time
+ORD682619,Aditya Iyer,Ekart,2026-02-18,2026-02-21,2026-02-21,0.0,0,On Time
+ORD238610,Nisha Saxena,India Post,2026-05-25,2026-05-28,2026-05-28,0.0,0,On Time
+ORD333365,Ananya Pillai,Ekart,2026-04-27,2026-04-30,,0.0,0,In Transit
+ORD715682,Pooja Joshi,DTDC,,2026-03-11,,0.0,0,Not Shipped
+ORD868040,Ananya Agarwal,Ekart,2026-01-30,2026-02-03,2026-02-03,0.0,0,On Time
+ORD684643,Tanvi Patel,Delhivery,2026-01-28,2026-02-02,,0.0,0,In Transit
+ORD579449,Neha Kumar,XpressBees,2026-02-10,2026-02-11,,0.0,0,In Transit
+ORD340919,Divya Chopra,XpressBees,,2026-05-27,,0.0,0,Not Shipped
+ORD129628,Shreya Singh,XpressBees,2026-03-29,2026-04-02,2026-04-02,0.0,0,On Time
+ORD473639,Ananya Chopra,DTDC,2026-07-10,2026-07-11,,0.0,0,In Transit
+ORD997588,Anjali Desai,DTDC,2026-04-10,2026-04-12,2026-04-17,0.0,5,Delayed
+ORD223172,Nisha Rao,India Post,2026-05-15,2026-05-21,2026-05-21,0.0,0,On Time
+ORD407643,Anjali Agarwal,Ekart,,2026-06-10,,0.0,0,Not Shipped
+ORD343212,Ananya Nair,Bluedart,2026-05-23,2026-05-27,2026-05-27,0.0,0,On Time
+ORD952829,Siddharth Reddy,Delhivery,2026-03-26,2026-03-29,2026-03-29,0.0,0,On Time
+ORD317385,Kavya Joshi,DTDC,2026-05-18,2026-05-24,2026-05-24,0.0,0,On Time
+ORD436617,Ritu Kumar,India Post,2026-04-01,2026-04-06,,0.0,0,In Transit
+ORD134124,Tanvi Saxena,Ekart,2026-07-15,2026-07-16,2026-07-16,32.37,0,On Time
+ORD495875,Manish Khanna,Delhivery,2026-02-15,2026-02-20,,0.0,0,Cancelled
+ORD566453,Kavya Verma,Delhivery,2026-06-15,2026-06-18,,0.0,0,Cancelled
+ORD246346,Saurabh Mehta,Amazon Logistics,,2026-06-04,,115.78,0,Not Shipped
+ORD271960,Siddharth Singh,DTDC,2026-06-16,2026-06-21,2026-06-21,0.0,0,On Time
+ORD595021,Siddharth Verma,XpressBees,2026-04-03,2026-04-05,,0.0,0,In Transit
+ORD402679,Rahul Mehta,DTDC,2026-04-28,2026-05-04,2026-05-04,0.0,0,On Time
+ORD682678,Arjun Verma,Bluedart,2026-06-03,2026-06-05,2026-06-05,0.0,0,On Time
+ORD132181,Akash Kumar,Amazon Logistics,2026-06-25,2026-06-28,,0.0,0,In Transit
+ORD141156,Harsh Bose,India Post,2026-04-17,2026-04-23,2026-04-23,0.0,0,On Time
+ORD297517,Karan Bose,XpressBees,2026-07-05,2026-07-08,2026-07-08,0.0,0,On Time
+ORD921866,Aarav Singh,DTDC,2026-03-18,2026-03-20,2026-03-20,0.0,0,On Time
+ORD688199,Neha Mehta,Amazon Logistics,2026-06-14,2026-06-16,2026-06-16,0.0,0,On Time
+ORD256586,Sneha Mehta,Delhivery,2026-03-26,2026-03-28,2026-03-28,0.0,0,On Time
+ORD694340,Varun Malhotra,DTDC,2026-05-02,2026-05-07,2026-05-07,0.0,0,On Time
+ORD843841,Riya Singh,India Post,2026-04-22,2026-04-23,2026-04-23,0.0,0,On Time
+ORD886950,Ritu Malhotra,Bluedart,,2026-05-03,,0.0,0,Not Shipped
+ORD501710,Meera Bose,Ekart,2026-03-31,2026-04-02,2026-04-02,0.0,0,On Time
+ORD894587,Kabir Desai,Amazon Logistics,2026-03-01,2026-03-03,,0.0,0,In Transit
+ORD225400,Tanvi Joshi,XpressBees,2026-06-17,2026-06-19,2026-06-19,0.0,0,On Time
+ORD104968,Saurabh Khanna,XpressBees,2026-03-04,2026-03-07,2026-03-09,0.0,2,Delayed
+ORD197795,Akash Khanna,Ekart,,2026-02-15,,122.25,0,Not Shipped
+ORD735797,Siddharth Agarwal,Delhivery,2026-06-16,2026-06-21,2026-06-21,0.0,0,On Time
+ORD525664,Divya Rao,DTDC,2026-07-12,2026-07-17,2026-07-17,0.0,0,On Time
+ORD548140,Shreya Mehta,Ekart,2026-04-21,2026-04-25,2026-04-25,0.0,0,On Time
+ORD959502,Aditya Singh,DTDC,2026-07-01,2026-07-05,,81.34,0,Cancelled
+ORD881761,Aarav Desai,Ekart,,2026-02-27,,0.0,0,Not Shipped
+ORD385410,Kavya Rao,XpressBees,,2026-04-20,,0.0,0,Not Shipped
+ORD572079,Varun Pillai,DTDC,2026-01-21,2026-01-27,2026-01-29,119.97,2,Delayed
+ORD671286,Shreya Rao,Ekart,2026-03-08,2026-03-09,2026-03-10,0.0,1,Delayed
+ORD313710,Divya Joshi,India Post,2026-03-16,2026-03-18,2026-03-19,0.0,1,Delayed
+ORD503462,Pooja Malhotra,Delhivery,2026-03-01,2026-03-05,2026-03-07,0.0,2,Delayed
+ORD582569,Siddharth Malhotra,Delhivery,2026-05-06,2026-05-08,2026-05-08,0.0,0,On Time
+ORD776909,Rohan Chopra,XpressBees,2026-02-09,2026-02-13,2026-02-13,0.0,0,On Time
+ORD691380,Karan Saxena,Amazon Logistics,,2026-04-05,,0.0,0,Not Shipped
+ORD941814,Meera Khanna,XpressBees,2026-06-20,2026-06-26,2026-06-26,0.0,0,On Time
+ORD365499,Anjali Mehta,XpressBees,2026-04-30,2026-05-03,2026-05-03,0.0,0,On Time
+ORD954689,Meera Reddy,Delhivery,,2026-07-11,,0.0,0,Not Shipped
+ORD623265,Aditya Saxena,Amazon Logistics,2026-01-18,2026-01-22,2026-01-22,0.0,0,On Time
+ORD314439,Kabir Nair,DTDC,2026-05-14,2026-05-16,2026-05-16,0.0,0,On Time
+ORD666413,Sneha Rao,India Post,2026-01-21,2026-01-22,2026-01-22,0.0,0,On Time
+ORD360864,Neha Sharma,Ekart,2026-01-16,2026-01-18,2026-01-18,0.0,0,On Time
+ORD729568,Kabir Sharma,Delhivery,2026-06-20,2026-06-21,,0.0,0,Cancelled
+ORD232622,Meera Pillai,DTDC,2026-01-23,2026-01-25,2026-01-25,0.0,0,On Time
+ORD487470,Priya Verma,Ekart,2026-04-02,2026-04-06,2026-04-06,0.0,0,On Time
+ORD479602,Varun Malhotra,Bluedart,2026-02-16,2026-02-18,2026-02-18,0.0,0,On Time
+ORD556827,Vikram Kumar,Bluedart,2026-06-05,2026-06-10,2026-06-10,0.0,0,On Time
+ORD962177,Sneha Patel,XpressBees,2026-06-06,2026-06-10,2026-06-11,0.0,1,Delayed
+ORD758227,Priya Gupta,DTDC,2026-05-31,2026-06-04,2026-06-04,160.11,0,On Time
+ORD439296,Varun Reddy,DTDC,2026-02-28,2026-03-06,,0.0,0,Cancelled
+ORD692680,Vikram Pillai,India Post,2026-01-24,2026-01-30,,0.0,0,Cancelled
+ORD946025,Meera Verma,DTDC,2026-06-13,2026-06-19,,0.0,0,In Transit
+ORD751864,Neha Khanna,Delhivery,2026-03-08,2026-03-14,2026-03-14,0.0,0,On Time
+ORD369601,Siddharth Rao,India Post,2026-03-20,2026-03-21,2026-03-21,0.0,0,On Time
+ORD207583,Anjali Gupta,Delhivery,2026-04-08,2026-04-11,2026-04-13,0.0,2,Delayed
+ORD403286,Siddharth Chopra,Bluedart,2026-05-01,2026-05-03,,0.0,0,Cancelled
+ORD105411,Aditya Agarwal,Ekart,2026-05-08,2026-05-09,2026-05-09,0.0,0,On Time
+ORD632990,Aarav Nair,Bluedart,2026-03-24,2026-03-28,2026-03-29,0.0,1,Delayed
+ORD750743,Nisha Saxena,India Post,2026-03-23,2026-03-29,,0.0,0,In Transit
+ORD680584,Varun Mehta,Delhivery,2026-02-26,2026-03-01,,0.0,0,Cancelled
+ORD473165,Tanvi Saxena,Delhivery,2026-04-06,2026-04-08,2026-04-08,0.0,0,On Time
+ORD417534,Kavya Singh,Ekart,2026-06-05,2026-06-11,2026-06-11,0.0,0,On Time
+ORD273889,Shreya Reddy,Amazon Logistics,,2026-07-29,,0.0,0,Not Shipped
+ORD827048,Divya Joshi,Delhivery,2026-06-02,2026-06-06,2026-06-06,0.0,0,On Time
+ORD820568,Aarav Malhotra,XpressBees,2026-06-13,2026-06-17,2026-06-17,0.0,0,On Time
+ORD665987,Harsh Nair,Ekart,2026-07-04,2026-07-10,2026-07-10,0.0,0,On Time
+ORD697750,Meera Khanna,DTDC,2026-07-27,2026-08-02,2026-08-02,0.0,0,On Time
+ORD101212,Ananya Khanna,Amazon Logistics,2026-03-30,2026-04-03,2026-04-03,0.0,0,On Time
+ORD653372,Aditya Saxena,Ekart,2026-04-12,2026-04-15,2026-04-15,0.0,0,On Time
+ORD202629,Karan Singh,XpressBees,2026-07-14,2026-07-19,2026-07-19,0.0,0,On Time
+ORD100708,Divya Joshi,DTDC,2026-06-20,2026-06-23,2026-06-24,0.0,1,Delayed
+ORD795317,Varun Desai,DTDC,2026-05-04,2026-05-05,,0.0,0,In Transit
+ORD854672,Ananya Sharma,DTDC,2026-01-28,2026-02-03,,0.0,0,Cancelled
+ORD264091,Isha Verma,India Post,2026-07-15,2026-07-18,2026-07-19,0.0,1,Delayed
+ORD718493,Tanvi Khanna,Amazon Logistics,2026-02-18,2026-02-19,,0.0,0,In Transit
+ORD559937,Tanvi Pillai,XpressBees,2026-07-31,2026-08-04,2026-08-04,0.0,0,On Time
+ORD925667,Meera Verma,XpressBees,2026-02-09,2026-02-14,2026-02-14,0.0,0,On Time
+ORD581554,Sneha Desai,DTDC,2026-01-30,2026-02-05,2026-02-05,0.0,0,On Time
+ORD257380,Kabir Iyer,Amazon Logistics,2026-04-22,2026-04-23,2026-04-23,0.0,0,On Time
+ORD416378,Nisha Gupta,XpressBees,2026-02-14,2026-02-15,2026-02-15,0.0,0,On Time
+ORD822343,Gaurav Malhotra,Bluedart,2026-03-19,2026-03-20,2026-03-20,0.0,0,On Time
+ORD921327,Akash Agarwal,Amazon Logistics,2026-03-20,2026-03-24,2026-03-24,0.0,0,On Time
+ORD120863,Riya Mehta,Ekart,2026-04-02,2026-04-04,,37.34,0,In Transit
+ORD762011,Ritu Mehta,Bluedart,2026-02-02,2026-02-04,2026-02-04,0.0,0,On Time
+ORD997555,Priya Joshi,DTDC,2026-06-21,2026-06-27,,0.0,0,Cancelled
+ORD271115,Harsh Chopra,India Post,2026-04-15,2026-04-21,,0.0,0,In Transit
+ORD357989,Priya Saxena,XpressBees,2026-02-01,2026-02-04,2026-02-05,0.0,1,Delayed
+ORD237353,Rohan Rao,Ekart,2026-06-22,2026-06-27,2026-06-27,0.0,0,On Time
+ORD315535,Sneha Reddy,Bluedart,2026-07-10,2026-07-12,2026-07-15,0.0,3,Delayed
+ORD574936,Divya Malhotra,Amazon Logistics,2026-04-10,2026-04-12,,0.0,0,In Transit
+ORD396841,Isha Agarwal,Delhivery,2026-03-09,2026-03-11,2026-03-11,0.0,0,On Time
+ORD849584,Divya Khanna,Amazon Logistics,2026-01-09,2026-01-11,,0.0,0,Cancelled
+ORD782139,Sneha Agarwal,DTDC,2026-07-20,2026-07-26,,0.0,0,Cancelled
+ORD162399,Saurabh Chopra,Ekart,2026-02-06,2026-02-12,,0.0,0,Cancelled
+ORD126468,Shreya Iyer,Bluedart,,2026-04-10,,0.0,0,Not Shipped
+ORD892442,Tanvi Iyer,India Post,2026-04-10,2026-04-14,2026-04-14,0.0,0,On Time
+ORD935297,Kavya Verma,India Post,2026-07-03,2026-07-08,2026-07-08,0.0,0,On Time
+ORD294513,Pooja Chopra,India Post,2026-06-22,2026-06-25,2026-06-26,0.0,1,Delayed
+ORD528626,Isha Agarwal,XpressBees,2026-07-26,2026-08-01,2026-08-01,0.0,0,On Time
+ORD909525,Divya Kumar,India Post,2026-06-14,2026-06-16,2026-06-16,0.0,0,On Time
+ORD494420,Saurabh Malhotra,Ekart,,2026-01-16,,0.0,0,Not Shipped
+ORD165035,Priya Rao,Bluedart,2026-05-28,2026-06-03,,0.0,0,In Transit
+ORD352714,Harsh Rao,India Post,2026-06-25,2026-06-26,2026-06-26,0.0,0,On Time
+ORD615780,Vikram Verma,Bluedart,,2026-05-13,,80.06,0,Not Shipped
+ORD670147,Gaurav Kumar,Bluedart,2026-06-15,2026-06-21,,0.0,0,In Transit
+ORD756238,Divya Agarwal,India Post,2026-05-01,2026-05-06,,0.0,0,Cancelled
+ORD914027,Saurabh Joshi,India Post,2026-03-23,2026-03-25,2026-03-25,0.0,0,On Time
+ORD155274,Aditya Joshi,Delhivery,2026-05-30,2026-06-01,,0.0,0,In Transit
+ORD972292,Isha Kumar,India Post,2026-03-31,2026-04-02,,0.0,0,In Transit
+ORD266713,Rohan Agarwal,XpressBees,2026-06-01,2026-06-04,,0.0,0,In Transit
+ORD633645,Neha Mehta,DTDC,2026-06-14,2026-06-19,2026-06-21,0.0,2,Delayed
+ORD210522,Shreya Pillai,Amazon Logistics,2026-05-14,2026-05-17,,0.0,0,Cancelled
+ORD593558,Gaurav Agarwal,Delhivery,2026-01-29,2026-02-02,,0.0,0,Cancelled
+ORD871979,Riya Rao,XpressBees,2026-01-06,2026-01-07,,0.0,0,In Transit
+ORD502355,Rahul Mehta,Bluedart,2026-05-26,2026-06-01,2026-06-02,0.0,1,Delayed
+ORD555686,Arjun Joshi,XpressBees,2026-05-16,2026-05-17,2026-05-19,0.0,2,Delayed
+ORD277602,Pooja Reddy,XpressBees,,2026-04-11,,0.0,0,Not Shipped
+ORD704092,Anjali Saxena,XpressBees,2026-07-04,2026-07-06,2026-07-06,0.0,0,On Time
+ORD555826,Varun Malhotra,Bluedart,,2026-05-20,,0.0,0,Not Shipped
+ORD998243,Arjun Khanna,Bluedart,2026-06-29,2026-07-02,2026-07-02,0.0,0,On Time
+ORD499747,Akash Patel,India Post,2026-04-28,2026-04-30,2026-04-30,0.0,0,On Time
+ORD302930,Rahul Bose,Delhivery,2026-06-04,2026-06-10,,37.59,0,Cancelled
+ORD149252,Manish Desai,XpressBees,2026-01-13,2026-01-18,,0.0,0,Cancelled
+ORD573846,Shreya Malhotra,Bluedart,2026-05-08,2026-05-10,2026-05-10,0.0,0,On Time
+ORD850980,Arjun Mehta,Delhivery,,2026-07-04,,0.0,0,Not Shipped
+ORD159789,Divya Malhotra,DTDC,2026-04-22,2026-04-27,2026-04-27,0.0,0,On Time
+ORD147968,Rahul Desai,Ekart,,2026-04-18,,0.0,0,Not Shipped
+ORD440398,Kabir Pillai,DTDC,2026-01-25,2026-01-31,2026-01-31,0.0,0,On Time
+ORD667109,Nisha Malhotra,India Post,2026-03-01,2026-03-03,,0.0,0,In Transit
+ORD233755,Riya Desai,Amazon Logistics,2026-04-12,2026-04-17,2026-04-17,0.0,0,On Time
+ORD862126,Rohan Kumar,Delhivery,,2026-04-22,,0.0,0,Not Shipped
+ORD820223,Ritu Agarwal,XpressBees,2026-02-03,2026-02-07,2026-02-07,0.0,0,On Time
+ORD857764,Pooja Joshi,Bluedart,2026-03-04,2026-03-05,2026-03-05,0.0,0,On Time
+ORD729294,Aarav Rao,Ekart,2026-07-14,2026-07-17,2026-07-17,61.38,0,On Time
+ORD604795,Riya Bose,Delhivery,,2026-02-25,,0.0,0,Not Shipped
+ORD420064,Ritu Patel,India Post,2026-03-07,2026-03-09,2026-03-09,0.0,0,On Time
+ORD764569,Varun Mehta,Delhivery,2026-06-28,2026-07-04,2026-07-04,0.0,0,On Time
+ORD807346,Priya Patel,Bluedart,2026-04-24,2026-04-30,,0.0,0,Cancelled
+ORD842096,Gaurav Rao,India Post,2026-02-07,2026-02-09,2026-02-11,0.0,2,Delayed
+ORD910377,Sneha Rao,Bluedart,2026-03-30,2026-04-02,2026-04-02,0.0,0,On Time
+ORD475421,Aarav Verma,DTDC,2026-07-08,2026-07-12,,0.0,0,Cancelled
+ORD813258,Vikram Khanna,Delhivery,2026-03-22,2026-03-28,2026-03-28,0.0,0,On Time
+ORD905203,Divya Pillai,India Post,2026-05-19,2026-05-22,,0.0,0,Cancelled
+ORD812889,Akash Sharma,India Post,2026-07-25,2026-07-31,2026-08-05,0.0,5,Delayed
+ORD364902,Karan Nair,DTDC,2026-05-08,2026-05-13,2026-05-15,0.0,2,Delayed
+ORD552580,Vikram Saxena,Ekart,2026-06-05,2026-06-07,2026-06-07,0.0,0,On Time
+ORD102359,Aarav Mehta,Ekart,2026-03-16,2026-03-17,2026-03-17,0.0,0,On Time
+ORD305067,Anjali Joshi,DTDC,2026-07-05,2026-07-11,2026-07-11,0.0,0,On Time
+ORD647923,Anjali Malhotra,XpressBees,2026-06-30,2026-07-03,,47.34,0,In Transit
+ORD249633,Akash Reddy,Delhivery,2026-01-05,2026-01-09,2026-01-09,0.0,0,On Time
+ORD516814,Anjali Saxena,Ekart,,2026-03-09,,0.0,0,Not Shipped
+ORD210889,Karan Bose,India Post,2026-06-01,2026-06-02,2026-06-02,0.0,0,On Time
+ORD828300,Isha Desai,India Post,2026-04-12,2026-04-18,2026-04-18,0.0,0,On Time
+ORD971948,Nisha Malhotra,Ekart,2026-03-12,2026-03-15,,0.0,0,In Transit
+ORD788770,Tanvi Joshi,Amazon Logistics,2026-02-20,2026-02-22,2026-02-22,0.0,0,On Time
+ORD244185,Karan Kumar,Ekart,2026-06-04,2026-06-10,2026-06-10,0.0,0,On Time
+ORD783488,Siddharth Kumar,XpressBees,2026-05-04,2026-05-05,,0.0,0,Cancelled
+ORD983577,Aditya Patel,DTDC,2026-04-14,2026-04-15,2026-04-18,0.0,3,Delayed
+ORD281111,Tanvi Singh,Delhivery,2026-03-20,2026-03-23,2026-03-25,0.0,2,Delayed
+ORD361062,Rahul Desai,Bluedart,2026-04-02,2026-04-08,,0.0,0,In Transit
+ORD191565,Tanvi Patel,Amazon Logistics,2026-03-25,2026-03-30,2026-04-01,0.0,2,Delayed
+ORD669460,Manish Singh,DTDC,,2026-05-18,,0.0,0,Not Shipped
+ORD644807,Arjun Bose,DTDC,2026-06-24,2026-06-29,,193.99,0,Cancelled
+ORD839056,Vikram Singh,India Post,2026-06-07,2026-06-09,,0.0,0,Cancelled
+ORD833865,Vikram Singh,India Post,2026-04-27,2026-05-02,2026-05-02,0.0,0,On Time
+ORD169718,Akash Desai,Ekart,,2026-07-10,,0.0,0,Not Shipped
+ORD422766,Varun Singh,Delhivery,2026-04-16,2026-04-20,2026-04-25,0.0,5,Delayed
+ORD581249,Arjun Mehta,Amazon Logistics,2026-02-08,2026-02-13,2026-02-15,0.0,2,Delayed
+ORD650744,Neha Reddy,India Post,,2026-01-20,,0.0,0,Not Shipped
+ORD407314,Kabir Sharma,Delhivery,2026-07-21,2026-07-24,2026-07-25,0.0,1,Delayed
+ORD566379,Harsh Chopra,XpressBees,,2026-05-27,,0.0,0,Not Shipped
+ORD314074,Ritu Kumar,DTDC,2026-07-17,2026-07-20,2026-07-20,0.0,0,On Time
+ORD603735,Sneha Singh,Delhivery,,2026-07-15,,0.0,0,Not Shipped
+ORD449472,Riya Saxena,Delhivery,2026-01-12,2026-01-13,2026-01-14,0.0,1,Delayed
+ORD180716,Manish Saxena,Ekart,2026-06-03,2026-06-08,,0.0,0,In Transit
+ORD714705,Isha Patel,Delhivery,,2026-05-05,,0.0,0,Not Shipped
+ORD362836,Kavya Mehta,Amazon Logistics,,2026-06-24,,0.0,0,Not Shipped
+ORD469763,Anjali Saxena,Amazon Logistics,2026-03-01,2026-03-05,2026-03-05,0.0,0,On Time
+ORD121734,Siddharth Joshi,DTDC,2026-02-10,2026-02-16,,0.0,0,In Transit
+ORD211596,Nisha Singh,Delhivery,2026-07-16,2026-07-20,,173.86,0,Cancelled
+ORD513160,Pooja Sharma,Delhivery,2026-04-24,2026-04-26,2026-04-26,0.0,0,On Time
+ORD217789,Isha Gupta,Ekart,,2026-05-15,,0.0,0,Not Shipped
+ORD377451,Ritu Bose,XpressBees,2026-06-02,2026-06-04,2026-06-04,0.0,0,On Time
+ORD762647,Nisha Verma,XpressBees,,2026-04-04,,0.0,0,Not Shipped
+ORD336741,Harsh Patel,XpressBees,,2026-03-20,,0.0,0,Not Shipped
+ORD951304,Riya Malhotra,DTDC,2026-03-24,2026-03-28,2026-03-29,0.0,1,Delayed
+ORD500823,Neha Agarwal,Amazon Logistics,2026-07-08,2026-07-11,2026-07-11,0.0,0,On Time
+ORD794351,Harsh Nair,India Post,2026-02-16,2026-02-21,2026-02-21,0.0,0,On Time
+ORD292237,Priya Patel,India Post,2026-03-22,2026-03-26,2026-03-27,47.58,1,Delayed
+ORD990682,Rahul Nair,India Post,2026-04-21,2026-04-26,,0.0,0,In Transit
+ORD702684,Siddharth Nair,India Post,2026-05-27,2026-05-31,2026-05-31,0.0,0,On Time
+ORD897044,Harsh Rao,Delhivery,2026-04-26,2026-04-29,2026-04-29,0.0,0,On Time
+ORD490262,Saurabh Iyer,XpressBees,2026-06-07,2026-06-10,,0.0,0,In Transit
+ORD177101,Riya Nair,DTDC,,2026-02-14,,0.0,0,Not Shipped
+ORD626735,Saurabh Bose,Amazon Logistics,2026-06-15,2026-06-20,2026-06-22,0.0,2,Delayed
+ORD428770,Karan Reddy,Bluedart,2026-06-27,2026-07-03,,0.0,0,Cancelled
+ORD522286,Harsh Khanna,Delhivery,2026-03-26,2026-03-31,,0.0,0,In Transit
+ORD943465,Pooja Verma,Delhivery,2026-07-02,2026-07-06,,0.0,0,In Transit
+ORD463179,Ananya Bose,DTDC,2026-07-26,2026-07-27,,0.0,0,Cancelled
+ORD729718,Harsh Bose,India Post,2026-06-09,2026-06-15,2026-06-17,0.0,2,Delayed
+ORD832871,Arjun Iyer,Bluedart,2026-07-06,2026-07-09,,0.0,0,In Transit
+ORD308149,Sneha Mehta,Amazon Logistics,,2026-02-03,,0.0,0,Not Shipped
+ORD312005,Kavya Mehta,Bluedart,2026-07-09,2026-07-15,2026-07-15,0.0,0,On Time
+ORD795951,Shreya Desai,India Post,2026-06-10,2026-06-16,2026-06-16,0.0,0,On Time
+ORD766617,Divya Malhotra,India Post,2026-02-14,2026-02-18,,190.46,0,Cancelled
+ORD385822,Tanvi Singh,Bluedart,2026-04-19,2026-04-22,2026-04-22,159.6,0,On Time
+ORD858068,Akash Nair,Delhivery,2026-05-21,2026-05-23,2026-05-23,0.0,0,On Time
+ORD104270,Varun Bose,DTDC,2026-06-03,2026-06-06,2026-06-06,0.0,0,On Time
+ORD532794,Ananya Reddy,Ekart,2026-03-26,2026-04-01,,0.0,0,Cancelled
+ORD462351,Varun Kumar,Delhivery,2026-03-10,2026-03-12,2026-03-12,0.0,0,On Time
+ORD629063,Nisha Khanna,Bluedart,2026-05-24,2026-05-28,2026-05-28,0.0,0,On Time
+ORD972798,Nisha Patel,XpressBees,2026-04-09,2026-04-10,2026-04-10,0.0,0,On Time
+ORD228046,Saurabh Chopra,Delhivery,2026-03-11,2026-03-16,2026-03-16,0.0,0,On Time
+ORD538960,Aarav Patel,DTDC,2026-01-30,2026-01-31,2026-01-31,0.0,0,On Time
+ORD850061,Divya Gupta,India Post,2026-04-27,2026-04-30,2026-04-30,0.0,0,On Time
+ORD493706,Priya Singh,Bluedart,2026-07-05,2026-07-06,2026-07-06,60.42,0,On Time
+ORD785689,Tanvi Agarwal,XpressBees,,2026-02-15,,0.0,0,Not Shipped
+ORD220887,Meera Verma,XpressBees,2026-07-09,2026-07-14,,0.0,0,In Transit
+ORD753354,Ananya Iyer,Bluedart,2026-06-06,2026-06-07,2026-06-07,0.0,0,On Time
+ORD962260,Riya Saxena,Amazon Logistics,2026-01-20,2026-01-23,,0.0,0,Cancelled
+ORD491555,Ananya Bose,India Post,,2026-07-06,,0.0,0,Not Shipped
+ORD964904,Priya Mehta,Amazon Logistics,2026-03-27,2026-04-01,2026-04-01,0.0,0,On Time
+ORD105481,Arjun Joshi,XpressBees,2026-07-22,2026-07-25,,0.0,0,In Transit
+ORD709977,Gaurav Khanna,DTDC,2026-07-19,2026-07-20,2026-07-21,0.0,1,Delayed
+ORD999962,Sneha Kumar,Bluedart,2026-07-09,2026-07-11,,78.78,0,Cancelled
+ORD737809,Pooja Desai,Ekart,,2026-03-24,,0.0,0,Not Shipped
+ORD285501,Vikram Saxena,Delhivery,2026-01-19,2026-01-25,,0.0,0,Cancelled
+ORD899586,Siddharth Desai,Bluedart,2026-02-17,2026-02-18,2026-02-18,0.0,0,On Time
+ORD770932,Riya Rao,Bluedart,2026-03-21,2026-03-25,2026-03-25,0.0,0,On Time
+ORD477881,Aditya Desai,DTDC,2026-05-26,2026-05-31,2026-06-01,0.0,1,Delayed
+ORD551062,Kabir Saxena,India Post,2026-04-20,2026-04-25,2026-04-25,0.0,0,On Time
+ORD500141,Siddharth Pillai,India Post,2026-06-07,2026-06-11,2026-06-11,0.0,0,On Time
+ORD529830,Harsh Saxena,DTDC,,2026-06-24,,0.0,0,Not Shipped
+ORD303440,Meera Gupta,Delhivery,,2026-03-24,,0.0,0,Not Shipped
+ORD357667,Siddharth Reddy,Bluedart,2026-02-24,2026-02-25,2026-02-25,0.0,0,On Time
+ORD619401,Pooja Nair,Amazon Logistics,2026-03-21,2026-03-26,2026-03-31,173.17,5,Delayed
+ORD718249,Siddharth Gupta,Ekart,2026-04-28,2026-05-01,2026-05-01,0.0,0,On Time
+ORD403959,Meera Kumar,Bluedart,2026-05-24,2026-05-30,2026-05-30,0.0,0,On Time
+ORD429158,Karan Khanna,XpressBees,2026-07-03,2026-07-04,2026-07-04,0.0,0,On Time
+ORD824692,Arjun Verma,Ekart,2026-07-15,2026-07-16,2026-07-16,0.0,0,On Time
+ORD748840,Manish Saxena,DTDC,2026-04-19,2026-04-25,,0.0,0,Cancelled
+ORD515831,Gaurav Verma,Bluedart,2026-02-07,2026-02-09,2026-02-09,0.0,0,On Time
+ORD398810,Shreya Nair,Amazon Logistics,2026-02-21,2026-02-25,2026-02-27,0.0,2,Delayed
+ORD209044,Harsh Khanna,Amazon Logistics,2026-06-15,2026-06-17,2026-06-17,52.08,0,On Time
+ORD738440,Priya Desai,Ekart,2026-01-11,2026-01-15,2026-01-17,107.62,2,Delayed
+ORD660046,Neha Verma,Ekart,,2026-05-23,,0.0,0,Not Shipped
+ORD603692,Manish Verma,India Post,2026-06-25,2026-06-30,2026-06-30,0.0,0,On Time
+ORD921110,Kabir Kumar,XpressBees,2026-06-11,2026-06-14,2026-06-14,0.0,0,On Time
+ORD177797,Rahul Khanna,XpressBees,2026-01-25,2026-01-26,2026-01-26,0.0,0,On Time
+ORD169778,Rahul Iyer,XpressBees,2026-05-25,2026-05-27,2026-05-27,0.0,0,On Time
+ORD226116,Varun Rao,India Post,2026-07-15,2026-07-16,2026-07-18,0.0,2,Delayed
+ORD696678,Akash Nair,Amazon Logistics,2026-03-30,2026-04-02,,0.0,0,In Transit
+ORD562229,Harsh Patel,Ekart,2026-02-22,2026-02-26,2026-02-26,0.0,0,On Time
+ORD600935,Meera Gupta,Ekart,2026-06-15,2026-06-19,2026-06-20,0.0,1,Delayed
+ORD798010,Ananya Reddy,India Post,,2026-07-22,,0.0,0,Not Shipped
+ORD773800,Ritu Mehta,Ekart,2026-04-28,2026-04-29,2026-04-30,0.0,1,Delayed
+ORD192915,Nisha Desai,DTDC,2026-05-11,2026-05-16,2026-05-16,0.0,0,On Time
+ORD102074,Nisha Desai,Delhivery,2026-03-22,2026-03-24,2026-03-24,0.0,0,On Time
+ORD413456,Anjali Reddy,Ekart,2026-02-26,2026-03-01,2026-03-01,0.0,0,On Time
+ORD945767,Kabir Gupta,XpressBees,2026-05-31,2026-06-05,2026-06-05,0.0,0,On Time
+ORD873905,Akash Desai,Amazon Logistics,2026-07-20,2026-07-21,2026-07-21,0.0,0,On Time
+ORD965375,Priya Saxena,Bluedart,2026-04-03,2026-04-04,2026-04-04,0.0,0,On Time
+ORD534371,Arjun Bose,XpressBees,2026-02-17,2026-02-18,,0.0,0,Cancelled
+ORD228168,Tanvi Rao,Bluedart,2026-04-23,2026-04-24,2026-04-24,0.0,0,On Time
+ORD194674,Varun Rao,Bluedart,2026-02-16,2026-02-21,,0.0,0,In Transit
+ORD447048,Vikram Rao,Amazon Logistics,2026-07-31,2026-08-02,2026-08-02,0.0,0,On Time
+ORD475991,Tanvi Reddy,Ekart,2026-04-21,2026-04-25,,119.49,0,In Transit
+ORD243358,Sneha Sharma,Ekart,2026-04-26,2026-04-28,2026-04-28,0.0,0,On Time
+ORD680771,Karan Reddy,India Post,2026-06-03,2026-06-08,,0.0,0,In Transit
+ORD615455,Arjun Kumar,Delhivery,2026-06-30,2026-07-05,2026-07-05,0.0,0,On Time
+ORD157954,Shreya Rao,Delhivery,2026-01-10,2026-01-16,,0.0,0,In Transit
+ORD219193,Ananya Mehta,India Post,2026-01-09,2026-01-11,,0.0,0,Cancelled
+ORD934950,Harsh Verma,Ekart,,2026-06-24,,0.0,0,Not Shipped
+ORD180623,Priya Singh,India Post,,2026-08-03,,0.0,0,Not Shipped
+ORD377106,Harsh Nair,Bluedart,2026-04-18,2026-04-22,,0.0,0,In Transit
+ORD162167,Priya Mehta,Bluedart,,2026-05-19,,0.0,0,Not Shipped
+ORD440808,Riya Agarwal,DTDC,2026-06-29,2026-07-03,2026-07-03,0.0,0,On Time
+ORD639003,Riya Joshi,Amazon Logistics,2026-05-08,2026-05-14,2026-05-14,0.0,0,On Time
+ORD487115,Akash Khanna,Ekart,2026-05-08,2026-05-11,2026-05-12,0.0,1,Delayed
+ORD702865,Rohan Bose,Bluedart,2026-01-05,2026-01-09,2026-01-09,0.0,0,On Time
+ORD521173,Siddharth Bose,Bluedart,2026-06-13,2026-06-17,2026-06-17,0.0,0,On Time
+ORD599173,Isha Singh,DTDC,2026-05-07,2026-05-09,,0.0,0,Cancelled
+ORD449727,Aditya Joshi,XpressBees,2026-02-24,2026-03-01,,0.0,0,In Transit
+ORD614333,Akash Verma,DTDC,,2026-03-27,,0.0,0,Not Shipped
+ORD574254,Saurabh Pillai,XpressBees,2026-04-07,2026-04-10,,0.0,0,In Transit
+ORD647066,Kavya Pillai,Bluedart,2026-03-08,2026-03-09,2026-03-09,0.0,0,On Time
+ORD656854,Kavya Saxena,DTDC,2026-07-27,2026-07-29,2026-07-29,0.0,0,On Time
+ORD351908,Rahul Reddy,India Post,2026-06-12,2026-06-14,2026-06-14,0.0,0,On Time
+ORD483146,Shreya Rao,Ekart,2026-06-13,2026-06-18,2026-06-18,0.0,0,On Time
+ORD636107,Pooja Patel,India Post,2026-05-23,2026-05-27,2026-05-27,0.0,0,On Time
+ORD487084,Nisha Malhotra,India Post,2026-03-18,2026-03-20,2026-03-20,0.0,0,On Time
+ORD311557,Vikram Agarwal,Bluedart,,2026-04-30,,0.0,0,Not Shipped
+ORD105706,Manish Verma,DTDC,2026-07-22,2026-07-26,,0.0,0,Cancelled
+ORD411271,Isha Iyer,India Post,,2026-02-18,,0.0,0,Not Shipped
+ORD669054,Rohan Agarwal,Amazon Logistics,2026-05-19,2026-05-25,,0.0,0,Cancelled
+ORD713297,Sneha Agarwal,XpressBees,,2026-04-27,,0.0,0,Not Shipped
+ORD240789,Arjun Khanna,India Post,2026-05-18,2026-05-22,,0.0,0,Cancelled
+ORD707722,Rahul Mehta,Bluedart,2026-01-18,2026-01-22,2026-01-22,0.0,0,On Time
+ORD980722,Tanvi Saxena,India Post,,2026-06-18,,0.0,0,Not Shipped
+ORD586516,Arjun Pillai,XpressBees,,2026-07-30,,0.0,0,Not Shipped
+ORD847678,Priya Mehta,Amazon Logistics,2026-04-28,2026-05-04,,0.0,0,In Transit
+ORD359178,Harsh Sharma,Delhivery,2026-06-03,2026-06-05,2026-06-07,0.0,2,Delayed
+ORD973358,Saurabh Khanna,XpressBees,2026-01-11,2026-01-13,2026-01-13,0.0,0,On Time
+ORD483450,Riya Agarwal,Ekart,2026-05-28,2026-06-01,,0.0,0,In Transit
+ORD516869,Harsh Verma,DTDC,2026-03-18,2026-03-20,2026-03-20,0.0,0,On Time
+ORD988938,Tanvi Rao,Ekart,2026-06-18,2026-06-23,2026-06-24,0.0,1,Delayed
+ORD463697,Ritu Joshi,DTDC,,2026-03-12,,0.0,0,Not Shipped
+ORD329761,Karan Malhotra,Bluedart,2026-03-08,2026-03-13,2026-03-13,0.0,0,On Time
+ORD624819,Anjali Rao,XpressBees,2026-02-12,2026-02-14,,0.0,0,Cancelled
+ORD377488,Priya Sharma,Bluedart,2026-06-19,2026-06-22,2026-06-24,0.0,2,Delayed
+ORD937806,Kavya Reddy,Amazon Logistics,2026-01-05,2026-01-10,2026-01-11,0.0,1,Delayed
+ORD324488,Anjali Sharma,XpressBees,,2026-04-04,,0.0,0,Not Shipped
+ORD795096,Rahul Verma,Delhivery,2026-06-10,2026-06-14,2026-06-14,0.0,0,On Time
+ORD982642,Pooja Khanna,Amazon Logistics,2026-07-11,2026-07-15,,94.07,0,Cancelled
+ORD453566,Kabir Gupta,Delhivery,2026-06-04,2026-06-10,2026-06-10,0.0,0,On Time
+ORD385925,Kavya Chopra,India Post,2026-06-22,2026-06-26,2026-06-27,0.0,1,Delayed
+ORD685222,Anjali Singh,Delhivery,,2026-02-12,,0.0,0,Not Shipped
+ORD501453,Aarav Singh,Delhivery,2026-04-22,2026-04-23,2026-04-23,0.0,0,On Time
+ORD885063,Kabir Mehta,Amazon Logistics,2026-02-13,2026-02-17,2026-02-17,0.0,0,On Time
+ORD857155,Anjali Bose,Delhivery,2026-01-19,2026-01-25,2026-01-26,0.0,1,Delayed
+ORD657196,Pooja Saxena,XpressBees,2026-05-04,2026-05-10,2026-05-10,0.0,0,On Time
+ORD145672,Divya Bose,Delhivery,2026-01-18,2026-01-22,2026-01-22,0.0,0,On Time
+ORD155337,Isha Iyer,DTDC,,2026-05-19,,0.0,0,Not Shipped
+ORD726292,Nisha Patel,DTDC,,2026-05-15,,131.78,0,Not Shipped
+ORD679215,Ritu Khanna,Amazon Logistics,2026-04-30,2026-05-05,2026-05-05,0.0,0,On Time
+ORD837180,Akash Joshi,India Post,2026-05-16,2026-05-17,2026-05-17,91.38,0,On Time
+ORD173716,Nisha Mehta,Bluedart,2026-06-01,2026-06-06,,0.0,0,In Transit
+ORD372594,Neha Desai,Delhivery,,2026-07-08,,0.0,0,Not Shipped
+ORD295017,Rohan Desai,XpressBees,2026-07-07,2026-07-10,2026-07-10,0.0,0,On Time
+ORD246740,Siddharth Mehta,India Post,2026-03-07,2026-03-11,,44.04,0,In Transit
+ORD463571,Manish Rao,Amazon Logistics,2026-01-18,2026-01-24,2026-01-24,0.0,0,On Time
+ORD707863,Harsh Verma,India Post,2026-04-14,2026-04-15,,0.0,0,In Transit
+ORD691690,Karan Pillai,India Post,2026-04-15,2026-04-16,2026-04-16,0.0,0,On Time
+ORD259814,Arjun Chopra,India Post,,2026-03-14,,0.0,0,Not Shipped
+ORD437546,Meera Iyer,Ekart,2026-03-13,2026-03-16,,0.0,0,Cancelled
+ORD818894,Ritu Saxena,Bluedart,,2026-02-23,,0.0,0,Not Shipped
+ORD877236,Neha Agarwal,Amazon Logistics,2026-02-02,2026-02-05,,0.0,0,Cancelled
+ORD952595,Manish Iyer,Ekart,2026-07-14,2026-07-15,2026-07-15,0.0,0,On Time
+ORD387199,Meera Saxena,India Post,2026-06-07,2026-06-08,2026-06-08,0.0,0,On Time
+ORD253672,Kabir Desai,Bluedart,2026-01-20,2026-01-23,2026-01-23,0.0,0,On Time
+ORD641082,Aditya Singh,Bluedart,2026-01-26,2026-01-29,,0.0,0,In Transit
+ORD468045,Aditya Sharma,India Post,2026-02-03,2026-02-06,2026-02-06,0.0,0,On Time
+ORD527967,Riya Iyer,Amazon Logistics,2026-06-23,2026-06-24,,0.0,0,Cancelled
+ORD429546,Saurabh Joshi,India Post,2026-07-19,2026-07-25,,154.62,0,Cancelled
+ORD627209,Aditya Patel,XpressBees,,2026-01-20,,0.0,0,Not Shipped
+ORD451199,Anjali Nair,DTDC,2026-07-16,2026-07-18,2026-07-19,0.0,1,Delayed
+ORD904098,Kabir Saxena,Ekart,2026-07-20,2026-07-21,,0.0,0,Cancelled
+ORD960531,Varun Chopra,XpressBees,2026-04-30,2026-05-02,2026-05-03,0.0,1,Delayed
+ORD614796,Isha Bose,XpressBees,2026-03-21,2026-03-25,,0.0,0,Cancelled
+ORD241180,Manish Joshi,Amazon Logistics,2026-06-21,2026-06-27,2026-06-27,0.0,0,On Time
+ORD146688,Aditya Reddy,Bluedart,,2026-08-02,,0.0,0,Not Shipped
+ORD124031,Saurabh Malhotra,Bluedart,2026-06-28,2026-06-30,,0.0,0,Cancelled
+ORD835916,Varun Khanna,DTDC,2026-02-16,2026-02-19,2026-02-19,0.0,0,On Time
+ORD357268,Rahul Pillai,Delhivery,2026-01-23,2026-01-27,2026-01-27,0.0,0,On Time
+ORD319964,Pooja Sharma,Ekart,2026-04-27,2026-04-29,2026-04-29,0.0,0,On Time
+ORD619865,Rahul Verma,Ekart,2026-03-03,2026-03-07,,0.0,0,Cancelled
+ORD385705,Priya Reddy,India Post,2026-03-10,2026-03-16,,0.0,0,In Transit
+ORD509262,Kavya Chopra,India Post,2026-02-20,2026-02-26,,0.0,0,In Transit
+ORD952898,Anjali Kumar,India Post,2026-05-01,2026-05-07,,0.0,0,In Transit
+ORD821484,Sneha Kumar,Ekart,2026-06-23,2026-06-26,2026-06-26,0.0,0,On Time
+ORD654028,Varun Patel,Amazon Logistics,2026-05-29,2026-06-03,2026-06-03,0.0,0,On Time
+ORD200174,Manish Gupta,Amazon Logistics,,2026-03-22,,0.0,0,Not Shipped
+ORD818950,Arjun Khanna,India Post,2026-07-23,2026-07-29,2026-08-03,86.36,5,Delayed
+ORD434562,Rohan Sharma,Bluedart,2026-05-12,2026-05-18,2026-05-18,0.0,0,On Time
+ORD799305,Tanvi Bose,DTDC,2026-04-21,2026-04-22,2026-04-22,0.0,0,On Time
+ORD893035,Neha Rao,Ekart,,2026-05-14,,0.0,0,Not Shipped
+ORD263448,Riya Mehta,Ekart,2026-05-09,2026-05-11,2026-05-11,0.0,0,On Time
+ORD275622,Gaurav Gupta,Bluedart,2026-04-22,2026-04-27,2026-04-27,0.0,0,On Time
+ORD225579,Sneha Mehta,India Post,2026-06-09,2026-06-15,2026-06-15,0.0,0,On Time
+ORD209288,Kabir Malhotra,XpressBees,2026-07-26,2026-07-31,,0.0,0,Cancelled
+ORD816888,Manish Iyer,Amazon Logistics,2026-01-22,2026-01-28,,0.0,0,Cancelled
+ORD468260,Meera Bose,Bluedart,2026-05-19,2026-05-25,2026-05-25,0.0,0,On Time
+ORD434829,Saurabh Kumar,Amazon Logistics,,2026-01-31,,188.15,0,Not Shipped
+ORD956253,Tanvi Verma,XpressBees,2026-03-04,2026-03-08,2026-03-08,0.0,0,On Time
+ORD251195,Varun Mehta,Ekart,,2026-05-31,,0.0,0,Not Shipped
+ORD330913,Rahul Malhotra,Ekart,,2026-01-14,,0.0,0,Not Shipped
+ORD474644,Gaurav Kumar,Ekart,2026-03-09,2026-03-10,2026-03-10,0.0,0,On Time
+ORD736019,Ritu Gupta,Delhivery,2026-07-22,2026-07-26,2026-07-26,0.0,0,On Time
+ORD968403,Ananya Pillai,India Post,,2026-01-12,,0.0,0,Not Shipped
+ORD458985,Divya Chopra,Bluedart,2026-05-23,2026-05-25,,0.0,0,In Transit
+ORD225521,Siddharth Reddy,Delhivery,,2026-04-19,,0.0,0,Not Shipped
+ORD572209,Aditya Reddy,DTDC,2026-02-10,2026-02-16,,0.0,0,Cancelled
+ORD474902,Neha Kumar,Bluedart,2026-07-22,2026-07-23,2026-07-23,0.0,0,On Time
+ORD881208,Nisha Singh,XpressBees,2026-05-24,2026-05-28,2026-05-28,0.0,0,On Time
+ORD774307,Priya Malhotra,Amazon Logistics,2026-04-27,2026-05-03,2026-05-03,0.0,0,On Time
+ORD204800,Akash Verma,Ekart,,2026-01-20,,0.0,0,Not Shipped
+ORD413552,Akash Pillai,DTDC,2026-02-14,2026-02-19,2026-02-19,0.0,0,On Time
+ORD630358,Neha Mehta,DTDC,2026-07-29,2026-08-02,2026-08-02,0.0,0,On Time
+ORD715354,Akash Pillai,India Post,2026-04-18,2026-04-20,2026-04-20,0.0,0,On Time
+ORD849003,Divya Joshi,Bluedart,,2026-06-05,,0.0,0,Not Shipped
+ORD257323,Meera Malhotra,Ekart,2026-04-14,2026-04-20,,0.0,0,In Transit
+ORD280729,Siddharth Mehta,Bluedart,,2026-05-04,,0.0,0,Not Shipped
+ORD886325,Arjun Mehta,Ekart,2026-06-09,2026-06-14,2026-06-16,0.0,2,Delayed
+ORD846060,Ananya Khanna,XpressBees,2026-05-05,2026-05-08,2026-05-08,107.14,0,On Time
+ORD749848,Tanvi Gupta,Bluedart,2026-04-08,2026-04-12,,0.0,0,Cancelled
+ORD575279,Rahul Reddy,Ekart,2026-02-21,2026-02-27,,0.0,0,In Transit
+ORD215543,Kavya Pillai,Amazon Logistics,,2026-07-04,,0.0,0,Not Shipped
+ORD980738,Vikram Singh,Bluedart,2026-07-08,2026-07-14,2026-07-14,0.0,0,On Time
+ORD420297,Manish Patel,Bluedart,2026-04-04,2026-04-06,2026-04-06,0.0,0,On Time
+ORD119024,Divya Rao,DTDC,2026-01-31,2026-02-04,2026-02-04,0.0,0,On Time
+ORD293305,Gaurav Bose,DTDC,2026-07-23,2026-07-28,,0.0,0,In Transit
+ORD633524,Arjun Nair,Bluedart,2026-06-22,2026-06-23,2026-06-23,0.0,0,On Time
+ORD594824,Siddharth Desai,DTDC,2026-03-03,2026-03-04,2026-03-04,0.0,0,On Time
+ORD553214,Divya Singh,DTDC,2026-02-12,2026-02-18,2026-02-20,0.0,2,Delayed
+ORD638750,Kabir Pillai,Amazon Logistics,2026-01-24,2026-01-25,2026-01-25,127.49,0,On Time
+ORD246649,Nisha Saxena,Amazon Logistics,,2026-02-22,,0.0,0,Not Shipped
+ORD769951,Kabir Sharma,Bluedart,2026-05-24,2026-05-26,2026-05-26,0.0,0,On Time
+ORD685122,Meera Reddy,Delhivery,2026-03-14,2026-03-20,2026-03-20,0.0,0,On Time
+ORD360853,Manish Mehta,DTDC,2026-04-20,2026-04-25,2026-04-25,0.0,0,On Time
+ORD431023,Sneha Pillai,XpressBees,,2026-04-06,,0.0,0,Not Shipped
+ORD638462,Shreya Gupta,India Post,2026-03-07,2026-03-12,2026-03-12,0.0,0,On Time
+ORD527101,Shreya Malhotra,DTDC,2026-05-24,2026-05-27,,0.0,0,Cancelled
+ORD252603,Tanvi Agarwal,Ekart,,2026-05-29,,0.0,0,Not Shipped
+ORD881133,Shreya Gupta,India Post,2026-02-28,2026-03-02,2026-03-02,0.0,0,On Time
+ORD800052,Manish Iyer,XpressBees,2026-04-19,2026-04-20,,0.0,0,In Transit
+ORD840100,Sneha Kumar,Ekart,2026-01-10,2026-01-11,,0.0,0,Cancelled
+ORD163554,Ananya Joshi,Delhivery,,2026-04-09,,0.0,0,Not Shipped
+ORD958910,Priya Singh,India Post,2026-05-25,2026-05-27,2026-05-29,57.05,2,Delayed
+ORD568787,Varun Iyer,Bluedart,2026-02-12,2026-02-18,2026-02-18,0.0,0,On Time
+ORD733873,Aarav Iyer,Bluedart,2026-03-02,2026-03-06,2026-03-06,0.0,0,On Time
+ORD316207,Harsh Rao,Bluedart,2026-06-16,2026-06-22,2026-06-22,0.0,0,On Time
+ORD554434,Varun Pillai,DTDC,2026-05-26,2026-06-01,2026-06-02,0.0,1,Delayed
+ORD244922,Vikram Singh,Amazon Logistics,2026-07-17,2026-07-19,,0.0,0,In Transit
+ORD864616,Karan Bose,Amazon Logistics,2026-05-09,2026-05-12,,0.0,0,In Transit
+ORD447595,Ananya Saxena,DTDC,,2026-06-21,,0.0,0,Not Shipped
+ORD607776,Akash Pillai,Amazon Logistics,2026-05-25,2026-05-26,2026-05-26,0.0,0,On Time
+ORD553284,Shreya Rao,India Post,2026-06-25,2026-06-26,2026-06-26,0.0,0,On Time
+ORD607765,Aarav Khanna,Ekart,2026-04-05,2026-04-09,,0.0,0,In Transit
+ORD845745,Karan Reddy,Delhivery,2026-01-22,2026-01-24,2026-01-24,0.0,0,On Time
+ORD188740,Anjali Khanna,India Post,,2026-05-04,,0.0,0,Not Shipped
+ORD822308,Saurabh Gupta,India Post,2026-04-22,2026-04-24,,0.0,0,In Transit
+ORD296033,Vikram Reddy,Ekart,,2026-06-25,,0.0,0,Not Shipped
+ORD893596,Ritu Pillai,XpressBees,2026-07-26,2026-07-28,2026-07-28,0.0,0,On Time
+ORD189223,Ritu Nair,DTDC,2026-06-03,2026-06-05,2026-06-05,0.0,0,On Time
+ORD272581,Kavya Rao,Bluedart,,2026-04-02,,0.0,0,Not Shipped
+ORD172222,Aditya Verma,Delhivery,2026-05-23,2026-05-27,,0.0,0,In Transit
+ORD120780,Priya Reddy,India Post,2026-05-15,2026-05-19,,0.0,0,Cancelled
+ORD600890,Ananya Iyer,Amazon Logistics,,2026-02-01,,37.92,0,Not Shipped
+ORD529854,Sneha Mehta,XpressBees,2026-06-24,2026-06-25,2026-06-25,0.0,0,On Time
+ORD737971,Saurabh Agarwal,Delhivery,2026-05-22,2026-05-28,,0.0,0,In Transit
+ORD598887,Pooja Gupta,India Post,2026-03-06,2026-03-09,,0.0,0,In Transit
+ORD661723,Harsh Verma,Amazon Logistics,,2026-04-24,,0.0,0,Not Shipped
+ORD649074,Arjun Patel,Delhivery,2026-05-14,2026-05-15,,0.0,0,Cancelled
+ORD497121,Anjali Gupta,Bluedart,2026-02-25,2026-02-27,2026-02-27,0.0,0,On Time
+ORD324750,Rohan Pillai,DTDC,,2026-05-05,,0.0,0,Not Shipped
+ORD192201,Kabir Gupta,India Post,,2026-04-26,,111.35,0,Not Shipped
+ORD489641,Ananya Malhotra,India Post,2026-06-16,2026-06-20,,0.0,0,In Transit
+ORD365722,Saurabh Gupta,Ekart,2026-04-13,2026-04-15,,0.0,0,Cancelled
+ORD776083,Vikram Verma,Amazon Logistics,,2026-04-08,,89.96,0,Not Shipped
+ORD601034,Akash Agarwal,Delhivery,2026-02-12,2026-02-13,,0.0,0,Cancelled
+ORD404216,Anjali Bose,Bluedart,2026-01-24,2026-01-27,2026-01-27,0.0,0,On Time
+ORD644461,Arjun Patel,DTDC,2026-05-11,2026-05-15,2026-05-15,0.0,0,On Time
+ORD586903,Ananya Saxena,Ekart,2026-04-20,2026-04-25,,0.0,0,In Transit
+ORD247388,Anjali Patel,Delhivery,2026-03-24,2026-03-29,2026-04-01,0.0,3,Delayed
+ORD509054,Nisha Gupta,Bluedart,2026-04-27,2026-05-01,2026-05-03,0.0,2,Delayed
+ORD148307,Aditya Sharma,India Post,2026-02-14,2026-02-18,2026-02-19,0.0,1,Delayed
+ORD174838,Isha Patel,Amazon Logistics,2026-06-22,2026-06-26,2026-06-26,0.0,0,On Time
+ORD941617,Manish Singh,Ekart,2026-02-26,2026-02-28,2026-03-02,102.82,2,Delayed
+ORD428459,Priya Nair,India Post,2026-07-07,2026-07-08,2026-07-08,0.0,0,On Time
+ORD500395,Priya Chopra,DTDC,2026-05-15,2026-05-21,2026-05-22,0.0,1,Delayed
+ORD863181,Nisha Reddy,India Post,2026-07-26,2026-07-30,,0.0,0,Cancelled
+ORD900332,Divya Sharma,DTDC,2026-07-06,2026-07-10,2026-07-10,0.0,0,On Time
+ORD365423,Vikram Singh,Amazon Logistics,2026-02-28,2026-03-06,2026-03-06,0.0,0,On Time
+ORD616440,Rohan Sharma,Ekart,2026-04-19,2026-04-22,2026-04-22,0.0,0,On Time
+ORD492441,Akash Bose,DTDC,2026-03-29,2026-04-04,2026-04-04,0.0,0,On Time
+ORD101524,Neha Agarwal,XpressBees,2026-07-18,2026-07-23,,0.0,0,In Transit
+ORD757016,Saurabh Singh,Bluedart,2026-07-06,2026-07-10,,0.0,0,In Transit
+ORD924154,Shreya Joshi,XpressBees,2026-07-26,2026-08-01,2026-08-01,0.0,0,On Time
+ORD874783,Aarav Mehta,Amazon Logistics,2026-01-10,2026-01-14,2026-01-14,0.0,0,On Time
+ORD571076,Arjun Desai,DTDC,,2026-07-07,,0.0,0,Not Shipped
+ORD676023,Aditya Saxena,Bluedart,2026-03-04,2026-03-07,2026-03-07,0.0,0,On Time
+ORD160174,Shreya Mehta,India Post,2026-01-30,2026-02-04,2026-02-05,0.0,1,Delayed
+ORD508381,Priya Desai,India Post,2026-06-26,2026-06-29,2026-06-29,0.0,0,On Time
+ORD106029,Harsh Nair,Amazon Logistics,2026-05-06,2026-05-09,,0.0,0,In Transit
+ORD120232,Riya Nair,Bluedart,2026-06-22,2026-06-26,2026-06-26,0.0,0,On Time
+ORD290272,Divya Mehta,Ekart,2026-04-01,2026-04-04,2026-04-04,0.0,0,On Time
+ORD754024,Kabir Verma,India Post,2026-03-04,2026-03-10,2026-03-11,0.0,1,Delayed
+ORD293626,Sneha Pillai,Delhivery,2026-04-12,2026-04-17,,0.0,0,In Transit
+ORD659381,Anjali Gupta,Amazon Logistics,2026-05-24,2026-05-29,,0.0,0,Cancelled
+ORD570534,Varun Patel,XpressBees,,2026-03-12,,0.0,0,Not Shipped
+ORD709775,Karan Chopra,Ekart,2026-02-15,2026-02-18,2026-02-20,0.0,2,Delayed
+ORD650486,Rohan Joshi,Ekart,,2026-01-30,,0.0,0,Not Shipped
+ORD269466,Nisha Desai,Ekart,,2026-02-11,,0.0,0,Not Shipped
+ORD433704,Divya Khanna,India Post,2026-07-02,2026-07-03,2026-07-03,0.0,0,On Time
+ORD102850,Shreya Mehta,Ekart,2026-06-23,2026-06-27,2026-06-27,0.0,0,On Time
+ORD818537,Rahul Iyer,Delhivery,2026-02-21,2026-02-25,2026-02-25,0.0,0,On Time
+ORD300455,Aditya Reddy,Ekart,2026-01-19,2026-01-20,2026-01-20,0.0,0,On Time
+ORD949840,Anjali Gupta,Amazon Logistics,2026-03-31,2026-04-02,2026-04-02,0.0,0,On Time
+ORD295892,Aarav Rao,India Post,2026-03-14,2026-03-20,,0.0,0,Cancelled
+ORD682430,Divya Singh,DTDC,,2026-07-23,,0.0,0,Not Shipped
+ORD179689,Neha Sharma,DTDC,2026-06-25,2026-06-28,2026-06-28,0.0,0,On Time
+ORD739323,Anjali Patel,Ekart,2026-07-11,2026-07-13,2026-07-13,0.0,0,On Time
+ORD979550,Pooja Agarwal,XpressBees,2026-06-26,2026-07-01,2026-07-01,0.0,0,On Time
+ORD827098,Siddharth Verma,Ekart,2026-01-21,2026-01-27,,0.0,0,In Transit
+ORD912219,Karan Khanna,DTDC,2026-07-17,2026-07-22,2026-07-22,0.0,0,On Time
+ORD453750,Meera Agarwal,DTDC,2026-05-13,2026-05-17,,0.0,0,Cancelled
+ORD911552,Aditya Patel,Delhivery,2026-01-12,2026-01-15,2026-01-15,0.0,0,On Time
+ORD443543,Meera Nair,DTDC,2026-06-03,2026-06-06,,0.0,0,In Transit
+ORD799047,Meera Bose,Delhivery,2026-04-24,2026-04-27,,0.0,0,In Transit
+ORD951688,Akash Khanna,Delhivery,2026-01-09,2026-01-14,2026-01-16,0.0,2,Delayed
+ORD407992,Gaurav Singh,Ekart,2026-04-29,2026-05-01,2026-05-04,0.0,3,Delayed
+ORD661768,Sneha Nair,Delhivery,2026-07-01,2026-07-03,,0.0,0,Cancelled
+ORD232755,Kabir Bose,Ekart,2026-01-23,2026-01-28,,0.0,0,Cancelled
+ORD711718,Divya Nair,Ekart,2026-03-17,2026-03-20,2026-03-20,0.0,0,On Time
+ORD739114,Kabir Joshi,Amazon Logistics,2026-02-18,2026-02-21,2026-02-24,0.0,3,Delayed
+ORD381222,Ananya Khanna,DTDC,2026-04-03,2026-04-08,,0.0,0,Cancelled
+ORD307305,Rahul Pillai,Ekart,2026-06-15,2026-06-16,2026-06-18,0.0,2,Delayed
+ORD480902,Ritu Verma,XpressBees,2026-05-31,2026-06-02,2026-06-05,0.0,3,Delayed
+ORD351148,Neha Khanna,Delhivery,,2026-01-09,,0.0,0,Not Shipped
+ORD333400,Siddharth Rao,India Post,2026-01-22,2026-01-25,,0.0,0,Cancelled
+ORD973982,Varun Agarwal,DTDC,2026-07-19,2026-07-22,,0.0,0,In Transit
+ORD492096,Shreya Agarwal,Amazon Logistics,,2026-02-06,,0.0,0,Not Shipped
+ORD984028,Sneha Pillai,Amazon Logistics,2026-01-07,2026-01-11,2026-01-11,0.0,0,On Time
+ORD915074,Sneha Rao,Bluedart,2026-04-07,2026-04-09,2026-04-09,0.0,0,On Time
+ORD356717,Isha Bose,Bluedart,2026-07-29,2026-08-02,2026-08-02,0.0,0,On Time
+ORD124674,Riya Gupta,Ekart,2026-02-10,2026-02-11,2026-02-11,0.0,0,On Time
+ORD644094,Ritu Kumar,India Post,2026-06-26,2026-07-01,2026-07-01,0.0,0,On Time
+ORD353965,Anjali Bose,Delhivery,2026-01-06,2026-01-07,2026-01-07,0.0,0,On Time
+ORD338346,Rohan Desai,Amazon Logistics,,2026-03-01,,0.0,0,Not Shipped
+ORD657783,Riya Saxena,DTDC,2026-02-08,2026-02-10,2026-02-10,0.0,0,On Time
+ORD795027,Ritu Joshi,India Post,2026-07-19,2026-07-20,,0.0,0,Cancelled
+ORD507121,Pooja Joshi,DTDC,2026-01-18,2026-01-20,2026-01-20,0.0,0,On Time
+ORD140316,Kavya Joshi,DTDC,2026-07-28,2026-07-31,2026-07-31,0.0,0,On Time
+ORD245622,Neha Bose,Ekart,2026-04-09,2026-04-14,2026-04-14,195.18,0,On Time
+ORD994782,Meera Iyer,Amazon Logistics,2026-05-22,2026-05-26,2026-05-27,0.0,1,Delayed
+ORD194408,Pooja Singh,XpressBees,2026-04-18,2026-04-22,2026-04-22,152.76,0,On Time
+ORD187003,Riya Mehta,XpressBees,2026-02-10,2026-02-15,,0.0,0,Cancelled
+ORD358950,Meera Pillai,Delhivery,,2026-04-17,,0.0,0,Not Shipped
+ORD718445,Arjun Mehta,XpressBees,,2026-04-12,,0.0,0,Not Shipped
+ORD816270,Pooja Kumar,India Post,2026-03-24,2026-03-28,2026-03-28,0.0,0,On Time
+ORD728318,Divya Bose,DTDC,2026-04-11,2026-04-13,,0.0,0,Cancelled
+ORD643490,Varun Singh,Amazon Logistics,2026-02-10,2026-02-15,,0.0,0,In Transit
+ORD992129,Gaurav Malhotra,Delhivery,,2026-06-13,,0.0,0,Not Shipped
+ORD254457,Gaurav Rao,Ekart,2026-05-28,2026-06-02,2026-06-02,0.0,0,On Time
+ORD433828,Divya Bose,XpressBees,2026-04-17,2026-04-22,2026-04-22,0.0,0,On Time
+ORD459508,Kabir Kumar,Delhivery,2026-05-28,2026-05-29,2026-05-30,0.0,1,Delayed
+ORD132222,Nisha Reddy,Ekart,2026-05-31,2026-06-06,2026-06-07,0.0,1,Delayed
+ORD512566,Pooja Iyer,Amazon Logistics,2026-04-17,2026-04-23,2026-04-25,0.0,2,Delayed
+ORD157154,Siddharth Patel,DTDC,2026-02-18,2026-02-24,,0.0,0,In Transit
+ORD356213,Nisha Mehta,Bluedart,2026-06-25,2026-06-26,2026-06-27,0.0,1,Delayed
+ORD276035,Nisha Agarwal,India Post,2026-01-28,2026-02-03,2026-02-03,0.0,0,On Time
+ORD925464,Siddharth Pillai,DTDC,2026-03-05,2026-03-08,,0.0,0,In Transit
+ORD891991,Kavya Desai,Amazon Logistics,2026-03-25,2026-03-26,,0.0,0,Cancelled
+ORD468108,Aarav Kumar,Amazon Logistics,2026-05-27,2026-06-01,,0.0,0,In Transit
+ORD449180,Arjun Bose,Delhivery,2026-07-24,2026-07-29,2026-07-29,0.0,0,On Time
+ORD685302,Kavya Iyer,Amazon Logistics,,2026-07-25,,0.0,0,Not Shipped
+ORD556791,Siddharth Joshi,Bluedart,2026-06-22,2026-06-25,2026-06-25,0.0,0,On Time
+ORD834207,Meera Desai,Bluedart,,2026-06-18,,0.0,0,Not Shipped
+ORD923987,Karan Gupta,Amazon Logistics,,2026-05-11,,0.0,0,Not Shipped
+ORD919282,Sneha Saxena,XpressBees,2026-03-20,2026-03-26,2026-03-26,0.0,0,On Time
+ORD503435,Anjali Verma,XpressBees,2026-05-29,2026-05-31,2026-05-31,0.0,0,On Time
+ORD340244,Aditya Joshi,XpressBees,2026-03-28,2026-04-03,2026-04-04,0.0,1,Delayed
+ORD337248,Gaurav Singh,Bluedart,2026-01-30,2026-02-04,2026-02-04,0.0,0,On Time
+ORD441379,Kavya Pillai,Bluedart,2026-05-05,2026-05-07,2026-05-07,0.0,0,On Time
+ORD479481,Ananya Reddy,DTDC,2026-06-14,2026-06-17,2026-06-19,0.0,2,Delayed
+ORD174327,Karan Patel,Delhivery,2026-01-28,2026-01-30,,0.0,0,In Transit
+ORD787991,Divya Saxena,XpressBees,2026-03-07,2026-03-09,2026-03-10,0.0,1,Delayed
+ORD220213,Akash Khanna,Amazon Logistics,2026-03-11,2026-03-16,2026-03-17,0.0,1,Delayed
+ORD762903,Ritu Mehta,Amazon Logistics,2026-05-23,2026-05-24,2026-05-24,0.0,0,On Time
+ORD680358,Ritu Sharma,Bluedart,2026-03-30,2026-04-01,,0.0,0,Cancelled
+ORD782262,Meera Joshi,DTDC,2026-03-16,2026-03-19,,0.0,0,Cancelled
+ORD412635,Riya Desai,Delhivery,2026-01-20,2026-01-24,2026-01-26,0.0,2,Delayed
+ORD544430,Ananya Rao,XpressBees,2026-06-18,2026-06-21,,0.0,0,In Transit
+ORD246918,Gaurav Reddy,Bluedart,2026-05-10,2026-05-16,,0.0,0,In Transit
+ORD396712,Kabir Patel,Delhivery,2026-02-11,2026-02-13,2026-02-15,0.0,2,Delayed
+ORD266795,Rohan Chopra,Ekart,2026-05-21,2026-05-23,,50.31,0,Cancelled
+ORD352528,Varun Pillai,Amazon Logistics,2026-03-11,2026-03-12,2026-03-12,0.0,0,On Time
+ORD357954,Priya Gupta,XpressBees,2026-01-30,2026-02-03,,0.0,0,In Transit
+ORD718350,Shreya Desai,Bluedart,,2026-04-04,,0.0,0,Not Shipped
+ORD899510,Nisha Reddy,India Post,2026-01-12,2026-01-13,,0.0,0,In Transit
+ORD787527,Rohan Rao,Ekart,2026-03-03,2026-03-04,,0.0,0,In Transit
+ORD228670,Varun Reddy,Amazon Logistics,,2026-03-21,,0.0,0,Not Shipped
+ORD213378,Ritu Saxena,XpressBees,2026-01-06,2026-01-07,,0.0,0,Cancelled
+ORD855351,Ananya Joshi,Delhivery,2026-05-06,2026-05-11,2026-05-13,0.0,2,Delayed
+ORD232479,Neha Kumar,Bluedart,2026-07-26,2026-07-27,2026-07-27,0.0,0,On Time
+ORD475680,Anjali Desai,India Post,2026-04-10,2026-04-13,2026-04-13,0.0,0,On Time
+ORD377546,Karan Agarwal,XpressBees,2026-05-03,2026-05-09,2026-05-09,0.0,0,On Time
+ORD559457,Varun Sharma,Bluedart,2026-04-08,2026-04-13,,45.85,0,In Transit
+ORD478411,Ananya Khanna,India Post,2026-03-16,2026-03-18,2026-03-21,65.89,3,Delayed
+ORD285171,Sneha Gupta,Bluedart,,2026-03-20,,0.0,0,Not Shipped
+ORD203914,Nisha Joshi,India Post,2026-07-06,2026-07-12,,0.0,0,Cancelled
+ORD264586,Tanvi Reddy,Amazon Logistics,2026-02-23,2026-02-28,2026-02-28,0.0,0,On Time
+ORD656251,Rahul Chopra,Delhivery,2026-04-09,2026-04-12,,0.0,0,Cancelled
+ORD129751,Sneha Verma,Delhivery,2026-03-13,2026-03-18,2026-03-18,0.0,0,On Time
+ORD988324,Kabir Pillai,Bluedart,2026-04-29,2026-05-03,2026-05-03,0.0,0,On Time
+ORD279429,Divya Nair,XpressBees,2026-01-18,2026-01-21,2026-01-21,0.0,0,On Time
+ORD325590,Nisha Reddy,Bluedart,2026-06-30,2026-07-03,,0.0,0,Cancelled
+ORD244416,Saurabh Saxena,DTDC,2026-04-26,2026-04-29,,0.0,0,Cancelled
+ORD571435,Isha Khanna,Amazon Logistics,2026-04-13,2026-04-17,,82.04,0,In Transit
+ORD205602,Rohan Pillai,DTDC,2026-04-21,2026-04-25,2026-04-25,78.4,0,On Time
+ORD444389,Tanvi Pillai,Amazon Logistics,2026-02-07,2026-02-10,2026-02-10,0.0,0,On Time
+ORD101278,Rahul Bose,Amazon Logistics,2026-05-22,2026-05-23,,0.0,0,Cancelled
+ORD687681,Tanvi Mehta,India Post,2026-06-08,2026-06-14,,0.0,0,In Transit
+ORD104359,Akash Agarwal,Bluedart,2026-04-10,2026-04-12,2026-04-12,0.0,0,On Time
+ORD804969,Ritu Iyer,Bluedart,2026-01-27,2026-02-02,,0.0,0,In Transit
+ORD883061,Vikram Verma,Bluedart,2026-06-02,2026-06-05,,0.0,0,Cancelled
+ORD727543,Anjali Malhotra,Delhivery,2026-05-19,2026-05-24,,0.0,0,Cancelled
+ORD901378,Neha Pillai,Bluedart,2026-05-11,2026-05-13,2026-05-14,0.0,1,Delayed
+ORD439392,Manish Kumar,Ekart,2026-02-05,2026-02-11,2026-02-12,0.0,1,Delayed
+ORD277818,Rahul Joshi,XpressBees,2026-05-30,2026-06-05,,0.0,0,Cancelled
+ORD574574,Rahul Pillai,DTDC,2026-01-17,2026-01-23,2026-01-23,0.0,0,On Time
+ORD601639,Saurabh Reddy,India Post,2026-07-14,2026-07-17,2026-07-17,0.0,0,On Time
+ORD420777,Isha Singh,Bluedart,2026-01-31,2026-02-03,2026-02-03,0.0,0,On Time
+ORD254592,Gaurav Mehta,Bluedart,,2026-03-31,,45.93,0,Not Shipped
+ORD828574,Ananya Malhotra,DTDC,2026-07-08,2026-07-14,2026-07-14,0.0,0,On Time
+ORD369868,Meera Saxena,India Post,2026-01-28,2026-02-03,2026-02-03,0.0,0,On Time
+ORD738813,Tanvi Desai,India Post,2026-05-29,2026-05-30,2026-05-31,0.0,1,Delayed
+ORD943692,Vikram Rao,XpressBees,2026-05-16,2026-05-20,2026-05-21,0.0,1,Delayed
+ORD648010,Nisha Desai,Amazon Logistics,2026-01-21,2026-01-25,,0.0,0,Cancelled
+ORD198127,Anjali Khanna,Ekart,2026-01-05,2026-01-10,2026-01-10,0.0,0,On Time
+ORD797837,Priya Chopra,India Post,2026-04-06,2026-04-07,2026-04-10,0.0,3,Delayed
+ORD644937,Saurabh Verma,Bluedart,2026-03-24,2026-03-28,,0.0,0,In Transit
+ORD608306,Priya Nair,XpressBees,2026-07-06,2026-07-10,2026-07-10,0.0,0,On Time
+ORD862287,Varun Rao,Delhivery,2026-01-26,2026-01-31,2026-01-31,0.0,0,On Time
+ORD916628,Kabir Rao,Amazon Logistics,2026-02-01,2026-02-03,2026-02-03,0.0,0,On Time
+ORD149561,Sneha Agarwal,Amazon Logistics,2026-03-03,2026-03-07,2026-03-07,0.0,0,On Time
+ORD621704,Tanvi Khanna,Amazon Logistics,2026-07-15,2026-07-19,,0.0,0,In Transit
+ORD661770,Manish Pillai,Amazon Logistics,2026-01-24,2026-01-29,,0.0,0,In Transit
+ORD185220,Karan Nair,DTDC,2026-07-30,2026-08-04,2026-08-06,0.0,2,Delayed
+ORD318946,Nisha Agarwal,DTDC,2026-01-18,2026-01-21,,0.0,0,Cancelled
+ORD252117,Varun Rao,DTDC,2026-04-20,2026-04-25,2026-04-25,0.0,0,On Time
+ORD413679,Aarav Agarwal,Ekart,,2026-04-21,,0.0,0,Not Shipped
+ORD693419,Gaurav Joshi,Bluedart,,2026-03-21,,0.0,0,Not Shipped
+ORD234130,Varun Verma,Ekart,2026-03-29,2026-04-04,2026-04-04,0.0,0,On Time
+ORD615326,Pooja Joshi,DTDC,2026-04-10,2026-04-11,,0.0,0,In Transit
+ORD322190,Kavya Nair,Ekart,2026-02-08,2026-02-12,,0.0,0,Cancelled
+ORD164153,Isha Patel,Amazon Logistics,,2026-03-01,,0.0,0,Not Shipped
+ORD343208,Ritu Mehta,Amazon Logistics,2026-04-08,2026-04-11,2026-04-11,0.0,0,On Time
+ORD823289,Sneha Verma,XpressBees,2026-02-21,2026-02-24,,0.0,0,In Transit
+ORD590231,Divya Verma,Delhivery,2026-04-19,2026-04-20,,0.0,0,Cancelled
+ORD206280,Tanvi Chopra,Bluedart,2026-03-21,2026-03-25,,0.0,0,Cancelled
+ORD738613,Aditya Sharma,India Post,2026-06-21,2026-06-26,2026-06-28,0.0,2,Delayed
+ORD702412,Manish Sharma,Amazon Logistics,2026-07-21,2026-07-25,,0.0,0,Cancelled
+ORD319120,Arjun Agarwal,Ekart,2026-04-25,2026-04-29,2026-04-29,0.0,0,On Time
+ORD632743,Tanvi Gupta,Bluedart,2026-01-14,2026-01-18,2026-01-18,0.0,0,On Time
+ORD286651,Karan Verma,Ekart,2026-06-11,2026-06-15,,0.0,0,Cancelled
+ORD584831,Pooja Gupta,Delhivery,,2026-03-12,,133.52,0,Not Shipped
+ORD725173,Anjali Mehta,DTDC,2026-05-12,2026-05-18,,0.0,0,Cancelled
+ORD421697,Meera Kumar,XpressBees,2026-02-20,2026-02-22,,173.56,0,Cancelled
+ORD265033,Manish Malhotra,Bluedart,2026-01-09,2026-01-12,,0.0,0,Cancelled
+ORD539332,Rohan Agarwal,XpressBees,2026-07-11,2026-07-13,2026-07-13,0.0,0,On Time
+ORD108966,Rohan Agarwal,Bluedart,2026-05-25,2026-05-30,2026-05-30,0.0,0,On Time
+ORD339030,Nisha Chopra,XpressBees,2026-03-28,2026-04-02,,0.0,0,Cancelled
+ORD979422,Siddharth Rao,Delhivery,2026-03-10,2026-03-13,2026-03-14,0.0,1,Delayed
+ORD147928,Pooja Khanna,India Post,,2026-03-24,,0.0,0,Not Shipped
+ORD611927,Aditya Saxena,Ekart,2026-05-13,2026-05-15,2026-05-15,0.0,0,On Time
+ORD583071,Divya Iyer,India Post,2026-04-07,2026-04-11,2026-04-11,0.0,0,On Time
+ORD176384,Akash Desai,Bluedart,2026-05-14,2026-05-20,,0.0,0,Cancelled
+ORD815759,Manish Pillai,XpressBees,2026-01-10,2026-01-12,,0.0,0,In Transit
+ORD978896,Gaurav Bose,Delhivery,2026-06-29,2026-07-05,,0.0,0,In Transit
+ORD633618,Riya Chopra,Ekart,2026-04-28,2026-05-04,2026-05-04,0.0,0,On Time
+ORD312316,Karan Gupta,India Post,2026-03-22,2026-03-28,2026-03-28,0.0,0,On Time
+ORD925148,Kabir Patel,Ekart,,2026-07-19,,0.0,0,Not Shipped
+ORD879405,Meera Chopra,Delhivery,2026-02-21,2026-02-27,2026-02-27,0.0,0,On Time
+ORD186868,Ritu Mehta,DTDC,2026-07-20,2026-07-23,2026-07-25,0.0,2,Delayed
+ORD246167,Anjali Chopra,Amazon Logistics,2026-04-26,2026-04-28,,0.0,0,In Transit
+ORD676991,Aditya Saxena,Ekart,2026-06-18,2026-06-21,2026-06-21,0.0,0,On Time
+ORD265886,Isha Reddy,Delhivery,2026-07-08,2026-07-12,,0.0,0,Cancelled
+ORD299950,Aarav Patel,Delhivery,2026-01-31,2026-02-02,,0.0,0,In Transit
+ORD349143,Saurabh Pillai,XpressBees,2026-07-12,2026-07-15,,0.0,0,In Transit
+ORD504848,Pooja Nair,India Post,2026-06-08,2026-06-12,,0.0,0,Cancelled
+ORD329212,Aditya Singh,Delhivery,,2026-04-12,,0.0,0,Not Shipped
+ORD605019,Aditya Khanna,Bluedart,2026-04-26,2026-04-29,2026-04-30,0.0,1,Delayed
+ORD889602,Anjali Nair,Delhivery,,2026-07-24,,0.0,0,Not Shipped
+ORD156413,Priya Mehta,Amazon Logistics,2026-06-05,2026-06-09,2026-06-10,0.0,1,Delayed
+ORD567830,Meera Mehta,Ekart,,2026-06-18,,0.0,0,Not Shipped
+ORD182915,Tanvi Mehta,DTDC,2026-03-23,2026-03-26,,0.0,0,Cancelled
+ORD619618,Gaurav Singh,DTDC,,2026-01-24,,0.0,0,Not Shipped
+ORD995336,Manish Desai,Delhivery,,2026-02-06,,0.0,0,Not Shipped
+ORD688015,Varun Desai,Bluedart,,2026-07-21,,117.73,0,Not Shipped
+ORD495320,Harsh Mehta,Ekart,2026-05-24,2026-05-28,,0.0,0,Cancelled
+ORD632018,Sneha Verma,Delhivery,,2026-03-03,,0.0,0,Not Shipped
+ORD790889,Neha Malhotra,Ekart,,2026-04-30,,0.0,0,Not Shipped
+ORD950133,Ritu Chopra,XpressBees,2026-01-08,2026-01-14,2026-01-14,0.0,0,On Time
+ORD431415,Sneha Iyer,Delhivery,2026-04-15,2026-04-17,,0.0,0,Cancelled
+ORD307757,Saurabh Chopra,Delhivery,,2026-01-29,,0.0,0,Not Shipped
+ORD210145,Priya Pillai,Ekart,2026-07-20,2026-07-25,,0.0,0,Cancelled
+ORD926061,Akash Reddy,India Post,2026-03-10,2026-03-13,,0.0,0,In Transit
+ORD987168,Tanvi Patel,Ekart,2026-02-23,2026-02-28,2026-02-28,0.0,0,On Time
+ORD248970,Kavya Pillai,Ekart,2026-01-27,2026-01-29,,0.0,0,In Transit
+ORD949262,Aarav Saxena,Amazon Logistics,2026-01-23,2026-01-26,2026-01-27,0.0,1,Delayed
+ORD678330,Priya Patel,Bluedart,2026-04-23,2026-04-29,2026-04-29,0.0,0,On Time
+ORD785693,Rahul Rao,Ekart,,2026-04-11,,0.0,0,Not Shipped
+ORD182874,Kavya Reddy,Amazon Logistics,2026-06-29,2026-07-05,,0.0,0,In Transit
+ORD880373,Rahul Sharma,India Post,2026-05-17,2026-05-19,2026-05-21,0.0,2,Delayed
+ORD853942,Meera Mehta,DTDC,2026-05-20,2026-05-23,,0.0,0,In Transit
+ORD808064,Anjali Iyer,XpressBees,2026-07-15,2026-07-17,2026-07-17,0.0,0,On Time
+ORD314414,Arjun Chopra,DTDC,2026-02-24,2026-03-02,,0.0,0,Cancelled
+ORD605876,Aditya Mehta,XpressBees,2026-02-24,2026-02-25,,0.0,0,Cancelled
+ORD243803,Pooja Verma,XpressBees,2026-06-16,2026-06-20,2026-06-20,0.0,0,On Time
+ORD182336,Gaurav Reddy,Amazon Logistics,2026-07-31,2026-08-04,2026-08-06,0.0,2,Delayed
+ORD318598,Akash Kumar,XpressBees,2026-06-20,2026-06-22,,0.0,0,Cancelled
+ORD926680,Kavya Chopra,India Post,2026-07-15,2026-07-16,,0.0,0,Cancelled
+ORD500016,Neha Verma,India Post,2026-01-21,2026-01-27,2026-01-28,0.0,1,Delayed
+ORD883115,Aarav Nair,DTDC,2026-05-13,2026-05-19,,0.0,0,Cancelled
+ORD174558,Ananya Bose,Amazon Logistics,2026-03-31,2026-04-06,,0.0,0,Cancelled
+ORD811797,Rahul Gupta,XpressBees,2026-05-03,2026-05-09,2026-05-09,0.0,0,On Time
+ORD705492,Rohan Reddy,Amazon Logistics,2026-06-28,2026-07-01,2026-07-01,0.0,0,On Time
+ORD535182,Karan Singh,Delhivery,2026-01-08,2026-01-10,,0.0,0,Cancelled
+ORD304483,Shreya Verma,XpressBees,2026-01-11,2026-01-16,2026-01-16,0.0,0,On Time
+ORD793612,Anjali Singh,DTDC,2026-04-12,2026-04-16,,0.0,0,Cancelled
+ORD888945,Gaurav Verma,Ekart,2026-04-28,2026-04-30,2026-04-30,0.0,0,On Time
+ORD408347,Pooja Joshi,XpressBees,2026-02-12,2026-02-15,2026-02-15,0.0,0,On Time
+ORD238599,Gaurav Agarwal,Delhivery,2026-06-07,2026-06-11,2026-06-13,0.0,2,Delayed
+ORD584125,Ritu Khanna,Delhivery,2026-05-01,2026-05-02,2026-05-05,0.0,3,Delayed
+ORD200703,Siddharth Patel,Amazon Logistics,2026-05-25,2026-05-30,,0.0,0,In Transit
+ORD347403,Akash Iyer,Bluedart,2026-02-25,2026-03-01,2026-03-01,0.0,0,On Time
+ORD252383,Riya Chopra,Bluedart,,2026-07-17,,0.0,0,Not Shipped
+ORD490386,Kavya Iyer,India Post,2026-03-27,2026-03-30,2026-03-30,0.0,0,On Time
+ORD100037,Karan Chopra,India Post,2026-03-09,2026-03-10,2026-03-10,0.0,0,On Time
+ORD720559,Nisha Reddy,XpressBees,2026-02-19,2026-02-23,2026-02-24,0.0,1,Delayed
+ORD445356,Anjali Kumar,Delhivery,2026-03-15,2026-03-21,2026-03-21,0.0,0,On Time
+ORD943807,Kabir Chopra,Ekart,2026-04-27,2026-05-03,2026-05-03,0.0,0,On Time
+ORD439268,Gaurav Rao,XpressBees,2026-03-19,2026-03-21,2026-03-21,0.0,0,On Time
+ORD841123,Ananya Chopra,Amazon Logistics,2026-01-20,2026-01-26,2026-01-26,0.0,0,On Time
+ORD950001,Aditya Patel,XpressBees,2026-06-04,2026-06-06,2026-06-06,0.0,0,On Time
+ORD243471,Ritu Patel,India Post,2026-01-05,2026-01-09,,0.0,0,In Transit
+ORD629196,Saurabh Mehta,Ekart,2026-01-19,2026-01-24,2026-01-24,0.0,0,On Time
+ORD474261,Arjun Malhotra,Bluedart,2026-05-27,2026-05-31,2026-05-31,0.0,0,On Time
+ORD741627,Akash Malhotra,Amazon Logistics,,2026-04-30,,0.0,0,Not Shipped
+ORD246750,Aditya Mehta,Amazon Logistics,2026-07-08,2026-07-12,2026-07-12,0.0,0,On Time
+ORD834169,Priya Nair,Bluedart,2026-01-20,2026-01-25,,0.0,0,In Transit
+ORD630230,Riya Saxena,Ekart,2026-02-05,2026-02-09,2026-02-11,187.28,2,Delayed
+ORD298809,Shreya Nair,Amazon Logistics,2026-06-19,2026-06-25,,0.0,0,In Transit
+ORD113851,Rahul Rao,Bluedart,2026-01-13,2026-01-16,2026-01-16,0.0,0,On Time
+ORD826899,Kavya Singh,DTDC,,2026-06-17,,0.0,0,Not Shipped
+ORD331921,Aditya Iyer,India Post,2026-06-27,2026-06-28,2026-06-28,0.0,0,On Time
+ORD363518,Harsh Bose,India Post,,2026-01-30,,112.78,0,Not Shipped
+ORD487814,Karan Chopra,Delhivery,2026-03-23,2026-03-24,2026-03-24,0.0,0,On Time
+ORD516359,Sneha Verma,Delhivery,,2026-01-27,,0.0,0,Not Shipped
+ORD265204,Gaurav Kumar,Bluedart,2026-02-02,2026-02-04,2026-02-04,0.0,0,On Time
+ORD654008,Ritu Chopra,Amazon Logistics,2026-04-06,2026-04-09,,0.0,0,Cancelled
+ORD559907,Varun Kumar,Ekart,2026-02-26,2026-03-01,2026-03-01,182.47,0,On Time
+ORD764323,Nisha Singh,India Post,2026-03-03,2026-03-05,2026-03-05,82.21,0,On Time
+ORD616057,Siddharth Bose,India Post,2026-04-01,2026-04-07,,0.0,0,In Transit
+ORD961621,Isha Iyer,Bluedart,2026-02-06,2026-02-08,2026-02-08,0.0,0,On Time
+ORD326642,Akash Bose,Bluedart,2026-05-13,2026-05-17,2026-05-17,0.0,0,On Time
+ORD233582,Harsh Pillai,DTDC,2026-03-07,2026-03-08,,0.0,0,In Transit
+ORD830311,Akash Khanna,Bluedart,2026-04-12,2026-04-16,2026-04-16,0.0,0,On Time
+ORD737039,Anjali Singh,DTDC,2026-06-19,2026-06-23,2026-06-23,0.0,0,On Time
+ORD746413,Rohan Gupta,Bluedart,2026-07-02,2026-07-05,,0.0,0,In Transit
+ORD596666,Ananya Desai,XpressBees,2026-01-22,2026-01-25,2026-01-25,0.0,0,On Time
+ORD576530,Tanvi Agarwal,XpressBees,2026-07-23,2026-07-26,2026-07-26,0.0,0,On Time
+ORD462146,Aarav Desai,Delhivery,2026-04-16,2026-04-21,,0.0,0,Cancelled
+ORD903820,Ritu Mehta,XpressBees,2026-06-09,2026-06-14,2026-06-14,0.0,0,On Time
+ORD986832,Harsh Verma,Delhivery,2026-02-03,2026-02-07,2026-02-07,0.0,0,On Time
+ORD655447,Tanvi Reddy,Bluedart,2026-06-17,2026-06-20,2026-06-20,0.0,0,On Time
+ORD213054,Sneha Verma,DTDC,2026-03-10,2026-03-13,2026-03-13,0.0,0,On Time
+ORD946214,Gaurav Pillai,Delhivery,2026-02-16,2026-02-17,2026-02-17,0.0,0,On Time
+ORD998846,Aditya Saxena,DTDC,2026-06-16,2026-06-22,,0.0,0,Cancelled
+ORD644097,Priya Saxena,Amazon Logistics,2026-04-07,2026-04-08,2026-04-08,0.0,0,On Time
+ORD965696,Neha Agarwal,DTDC,2026-07-17,2026-07-20,2026-07-23,0.0,3,Delayed
+ORD728535,Shreya Rao,Delhivery,2026-03-06,2026-03-08,2026-03-10,0.0,2,Delayed
+ORD990297,Divya Saxena,Ekart,2026-04-27,2026-04-28,2026-04-28,0.0,0,On Time
+ORD277021,Ananya Patel,DTDC,2026-07-09,2026-07-10,2026-07-10,0.0,0,On Time
+ORD948863,Rohan Sharma,XpressBees,2026-04-15,2026-04-19,,0.0,0,Cancelled
+ORD934189,Ananya Malhotra,XpressBees,2026-06-24,2026-06-26,,0.0,0,In Transit
+ORD139548,Meera Singh,XpressBees,,2026-03-10,,0.0,0,Not Shipped
+ORD803315,Pooja Rao,Bluedart,2026-03-26,2026-03-29,2026-03-29,0.0,0,On Time
+ORD761674,Tanvi Reddy,Amazon Logistics,2026-07-08,2026-07-13,2026-07-13,0.0,0,On Time
+ORD360192,Karan Gupta,XpressBees,2026-02-19,2026-02-22,,0.0,0,Cancelled
+ORD901317,Nisha Kumar,DTDC,2026-02-27,2026-03-03,2026-03-05,0.0,2,Delayed
+ORD206458,Varun Chopra,India Post,2026-06-29,2026-07-04,2026-07-04,0.0,0,On Time
+ORD867860,Riya Iyer,XpressBees,,2026-07-15,,0.0,0,Not Shipped
+ORD577963,Priya Desai,DTDC,2026-04-19,2026-04-25,2026-04-25,0.0,0,On Time
+ORD259651,Tanvi Patel,Ekart,,2026-03-22,,0.0,0,Not Shipped
+ORD159250,Ritu Pillai,Amazon Logistics,2026-02-11,2026-02-17,2026-02-17,0.0,0,On Time
+ORD398151,Rohan Rao,India Post,2026-01-18,2026-01-24,2026-01-24,0.0,0,On Time
+ORD103264,Shreya Pillai,DTDC,2026-04-27,2026-05-01,2026-05-01,0.0,0,On Time
+ORD592585,Tanvi Rao,Ekart,2026-05-12,2026-05-14,2026-05-19,0.0,5,Delayed
+ORD839808,Karan Chopra,XpressBees,2026-06-19,2026-06-21,,0.0,0,Cancelled
+ORD164659,Rohan Nair,Ekart,2026-02-04,2026-02-09,2026-02-09,0.0,0,On Time
+ORD369045,Pooja Reddy,India Post,2026-04-11,2026-04-12,2026-04-12,0.0,0,On Time
+ORD114689,Neha Agarwal,DTDC,,2026-08-04,,0.0,0,Not Shipped
+ORD406494,Kavya Kumar,XpressBees,2026-03-31,2026-04-03,,0.0,0,In Transit
+ORD139111,Varun Desai,India Post,2026-06-13,2026-06-14,,0.0,0,In Transit
+ORD512120,Neha Bose,Bluedart,2026-06-22,2026-06-23,,0.0,0,In Transit
+ORD566679,Gaurav Malhotra,Delhivery,2026-04-09,2026-04-11,,0.0,0,Cancelled
+ORD756445,Manish Bose,Bluedart,2026-07-06,2026-07-12,2026-07-12,43.16,0,On Time
+ORD812574,Saurabh Saxena,XpressBees,2026-07-29,2026-08-04,,0.0,0,In Transit
+ORD370308,Arjun Iyer,XpressBees,2026-01-20,2026-01-23,,0.0,0,In Transit
+ORD210906,Riya Kumar,Delhivery,2026-05-22,2026-05-24,2026-05-24,0.0,0,On Time
+ORD545348,Sneha Chopra,XpressBees,2026-04-05,2026-04-11,,0.0,0,Cancelled
+ORD958824,Sneha Sharma,India Post,2026-03-19,2026-03-20,2026-03-20,0.0,0,On Time
+ORD674093,Akash Malhotra,Delhivery,2026-05-07,2026-05-13,2026-05-13,0.0,0,On Time
+ORD542749,Riya Pillai,XpressBees,2026-01-21,2026-01-27,2026-01-30,0.0,3,Delayed
+ORD267796,Riya Joshi,Ekart,2026-05-25,2026-05-30,2026-05-31,0.0,1,Delayed
+ORD118215,Akash Malhotra,Amazon Logistics,2026-04-10,2026-04-16,,0.0,0,Cancelled
+ORD904514,Rohan Singh,XpressBees,2026-05-25,2026-05-28,,0.0,0,Cancelled
+ORD303351,Gaurav Sharma,Delhivery,2026-01-31,2026-02-01,2026-02-01,0.0,0,On Time
+ORD586162,Vikram Pillai,Amazon Logistics,2026-07-02,2026-07-04,2026-07-06,0.0,2,Delayed
+ORD187272,Pooja Khanna,Amazon Logistics,2026-06-30,2026-07-02,2026-07-02,0.0,0,On Time
+ORD470011,Meera Bose,Delhivery,2026-02-18,2026-02-19,,0.0,0,In Transit
+ORD651710,Sneha Iyer,Delhivery,2026-03-20,2026-03-24,2026-03-24,0.0,0,On Time
+ORD554196,Nisha Pillai,Delhivery,2026-04-25,2026-05-01,2026-05-01,0.0,0,On Time
+ORD534327,Vikram Rao,Bluedart,2026-07-14,2026-07-18,2026-07-18,0.0,0,On Time
+ORD541878,Aarav Reddy,India Post,2026-02-21,2026-02-25,2026-02-25,0.0,0,On Time
+ORD159404,Pooja Pillai,Amazon Logistics,2026-05-31,2026-06-06,2026-06-06,0.0,0,On Time
+ORD242126,Divya Rao,Amazon Logistics,2026-05-24,2026-05-29,2026-05-29,0.0,0,On Time
+ORD695357,Rahul Pillai,Bluedart,2026-05-12,2026-05-16,,0.0,0,Cancelled
+ORD272051,Neha Saxena,India Post,2026-07-10,2026-07-15,,0.0,0,In Transit
+ORD517211,Isha Nair,Amazon Logistics,2026-07-20,2026-07-24,,0.0,0,Cancelled
+ORD264255,Pooja Agarwal,India Post,2026-06-12,2026-06-13,,0.0,0,Cancelled
+ORD813013,Rohan Kumar,Ekart,2026-02-04,2026-02-09,,0.0,0,Cancelled
+ORD844926,Sneha Pillai,Amazon Logistics,2026-01-05,2026-01-09,2026-01-11,0.0,2,Delayed
+ORD619214,Akash Chopra,India Post,2026-01-16,2026-01-22,2026-01-22,0.0,0,On Time
+ORD309751,Vikram Pillai,Bluedart,2026-04-26,2026-04-28,2026-04-28,0.0,0,On Time
+ORD164714,Ritu Verma,Ekart,2026-07-01,2026-07-06,2026-07-06,103.48,0,On Time
+ORD576111,Tanvi Bose,India Post,,2026-01-22,,0.0,0,Not Shipped
+ORD109032,Neha Malhotra,Delhivery,2026-06-18,2026-06-21,,0.0,0,Cancelled
+ORD806733,Kavya Pillai,DTDC,2026-03-13,2026-03-19,2026-03-19,0.0,0,On Time
+ORD798258,Meera Mehta,XpressBees,2026-07-31,2026-08-02,2026-08-02,0.0,0,On Time
+ORD215496,Vikram Iyer,Amazon Logistics,2026-06-06,2026-06-10,2026-06-10,0.0,0,On Time
+ORD958179,Sneha Chopra,India Post,2026-07-16,2026-07-20,,0.0,0,In Transit
+ORD568091,Divya Nair,DTDC,2026-01-30,2026-02-02,2026-02-02,0.0,0,On Time
+ORD584141,Kavya Iyer,Bluedart,2026-05-19,2026-05-22,2026-05-24,0.0,2,Delayed
+ORD419826,Rohan Verma,Delhivery,2026-03-11,2026-03-16,2026-03-16,0.0,0,On Time
+ORD591546,Sneha Khanna,DTDC,2026-06-18,2026-06-19,2026-06-19,0.0,0,On Time
+ORD760717,Arjun Joshi,Delhivery,2026-05-28,2026-06-01,2026-06-01,0.0,0,On Time
+ORD360419,Divya Kumar,XpressBees,2026-03-19,2026-03-20,2026-03-21,0.0,1,Delayed
+ORD876656,Anjali Desai,Delhivery,2026-02-19,2026-02-25,,0.0,0,In Transit
+ORD730090,Priya Bose,India Post,2026-06-23,2026-06-29,2026-06-29,0.0,0,On Time
+ORD928385,Varun Reddy,XpressBees,2026-07-24,2026-07-28,2026-07-31,0.0,3,Delayed
+ORD203922,Sneha Khanna,Bluedart,2026-05-06,2026-05-11,2026-05-12,161.88,1,Delayed
+ORD490964,Sneha Iyer,Bluedart,2026-06-19,2026-06-24,,0.0,0,In Transit
+ORD182079,Anjali Gupta,Amazon Logistics,,2026-06-19,,0.0,0,Not Shipped
+ORD936428,Akash Bose,Ekart,2026-03-29,2026-03-31,2026-03-31,0.0,0,On Time
+ORD950251,Nisha Reddy,XpressBees,,2026-02-09,,0.0,0,Not Shipped
+ORD965401,Kavya Verma,Delhivery,,2026-07-26,,0.0,0,Not Shipped
+ORD401863,Vikram Bose,XpressBees,2026-03-19,2026-03-21,2026-03-21,0.0,0,On Time
+ORD579710,Shreya Pillai,DTDC,2026-07-03,2026-07-04,2026-07-04,0.0,0,On Time
+ORD642368,Rohan Kumar,Ekart,2026-03-05,2026-03-08,2026-03-08,0.0,0,On Time
+ORD101760,Kavya Patel,Ekart,2026-04-14,2026-04-20,2026-04-21,0.0,1,Delayed
+ORD689569,Pooja Patel,Delhivery,2026-04-15,2026-04-20,,0.0,0,In Transit
+ORD349037,Pooja Chopra,Delhivery,2026-04-25,2026-04-29,,0.0,0,Cancelled
+ORD883844,Shreya Joshi,DTDC,,2026-01-19,,0.0,0,Not Shipped
+ORD522135,Aarav Desai,Bluedart,2026-04-15,2026-04-19,2026-04-19,0.0,0,On Time
+ORD888824,Rahul Iyer,Bluedart,2026-04-01,2026-04-02,2026-04-02,0.0,0,On Time
+ORD110215,Rahul Nair,DTDC,,2026-06-16,,0.0,0,Not Shipped
+ORD342028,Kabir Agarwal,Amazon Logistics,,2026-04-07,,0.0,0,Not Shipped
+ORD535861,Akash Desai,Bluedart,2026-07-24,2026-07-30,,0.0,0,In Transit
+ORD585858,Tanvi Khanna,Ekart,2026-05-02,2026-05-06,2026-05-06,0.0,0,On Time
+ORD943623,Arjun Joshi,XpressBees,2026-02-07,2026-02-10,2026-02-10,0.0,0,On Time
+ORD561278,Kabir Malhotra,Bluedart,2026-06-17,2026-06-22,2026-06-22,169.59,0,On Time
+ORD902325,Divya Saxena,DTDC,2026-03-05,2026-03-11,2026-03-11,0.0,0,On Time
+ORD929070,Siddharth Bose,XpressBees,,2026-02-08,,0.0,0,Not Shipped
+ORD556064,Shreya Malhotra,Amazon Logistics,2026-03-17,2026-03-20,2026-03-22,0.0,2,Delayed
+ORD397159,Rohan Nair,XpressBees,2026-02-16,2026-02-18,2026-02-20,0.0,2,Delayed
+ORD723742,Neha Singh,India Post,2026-05-23,2026-05-26,2026-05-26,0.0,0,On Time
+ORD460113,Rohan Desai,India Post,2026-03-11,2026-03-16,2026-03-16,0.0,0,On Time
+ORD351756,Varun Iyer,India Post,2026-05-29,2026-06-01,2026-06-01,0.0,0,On Time
+ORD539730,Divya Agarwal,Bluedart,2026-03-13,2026-03-14,2026-03-16,0.0,2,Delayed
+ORD376852,Gaurav Rao,Ekart,2026-01-08,2026-01-10,,0.0,0,Cancelled
+ORD850501,Priya Joshi,Amazon Logistics,2026-03-21,2026-03-26,2026-03-26,100.87,0,On Time
+ORD615705,Sneha Nair,Ekart,2026-06-24,2026-06-30,2026-06-30,0.0,0,On Time
+ORD902403,Sneha Bose,XpressBees,2026-01-21,2026-01-27,,0.0,0,In Transit
+ORD562396,Neha Sharma,Ekart,,2026-03-08,,0.0,0,Not Shipped
+ORD808627,Shreya Agarwal,DTDC,2026-02-17,2026-02-20,2026-02-25,0.0,5,Delayed
+ORD799271,Siddharth Khanna,India Post,2026-02-03,2026-02-09,2026-02-11,0.0,2,Delayed
+ORD713859,Meera Rao,XpressBees,2026-03-11,2026-03-16,2026-03-16,0.0,0,On Time
+ORD830206,Manish Singh,Amazon Logistics,2026-02-16,2026-02-22,,0.0,0,Cancelled
+ORD148140,Karan Patel,Amazon Logistics,2026-02-02,2026-02-06,,0.0,0,In Transit
+ORD606384,Varun Joshi,Bluedart,2026-04-30,2026-05-05,2026-05-05,84.73,0,On Time
+ORD366854,Pooja Chopra,DTDC,2026-01-12,2026-01-13,2026-01-13,0.0,0,On Time
+ORD231320,Harsh Singh,Bluedart,2026-02-04,2026-02-05,2026-02-05,0.0,0,On Time
+ORD939500,Saurabh Mehta,DTDC,,2026-05-01,,0.0,0,Not Shipped
+ORD915460,Karan Malhotra,Ekart,2026-05-20,2026-05-26,,0.0,0,In Transit
+ORD812449,Rahul Kumar,India Post,2026-02-19,2026-02-24,2026-02-24,0.0,0,On Time
+ORD745483,Saurabh Pillai,India Post,2026-07-28,2026-08-01,2026-08-01,0.0,0,On Time
+ORD355928,Kabir Desai,Amazon Logistics,2026-04-14,2026-04-18,2026-04-19,0.0,1,Delayed
+ORD769383,Kabir Desai,Delhivery,2026-02-22,2026-02-26,2026-02-26,0.0,0,On Time
+ORD782143,Sneha Gupta,XpressBees,,2026-07-01,,0.0,0,Not Shipped
+ORD549925,Ananya Khanna,DTDC,2026-07-09,2026-07-13,2026-07-13,0.0,0,On Time
+ORD386653,Riya Chopra,Ekart,,2026-05-13,,0.0,0,Not Shipped
+ORD946389,Kavya Agarwal,Bluedart,,2026-05-30,,0.0,0,Not Shipped
+ORD443220,Karan Singh,Ekart,2026-01-27,2026-01-28,,0.0,0,Cancelled
+ORD745383,Kavya Rao,Bluedart,2026-04-15,2026-04-18,2026-04-18,0.0,0,On Time
+ORD287629,Kabir Singh,Ekart,2026-07-23,2026-07-27,2026-07-27,0.0,0,On Time
+ORD552270,Ritu Rao,XpressBees,2026-07-19,2026-07-20,,129.24,0,In Transit
+ORD711999,Ananya Pillai,Ekart,2026-07-08,2026-07-10,,0.0,0,In Transit
+ORD738206,Rohan Nair,Bluedart,2026-03-04,2026-03-05,2026-03-05,0.0,0,On Time
+ORD295893,Manish Bose,DTDC,2026-05-14,2026-05-18,2026-05-18,0.0,0,On Time
+ORD894192,Nisha Saxena,Ekart,2026-05-04,2026-05-08,,0.0,0,Cancelled
+ORD872739,Karan Bose,Delhivery,2026-01-30,2026-02-01,,0.0,0,Cancelled
+ORD297400,Tanvi Bose,XpressBees,,2026-06-09,,0.0,0,Not Shipped
+ORD251884,Shreya Saxena,Delhivery,2026-04-18,2026-04-24,2026-04-24,0.0,0,On Time
+ORD524121,Pooja Malhotra,Amazon Logistics,2026-04-13,2026-04-18,,0.0,0,In Transit
+ORD340927,Priya Bose,Delhivery,2026-01-24,2026-01-28,2026-01-28,0.0,0,On Time
+ORD739830,Anjali Iyer,Amazon Logistics,2026-03-20,2026-03-23,2026-03-23,0.0,0,On Time
+ORD121305,Shreya Rao,Amazon Logistics,2026-05-10,2026-05-11,2026-05-11,0.0,0,On Time
+ORD735266,Divya Mehta,India Post,2026-01-31,2026-02-06,2026-02-06,0.0,0,On Time
+ORD218303,Varun Nair,Delhivery,2026-04-13,2026-04-18,2026-04-18,0.0,0,On Time
+ORD932326,Vikram Pillai,India Post,2026-05-16,2026-05-21,,0.0,0,Cancelled
+ORD293858,Ritu Khanna,India Post,2026-06-19,2026-06-20,2026-06-20,0.0,0,On Time
+ORD776341,Vikram Patel,Delhivery,2026-04-16,2026-04-17,2026-04-17,0.0,0,On Time
+ORD332990,Gaurav Agarwal,XpressBees,2026-01-31,2026-02-06,,0.0,0,In Transit
+ORD552035,Shreya Khanna,DTDC,2026-06-10,2026-06-11,,0.0,0,Cancelled
+ORD984410,Priya Pillai,India Post,2026-02-06,2026-02-09,2026-02-09,0.0,0,On Time
+ORD691370,Arjun Chopra,XpressBees,,2026-02-09,,0.0,0,Not Shipped
+ORD552271,Karan Verma,Delhivery,2026-05-16,2026-05-20,2026-05-20,0.0,0,On Time
+ORD661977,Divya Iyer,DTDC,2026-03-07,2026-03-08,2026-03-11,72.72,3,Delayed
+ORD587927,Varun Mehta,Ekart,2026-05-23,2026-05-25,2026-05-25,0.0,0,On Time
+ORD721202,Tanvi Iyer,Delhivery,2026-04-06,2026-04-09,2026-04-12,0.0,3,Delayed
+ORD647760,Arjun Iyer,Bluedart,2026-01-07,2026-01-12,,0.0,0,In Transit
+ORD656832,Rahul Reddy,Bluedart,2026-02-15,2026-02-21,2026-02-21,0.0,0,On Time
+ORD568056,Arjun Kumar,Ekart,2026-04-29,2026-05-01,2026-05-01,0.0,0,On Time
+ORD344959,Isha Saxena,DTDC,2026-02-01,2026-02-02,2026-02-02,0.0,0,On Time
+ORD672103,Nisha Desai,India Post,2026-06-18,2026-06-20,,0.0,0,In Transit
+ORD925247,Sneha Kumar,XpressBees,2026-02-09,2026-02-14,2026-02-14,0.0,0,On Time
+ORD756480,Pooja Mehta,Bluedart,2026-04-20,2026-04-23,2026-04-23,0.0,0,On Time
+ORD224608,Isha Sharma,DTDC,2026-07-30,2026-07-31,2026-07-31,0.0,0,On Time
+ORD444080,Manish Reddy,Ekart,2026-04-15,2026-04-20,,0.0,0,In Transit
+ORD607536,Kabir Rao,Delhivery,2026-07-31,2026-08-05,2026-08-05,0.0,0,On Time
+ORD545798,Saurabh Mehta,India Post,,2026-05-07,,0.0,0,Not Shipped
+ORD125239,Karan Gupta,XpressBees,2026-01-10,2026-01-16,,0.0,0,Cancelled
+ORD851113,Ananya Patel,XpressBees,2026-05-13,2026-05-15,2026-05-15,0.0,0,On Time
+ORD237846,Ritu Khanna,India Post,2026-04-25,2026-04-29,,0.0,0,Cancelled
+ORD405831,Aarav Bose,DTDC,,2026-02-21,,0.0,0,Not Shipped
+ORD303418,Ananya Sharma,XpressBees,2026-01-28,2026-02-02,2026-02-02,0.0,0,On Time
+ORD637087,Aditya Malhotra,Bluedart,2026-03-21,2026-03-25,2026-03-25,0.0,0,On Time
+ORD880825,Vikram Agarwal,Ekart,2026-03-14,2026-03-20,,0.0,0,In Transit
+ORD829560,Meera Nair,XpressBees,,2026-03-08,,0.0,0,Not Shipped
+ORD994676,Rohan Rao,Delhivery,2026-01-06,2026-01-12,2026-01-12,0.0,0,On Time
+ORD949548,Gaurav Singh,Bluedart,2026-06-01,2026-06-05,2026-06-05,0.0,0,On Time
+ORD658511,Harsh Chopra,Amazon Logistics,2026-06-19,2026-06-24,2026-06-29,0.0,5,Delayed
+ORD457960,Karan Verma,Delhivery,2026-01-21,2026-01-26,,0.0,0,In Transit
+ORD722408,Siddharth Kumar,Amazon Logistics,2026-03-08,2026-03-11,,0.0,0,Cancelled
+ORD370743,Isha Verma,XpressBees,2026-02-18,2026-02-24,2026-02-24,0.0,0,On Time
+ORD994683,Saurabh Saxena,Ekart,2026-02-21,2026-02-23,,0.0,0,Cancelled
+ORD806006,Kabir Sharma,Ekart,2026-03-03,2026-03-04,2026-03-06,0.0,2,Delayed
+ORD746501,Aarav Sharma,India Post,2026-04-07,2026-04-11,,0.0,0,In Transit
+ORD352303,Harsh Pillai,Amazon Logistics,2026-04-09,2026-04-11,2026-04-11,0.0,0,On Time
+ORD957530,Shreya Mehta,XpressBees,2026-01-19,2026-01-23,2026-01-23,0.0,0,On Time
+ORD122521,Harsh Bose,India Post,2026-07-20,2026-07-21,,0.0,0,In Transit
+ORD596004,Gaurav Malhotra,Amazon Logistics,2026-02-10,2026-02-11,2026-02-11,0.0,0,On Time
+ORD958939,Kavya Malhotra,XpressBees,2026-02-26,2026-03-03,,0.0,0,In Transit
+ORD308102,Sneha Bose,Delhivery,2026-01-18,2026-01-24,2026-01-29,171.65,5,Delayed
+ORD329562,Isha Sharma,Ekart,2026-04-16,2026-04-18,2026-04-18,0.0,0,On Time
+ORD991113,Akash Joshi,XpressBees,2026-06-06,2026-06-09,2026-06-09,0.0,0,On Time
+ORD333440,Siddharth Rao,Delhivery,2026-01-22,2026-01-23,2026-01-24,0.0,1,Delayed
+ORD455771,Nisha Joshi,XpressBees,2026-03-18,2026-03-24,2026-03-24,0.0,0,On Time
+ORD163880,Akash Saxena,Bluedart,2026-05-07,2026-05-10,2026-05-10,0.0,0,On Time
+ORD626936,Vikram Malhotra,Delhivery,2026-02-17,2026-02-18,,0.0,0,In Transit
+ORD712126,Ananya Khanna,Bluedart,2026-01-15,2026-01-20,2026-01-20,176.89,0,On Time
+ORD355020,Neha Agarwal,Delhivery,2026-07-13,2026-07-19,,0.0,0,In Transit
+ORD729858,Riya Agarwal,Amazon Logistics,2026-07-12,2026-07-18,,0.0,0,In Transit
+ORD657536,Manish Singh,Delhivery,2026-05-17,2026-05-18,,0.0,0,In Transit
+ORD254426,Kabir Kumar,Amazon Logistics,2026-05-29,2026-05-30,,0.0,0,Cancelled
+ORD914320,Neha Kumar,India Post,2026-07-09,2026-07-11,2026-07-13,0.0,2,Delayed
+ORD953877,Aarav Khanna,Delhivery,,2026-05-17,,0.0,0,Not Shipped
+ORD419258,Tanvi Khanna,India Post,2026-02-19,2026-02-22,,0.0,0,In Transit
+ORD676790,Siddharth Nair,DTDC,2026-06-07,2026-06-08,2026-06-11,0.0,3,Delayed
+ORD745868,Pooja Kumar,XpressBees,2026-03-19,2026-03-22,2026-03-22,0.0,0,On Time
+ORD664163,Nisha Joshi,Bluedart,2026-06-18,2026-06-24,2026-06-24,0.0,0,On Time
+ORD991904,Isha Nair,India Post,2026-02-26,2026-03-04,,158.03,0,In Transit
+ORD696000,Arjun Sharma,Ekart,2026-06-17,2026-06-21,2026-06-21,0.0,0,On Time
+ORD316418,Harsh Agarwal,DTDC,2026-03-08,2026-03-10,2026-03-10,0.0,0,On Time
+ORD392301,Isha Chopra,XpressBees,2026-02-26,2026-02-27,2026-03-04,0.0,5,Delayed
+ORD486788,Arjun Rao,Bluedart,2026-07-12,2026-07-14,2026-07-14,0.0,0,On Time
+ORD749338,Aarav Pillai,Bluedart,2026-06-27,2026-07-03,2026-07-03,0.0,0,On Time
+ORD298582,Manish Verma,DTDC,,2026-07-28,,0.0,0,Not Shipped
+ORD819604,Isha Reddy,XpressBees,2026-07-05,2026-07-08,,0.0,0,Cancelled
+ORD152156,Gaurav Nair,DTDC,2026-07-08,2026-07-10,2026-07-13,0.0,3,Delayed
+ORD369118,Isha Mehta,XpressBees,2026-04-26,2026-04-29,2026-04-29,0.0,0,On Time
+ORD920928,Varun Reddy,XpressBees,2026-05-07,2026-05-12,2026-05-12,0.0,0,On Time
+ORD536896,Rohan Nair,Amazon Logistics,2026-02-26,2026-03-02,2026-03-02,0.0,0,On Time
+ORD781444,Anjali Mehta,Bluedart,2026-07-25,2026-07-29,2026-07-29,0.0,0,On Time
+ORD251276,Shreya Bose,XpressBees,2026-05-26,2026-05-28,2026-05-28,0.0,0,On Time
+ORD777992,Riya Chopra,Bluedart,2026-06-09,2026-06-12,,0.0,0,In Transit
+ORD882217,Tanvi Nair,Bluedart,,2026-02-09,,0.0,0,Not Shipped
+ORD290352,Rahul Malhotra,India Post,2026-06-06,2026-06-07,2026-06-07,0.0,0,On Time
+ORD299193,Varun Chopra,Bluedart,,2026-03-03,,0.0,0,Not Shipped
+ORD876849,Riya Sharma,Delhivery,2026-05-02,2026-05-07,2026-05-08,0.0,1,Delayed
+ORD533434,Saurabh Chopra,DTDC,,2026-02-01,,0.0,0,Not Shipped
+ORD742882,Siddharth Sharma,India Post,2026-06-05,2026-06-10,2026-06-10,0.0,0,On Time
+ORD696732,Vikram Reddy,DTDC,2026-05-14,2026-05-19,2026-05-19,0.0,0,On Time
+ORD565198,Rohan Agarwal,Bluedart,2026-01-17,2026-01-23,,31.09,0,In Transit
+ORD234401,Harsh Agarwal,XpressBees,2026-06-24,2026-06-26,,0.0,0,In Transit
+ORD926918,Kavya Chopra,Delhivery,2026-01-28,2026-02-03,2026-02-03,0.0,0,On Time
+ORD693654,Riya Bose,DTDC,2026-07-21,2026-07-27,,0.0,0,Cancelled
+ORD516849,Meera Agarwal,Delhivery,2026-05-04,2026-05-05,2026-05-05,70.34,0,On Time
+ORD309126,Varun Joshi,DTDC,2026-01-14,2026-01-19,2026-01-22,0.0,3,Delayed
+ORD908081,Kabir Pillai,Ekart,2026-03-26,2026-03-31,2026-04-01,128.22,1,Delayed
+ORD899608,Arjun Rao,Ekart,,2026-07-13,,0.0,0,Not Shipped
+ORD701258,Tanvi Singh,Ekart,2026-01-17,2026-01-18,2026-01-18,0.0,0,On Time
+ORD727878,Gaurav Khanna,Bluedart,2026-03-21,2026-03-23,2026-03-23,0.0,0,On Time
+ORD168877,Vikram Gupta,XpressBees,2026-02-13,2026-02-14,2026-02-14,0.0,0,On Time
+ORD802712,Arjun Gupta,Amazon Logistics,2026-03-15,2026-03-17,2026-03-18,0.0,1,Delayed
+ORD604789,Akash Bose,Amazon Logistics,2026-05-25,2026-05-29,,0.0,0,In Transit
+ORD499354,Arjun Agarwal,India Post,2026-02-24,2026-03-02,,0.0,0,Cancelled
+ORD769861,Riya Rao,India Post,2026-04-08,2026-04-11,,0.0,0,In Transit
+ORD792398,Saurabh Nair,DTDC,2026-05-02,2026-05-05,2026-05-05,0.0,0,On Time
+ORD179378,Ritu Sharma,DTDC,,2026-05-20,,0.0,0,Not Shipped
+ORD262839,Saurabh Saxena,Amazon Logistics,2026-02-22,2026-02-24,2026-02-24,0.0,0,On Time
+ORD770318,Varun Verma,Delhivery,2026-07-01,2026-07-03,2026-07-03,0.0,0,On Time
+ORD826406,Rahul Iyer,XpressBees,2026-02-25,2026-03-03,2026-03-03,0.0,0,On Time
+ORD439896,Rohan Joshi,XpressBees,2026-02-16,2026-02-17,2026-02-17,0.0,0,On Time
+ORD609172,Sneha Singh,Bluedart,,2026-04-23,,0.0,0,Not Shipped
+ORD669222,Varun Joshi,Ekart,2026-05-14,2026-05-20,2026-05-20,103.87,0,On Time
+ORD939317,Meera Iyer,Bluedart,2026-04-26,2026-04-27,2026-04-27,0.0,0,On Time
+ORD388789,Arjun Khanna,Delhivery,2026-07-23,2026-07-26,2026-07-26,0.0,0,On Time
+ORD447454,Ananya Kumar,Delhivery,2026-03-10,2026-03-12,2026-03-12,0.0,0,On Time
+ORD773528,Gaurav Singh,Bluedart,,2026-07-31,,0.0,0,Not Shipped
+ORD544922,Shreya Reddy,DTDC,2026-06-14,2026-06-20,,0.0,0,Cancelled
+ORD148303,Isha Joshi,Ekart,2026-01-19,2026-01-21,2026-01-21,0.0,0,On Time
+ORD772637,Karan Saxena,XpressBees,2026-03-12,2026-03-15,2026-03-15,0.0,0,On Time
+ORD525558,Kabir Singh,DTDC,2026-07-25,2026-07-31,2026-07-31,0.0,0,On Time
+ORD767370,Vikram Khanna,XpressBees,2026-07-03,2026-07-05,,0.0,0,Cancelled
+ORD110945,Riya Chopra,DTDC,2026-03-09,2026-03-15,2026-03-15,0.0,0,On Time
+ORD554963,Varun Saxena,Amazon Logistics,2026-05-19,2026-05-21,2026-05-23,0.0,2,Delayed
+ORD919498,Kabir Verma,India Post,2026-05-16,2026-05-21,2026-05-21,61.15,0,On Time
+ORD466496,Siddharth Kumar,Delhivery,2026-06-03,2026-06-04,,0.0,0,In Transit
+ORD717384,Anjali Desai,XpressBees,2026-02-25,2026-02-27,,0.0,0,Cancelled
+ORD406364,Vikram Mehta,India Post,,2026-07-03,,0.0,0,Not Shipped
+ORD270629,Riya Mehta,XpressBees,2026-07-12,2026-07-16,2026-07-17,0.0,1,Delayed
+ORD172187,Harsh Desai,Delhivery,2026-02-25,2026-03-02,2026-03-02,0.0,0,On Time
+ORD577667,Karan Bose,Ekart,2026-06-21,2026-06-25,,0.0,0,Cancelled
+ORD644011,Akash Joshi,Delhivery,2026-07-12,2026-07-15,,0.0,0,In Transit
+ORD738196,Nisha Pillai,India Post,2026-06-12,2026-06-18,2026-06-18,0.0,0,On Time
+ORD182676,Ritu Agarwal,Ekart,2026-03-28,2026-04-02,2026-04-02,0.0,0,On Time
+ORD790130,Harsh Gupta,Amazon Logistics,2026-02-21,2026-02-22,2026-02-22,0.0,0,On Time
+ORD653080,Meera Chopra,DTDC,2026-06-22,2026-06-24,2026-06-24,0.0,0,On Time
+ORD861733,Gaurav Joshi,DTDC,2026-05-02,2026-05-07,2026-05-07,0.0,0,On Time
+ORD254610,Meera Bose,Ekart,2026-02-28,2026-03-02,2026-03-03,122.59,1,Delayed
+ORD908842,Priya Bose,India Post,2026-02-06,2026-02-09,2026-02-09,0.0,0,On Time
+ORD876367,Saurabh Bose,India Post,2026-07-20,2026-07-25,2026-07-25,0.0,0,On Time
+ORD664655,Nisha Verma,DTDC,2026-06-29,2026-07-03,2026-07-03,0.0,0,On Time
+ORD367352,Saurabh Patel,Ekart,2026-05-01,2026-05-05,2026-05-05,0.0,0,On Time
+ORD107361,Harsh Mehta,Ekart,2026-07-14,2026-07-20,2026-07-20,0.0,0,On Time
+ORD382607,Karan Khanna,Ekart,2026-07-30,2026-08-04,,0.0,0,Cancelled
+ORD487180,Shreya Kumar,Amazon Logistics,2026-04-02,2026-04-03,,0.0,0,In Transit
+ORD264497,Kavya Nair,Delhivery,2026-02-16,2026-02-17,2026-02-17,0.0,0,On Time
+ORD183564,Aditya Rao,India Post,2026-02-04,2026-02-06,2026-02-06,63.05,0,On Time
+ORD366878,Anjali Kumar,Amazon Logistics,,2026-07-17,,0.0,0,Not Shipped
+ORD526024,Riya Singh,Delhivery,,2026-04-16,,0.0,0,Not Shipped
+ORD620059,Neha Khanna,XpressBees,,2026-03-22,,0.0,0,Not Shipped
+ORD838516,Kavya Malhotra,Ekart,2026-04-19,2026-04-22,2026-04-22,30.45,0,On Time
+ORD277443,Aarav Pillai,DTDC,2026-07-26,2026-07-31,2026-08-01,0.0,1,Delayed
+ORD355512,Kabir Malhotra,Amazon Logistics,2026-05-07,2026-05-12,2026-05-17,0.0,5,Delayed
+ORD744312,Vikram Pillai,Delhivery,2026-01-05,2026-01-07,2026-01-07,0.0,0,On Time
+ORD203245,Divya Bose,Delhivery,2026-06-17,2026-06-22,2026-06-22,0.0,0,On Time
+ORD216506,Arjun Mehta,Amazon Logistics,,2026-03-06,,0.0,0,Not Shipped
+ORD393680,Pooja Chopra,Ekart,2026-06-18,2026-06-20,,0.0,0,Cancelled
+ORD729463,Divya Sharma,Delhivery,2026-05-24,2026-05-28,2026-05-28,0.0,0,On Time
+ORD891457,Kabir Rao,Ekart,2026-06-04,2026-06-06,2026-06-06,0.0,0,On Time
+ORD417646,Nisha Joshi,Amazon Logistics,,2026-03-13,,0.0,0,Not Shipped
+ORD110990,Pooja Chopra,Ekart,2026-07-12,2026-07-14,,0.0,0,Cancelled
+ORD757333,Varun Khanna,Amazon Logistics,,2026-03-31,,0.0,0,Not Shipped
+ORD770725,Manish Sharma,Ekart,,2026-07-11,,0.0,0,Not Shipped
+ORD426057,Ritu Singh,India Post,2026-02-13,2026-02-14,,0.0,0,In Transit
+ORD155425,Manish Saxena,Delhivery,2026-05-13,2026-05-16,,0.0,0,In Transit
+ORD515827,Anjali Malhotra,India Post,,2026-07-27,,0.0,0,Not Shipped
+ORD228710,Rohan Khanna,DTDC,2026-03-15,2026-03-17,2026-03-20,0.0,3,Delayed
+ORD530468,Arjun Agarwal,DTDC,2026-06-03,2026-06-05,2026-06-05,0.0,0,On Time
+ORD362125,Rohan Iyer,DTDC,2026-05-15,2026-05-21,2026-05-23,0.0,2,Delayed
+ORD411327,Divya Iyer,Bluedart,2026-05-06,2026-05-12,,0.0,0,Cancelled
+ORD305282,Riya Pillai,Bluedart,2026-04-30,2026-05-06,,0.0,0,In Transit
+ORD863923,Vikram Mehta,Bluedart,2026-02-08,2026-02-10,,0.0,0,In Transit
+ORD382795,Meera Desai,DTDC,2026-01-20,2026-01-23,2026-01-23,0.0,0,On Time
+ORD335545,Priya Joshi,Bluedart,,2026-06-05,,0.0,0,Not Shipped
+ORD793948,Ananya Verma,India Post,,2026-03-31,,0.0,0,Not Shipped
+ORD656322,Rahul Iyer,XpressBees,2026-01-20,2026-01-24,,0.0,0,In Transit
+ORD283362,Divya Chopra,Bluedart,2026-01-07,2026-01-09,,0.0,0,In Transit
+ORD738331,Harsh Gupta,DTDC,2026-03-03,2026-03-09,2026-03-09,0.0,0,On Time
+ORD758102,Gaurav Pillai,Delhivery,2026-06-17,2026-06-19,2026-06-19,0.0,0,On Time
+ORD617902,Manish Rao,Delhivery,2026-05-30,2026-06-04,,0.0,0,Cancelled
+ORD335212,Karan Bose,India Post,,2026-07-05,,0.0,0,Not Shipped
+ORD444172,Kabir Bose,Ekart,2026-06-23,2026-06-25,2026-06-25,0.0,0,On Time
+ORD921140,Isha Desai,Bluedart,2026-04-23,2026-04-27,2026-04-27,0.0,0,On Time
+ORD120960,Harsh Pillai,Ekart,2026-04-14,2026-04-19,,0.0,0,In Transit
+ORD482903,Manish Nair,DTDC,2026-06-03,2026-06-07,,0.0,0,In Transit
+ORD372784,Meera Bose,Amazon Logistics,2026-06-22,2026-06-23,,0.0,0,In Transit
+ORD630286,Gaurav Rao,Ekart,,2026-04-09,,0.0,0,Not Shipped
+ORD689564,Gaurav Iyer,DTDC,,2026-02-01,,0.0,0,Not Shipped
+ORD332281,Riya Chopra,DTDC,2026-07-05,2026-07-07,2026-07-07,0.0,0,On Time
+ORD282012,Ananya Agarwal,DTDC,,2026-07-04,,94.39,0,Not Shipped
+ORD146440,Priya Patel,Bluedart,2026-03-20,2026-03-24,2026-03-24,0.0,0,On Time
+ORD660519,Siddharth Khanna,XpressBees,2026-07-23,2026-07-25,2026-07-25,0.0,0,On Time
+ORD847582,Akash Gupta,Ekart,2026-07-17,2026-07-23,2026-07-25,0.0,2,Delayed
+ORD787195,Divya Reddy,DTDC,2026-03-27,2026-03-31,2026-04-05,0.0,5,Delayed
+ORD567433,Karan Verma,Ekart,2026-04-09,2026-04-10,2026-04-11,0.0,1,Delayed
+ORD921024,Vikram Desai,DTDC,2026-04-24,2026-04-28,2026-04-28,0.0,0,On Time
+ORD704555,Siddharth Bose,Bluedart,2026-05-22,2026-05-26,2026-05-26,0.0,0,On Time
+ORD501488,Anjali Gupta,DTDC,2026-04-24,2026-04-27,2026-04-27,0.0,0,On Time
+ORD723398,Sneha Singh,DTDC,2026-05-29,2026-05-30,2026-05-30,0.0,0,On Time
+ORD845964,Nisha Bose,Ekart,2026-04-23,2026-04-29,2026-04-29,0.0,0,On Time
+ORD962806,Isha Bose,Bluedart,2026-06-24,2026-06-25,2026-06-25,0.0,0,On Time
+ORD575178,Gaurav Iyer,Delhivery,2026-06-03,2026-06-07,2026-06-08,0.0,1,Delayed
+ORD416298,Riya Reddy,Delhivery,,2026-06-09,,0.0,0,Not Shipped
+ORD359630,Neha Malhotra,Delhivery,2026-01-19,2026-01-22,2026-01-22,0.0,0,On Time
+ORD476806,Aarav Kumar,Delhivery,2026-01-08,2026-01-09,2026-01-09,0.0,0,On Time
+ORD619498,Vikram Nair,Delhivery,2026-04-26,2026-04-30,2026-04-30,0.0,0,On Time
+ORD346905,Vikram Bose,Amazon Logistics,,2026-06-14,,0.0,0,Not Shipped
+ORD772519,Gaurav Desai,Amazon Logistics,,2026-04-02,,0.0,0,Not Shipped
+ORD556745,Harsh Reddy,Amazon Logistics,,2026-03-20,,141.63,0,Not Shipped
+ORD209953,Priya Saxena,DTDC,2026-07-26,2026-08-01,2026-08-01,0.0,0,On Time
+ORD525614,Varun Malhotra,Bluedart,2026-06-29,2026-06-30,,0.0,0,Cancelled
+ORD751935,Kavya Patel,XpressBees,2026-05-01,2026-05-03,2026-05-05,0.0,2,Delayed
+ORD930583,Aarav Sharma,Delhivery,2026-03-30,2026-03-31,2026-03-31,0.0,0,On Time
+ORD428184,Rohan Patel,Ekart,2026-06-14,2026-06-16,2026-06-16,0.0,0,On Time
+ORD527438,Ananya Nair,Bluedart,2026-04-14,2026-04-20,2026-04-20,164.48,0,On Time
+ORD791694,Arjun Verma,DTDC,2026-01-11,2026-01-16,2026-01-16,0.0,0,On Time
+ORD986012,Vikram Saxena,India Post,,2026-08-02,,0.0,0,Not Shipped
+ORD213568,Rahul Chopra,Delhivery,2026-02-14,2026-02-19,,0.0,0,In Transit
+ORD954158,Kavya Verma,Bluedart,2026-04-13,2026-04-15,2026-04-15,0.0,0,On Time
+ORD226395,Arjun Sharma,Delhivery,2026-01-07,2026-01-08,2026-01-08,0.0,0,On Time
+ORD231113,Saurabh Patel,DTDC,2026-02-12,2026-02-14,,0.0,0,In Transit
+ORD516209,Siddharth Saxena,Bluedart,2026-03-15,2026-03-21,2026-03-22,0.0,1,Delayed
+ORD716062,Vikram Chopra,Ekart,2026-01-31,2026-02-01,2026-02-01,0.0,0,On Time
+ORD270503,Sneha Khanna,Ekart,2026-06-13,2026-06-18,2026-06-18,0.0,0,On Time
+ORD170060,Ananya Kumar,XpressBees,2026-02-15,2026-02-20,,0.0,0,In Transit
+ORD247693,Siddharth Malhotra,Bluedart,2026-01-29,2026-02-03,2026-02-03,0.0,0,On Time
+ORD247634,Ananya Verma,Amazon Logistics,2026-05-19,2026-05-25,2026-05-25,0.0,0,On Time
+ORD289623,Arjun Sharma,XpressBees,2026-04-07,2026-04-13,2026-04-13,0.0,0,On Time
+ORD497887,Karan Patel,India Post,2026-07-20,2026-07-25,2026-07-25,0.0,0,On Time
+ORD574063,Isha Sharma,India Post,,2026-07-19,,128.87,0,Not Shipped
+ORD828029,Neha Chopra,India Post,2026-07-30,2026-07-31,2026-07-31,0.0,0,On Time
+ORD724318,Riya Mehta,XpressBees,2026-07-09,2026-07-11,,0.0,0,Cancelled
+ORD352204,Kavya Pillai,Bluedart,2026-04-20,2026-04-22,,0.0,0,In Transit
+ORD684608,Kabir Malhotra,Ekart,,2026-04-27,,0.0,0,Not Shipped
+ORD718756,Riya Bose,Delhivery,2026-05-08,2026-05-10,2026-05-12,138.15,2,Delayed
+ORD180959,Arjun Nair,Amazon Logistics,2026-04-18,2026-04-21,2026-04-21,0.0,0,On Time
+ORD302006,Siddharth Rao,India Post,2026-02-26,2026-03-02,,0.0,0,Cancelled
+ORD153595,Isha Verma,XpressBees,2026-05-26,2026-05-27,,0.0,0,Cancelled
+ORD263450,Vikram Khanna,Ekart,,2026-01-28,,0.0,0,Not Shipped
+ORD717286,Shreya Patel,Bluedart,2026-02-12,2026-02-18,2026-02-23,0.0,5,Delayed
+ORD525239,Ananya Bose,India Post,2026-04-09,2026-04-13,2026-04-13,0.0,0,On Time
+ORD537211,Rohan Pillai,Amazon Logistics,,2026-07-02,,0.0,0,Not Shipped
+ORD134939,Priya Singh,Bluedart,2026-05-11,2026-05-13,,0.0,0,Cancelled
+ORD432044,Manish Khanna,Delhivery,2026-06-27,2026-06-29,2026-06-29,0.0,0,On Time
+ORD931879,Rohan Chopra,XpressBees,2026-02-15,2026-02-17,2026-02-17,0.0,0,On Time
+ORD326204,Neha Gupta,Amazon Logistics,2026-07-12,2026-07-16,2026-07-16,0.0,0,On Time
+ORD255539,Ananya Saxena,Delhivery,,2026-02-23,,0.0,0,Not Shipped
+ORD802173,Saurabh Gupta,Delhivery,2026-04-24,2026-04-27,2026-04-27,0.0,0,On Time
+ORD363626,Kavya Malhotra,Ekart,2026-05-22,2026-05-26,2026-05-26,0.0,0,On Time
+ORD407675,Nisha Bose,DTDC,2026-07-18,2026-07-20,,0.0,0,In Transit
+ORD104692,Riya Chopra,DTDC,2026-01-18,2026-01-23,,0.0,0,In Transit
+ORD845476,Shreya Pillai,XpressBees,2026-07-27,2026-07-29,2026-07-30,0.0,1,Delayed
+ORD274853,Rohan Rao,Bluedart,2026-06-04,2026-06-08,2026-06-08,0.0,0,On Time
+ORD382530,Kabir Khanna,India Post,2026-03-04,2026-03-09,,0.0,0,In Transit
+ORD637177,Saurabh Rao,Amazon Logistics,2026-02-10,2026-02-12,2026-02-12,0.0,0,On Time
+ORD562744,Rahul Khanna,DTDC,,2026-04-29,,0.0,0,Not Shipped
+ORD587243,Kabir Pillai,India Post,2026-01-16,2026-01-20,2026-01-20,0.0,0,On Time
+ORD416797,Aarav Sharma,Delhivery,2026-04-12,2026-04-14,2026-04-16,0.0,2,Delayed
+ORD266071,Kavya Pillai,XpressBees,2026-03-03,2026-03-09,,114.12,0,In Transit
+ORD978523,Neha Joshi,DTDC,2026-06-29,2026-07-03,2026-07-06,0.0,3,Delayed
+ORD664024,Manish Mehta,DTDC,2026-02-08,2026-02-12,2026-02-12,0.0,0,On Time
+ORD878976,Rahul Agarwal,DTDC,,2026-07-20,,179.45,0,Not Shipped
+ORD457705,Aditya Joshi,Delhivery,2026-05-02,2026-05-04,2026-05-05,0.0,1,Delayed
+ORD338079,Akash Joshi,India Post,2026-06-09,2026-06-15,2026-06-15,0.0,0,On Time
+ORD163653,Siddharth Malhotra,Amazon Logistics,2026-01-21,2026-01-22,,0.0,0,Cancelled
+ORD576180,Isha Patel,DTDC,2026-05-10,2026-05-16,,0.0,0,In Transit
+ORD348245,Ritu Joshi,DTDC,,2026-07-07,,0.0,0,Not Shipped
+ORD636073,Akash Singh,Amazon Logistics,2026-03-13,2026-03-19,2026-03-19,0.0,0,On Time
+ORD880768,Saurabh Singh,Ekart,2026-05-24,2026-05-29,,0.0,0,In Transit
+ORD211380,Tanvi Iyer,Ekart,2026-07-21,2026-07-23,2026-07-23,0.0,0,On Time
+ORD501464,Siddharth Malhotra,Bluedart,2026-05-03,2026-05-04,2026-05-05,0.0,1,Delayed
+ORD652650,Manish Mehta,DTDC,2026-07-22,2026-07-28,,0.0,0,Cancelled
+ORD897749,Ananya Chopra,India Post,2026-02-01,2026-02-03,2026-02-05,0.0,2,Delayed
+ORD813385,Meera Desai,Ekart,,2026-06-20,,0.0,0,Not Shipped
+ORD491446,Harsh Malhotra,India Post,2026-03-02,2026-03-08,,0.0,0,Cancelled
+ORD586950,Varun Mehta,India Post,2026-04-22,2026-04-25,2026-04-25,0.0,0,On Time
+ORD999601,Shreya Joshi,Bluedart,2026-06-07,2026-06-13,2026-06-13,0.0,0,On Time
+ORD278117,Vikram Malhotra,XpressBees,2026-02-07,2026-02-09,2026-02-09,0.0,0,On Time
+ORD646031,Ananya Pillai,Amazon Logistics,2026-02-27,2026-03-02,2026-03-02,0.0,0,On Time
+ORD319376,Rohan Chopra,Bluedart,,2026-06-11,,0.0,0,Not Shipped
+ORD669827,Siddharth Rao,India Post,,2026-07-06,,0.0,0,Not Shipped
+ORD302219,Ananya Iyer,Amazon Logistics,2026-06-01,2026-06-05,,0.0,0,In Transit
+ORD210216,Vikram Pillai,Ekart,2026-02-23,2026-02-25,2026-02-25,0.0,0,On Time
+ORD872648,Saurabh Agarwal,Delhivery,,2026-04-01,,114.44,0,Not Shipped
+ORD406517,Ananya Gupta,XpressBees,2026-04-24,2026-04-26,,0.0,0,In Transit
+ORD525529,Varun Gupta,Bluedart,2026-01-28,2026-02-03,2026-02-03,0.0,0,On Time
+ORD852417,Saurabh Saxena,Ekart,2026-05-01,2026-05-05,,0.0,0,In Transit
+ORD837902,Ananya Mehta,Bluedart,2026-03-19,2026-03-25,,0.0,0,Cancelled
+ORD638712,Rahul Reddy,Ekart,,2026-07-25,,0.0,0,Not Shipped
+ORD360400,Arjun Sharma,Ekart,2026-07-24,2026-07-25,,0.0,0,Cancelled
+ORD642985,Nisha Pillai,India Post,2026-05-17,2026-05-19,,0.0,0,Cancelled
+ORD636828,Aditya Sharma,Amazon Logistics,2026-03-09,2026-03-10,2026-03-10,0.0,0,On Time
+ORD719482,Priya Reddy,Amazon Logistics,2026-07-18,2026-07-23,2026-07-24,0.0,1,Delayed
+ORD892453,Shreya Sharma,Delhivery,,2026-06-10,,0.0,0,Not Shipped
+ORD851491,Karan Kumar,DTDC,,2026-05-19,,0.0,0,Not Shipped
+ORD856194,Riya Chopra,DTDC,2026-05-09,2026-05-13,2026-05-14,0.0,1,Delayed
+ORD407529,Tanvi Verma,Ekart,,2026-06-08,,0.0,0,Not Shipped
+ORD365336,Tanvi Malhotra,Ekart,2026-01-15,2026-01-17,2026-01-20,0.0,3,Delayed
+ORD681283,Priya Joshi,DTDC,,2026-06-07,,0.0,0,Not Shipped
+ORD731480,Shreya Reddy,XpressBees,,2026-03-23,,0.0,0,Not Shipped
+ORD440207,Anjali Malhotra,Bluedart,,2026-06-02,,0.0,0,Not Shipped
+ORD742349,Sneha Desai,Amazon Logistics,2026-05-06,2026-05-08,2026-05-08,0.0,0,On Time
+ORD962941,Isha Joshi,Ekart,2026-04-16,2026-04-22,2026-04-23,0.0,1,Delayed
+ORD827789,Tanvi Pillai,DTDC,2026-02-10,2026-02-15,,0.0,0,Cancelled
+ORD859492,Tanvi Gupta,India Post,,2026-05-17,,0.0,0,Not Shipped
+ORD578467,Gaurav Verma,Bluedart,2026-04-17,2026-04-23,,0.0,0,Cancelled
+ORD760281,Priya Verma,Bluedart,2026-04-20,2026-04-26,2026-04-26,0.0,0,On Time
+ORD837880,Isha Saxena,Amazon Logistics,,2026-06-09,,0.0,0,Not Shipped
+ORD218037,Shreya Mehta,DTDC,2026-04-22,2026-04-26,2026-04-26,0.0,0,On Time
+ORD897392,Ritu Pillai,Ekart,2026-02-01,2026-02-05,2026-02-08,0.0,3,Delayed
+ORD191942,Neha Malhotra,Amazon Logistics,2026-05-17,2026-05-23,2026-05-25,0.0,2,Delayed
+ORD537582,Kabir Desai,Ekart,2026-01-05,2026-01-10,2026-01-10,0.0,0,On Time
+ORD521044,Kabir Pillai,India Post,2026-02-17,2026-02-23,2026-02-23,0.0,0,On Time
+ORD859910,Meera Khanna,XpressBees,2026-06-14,2026-06-15,,0.0,0,In Transit
+ORD370593,Saurabh Reddy,XpressBees,2026-07-30,2026-08-03,2026-08-03,0.0,0,On Time
+ORD446704,Isha Gupta,DTDC,2026-04-30,2026-05-06,2026-05-06,0.0,0,On Time
+ORD100193,Akash Mehta,Delhivery,,2026-03-26,,0.0,0,Not Shipped
+ORD944919,Akash Sharma,Bluedart,2026-05-30,2026-06-03,,0.0,0,In Transit
+ORD226252,Harsh Malhotra,Delhivery,,2026-01-31,,0.0,0,Not Shipped
+ORD774048,Isha Kumar,XpressBees,2026-07-24,2026-07-27,,0.0,0,Cancelled
+ORD873276,Tanvi Reddy,Amazon Logistics,2026-03-27,2026-03-31,2026-04-03,0.0,3,Delayed
+ORD609916,Siddharth Pillai,Amazon Logistics,2026-02-09,2026-02-11,2026-02-13,0.0,2,Delayed
+ORD752125,Isha Agarwal,Bluedart,2026-07-03,2026-07-09,2026-07-09,0.0,0,On Time
+ORD646523,Arjun Malhotra,XpressBees,2026-01-14,2026-01-19,2026-01-19,0.0,0,On Time
+ORD632294,Neha Malhotra,Amazon Logistics,2026-06-08,2026-06-14,,0.0,0,Cancelled
+ORD301475,Anjali Chopra,Amazon Logistics,2026-03-03,2026-03-09,2026-03-10,0.0,1,Delayed
+ORD534303,Sneha Rao,XpressBees,2026-04-25,2026-04-27,2026-04-27,0.0,0,On Time
+ORD127211,Neha Agarwal,Bluedart,2026-04-16,2026-04-17,2026-04-17,0.0,0,On Time
+ORD178208,Sneha Agarwal,Delhivery,2026-07-09,2026-07-15,,0.0,0,In Transit
+ORD944601,Rahul Agarwal,Ekart,2026-01-10,2026-01-12,2026-01-14,0.0,2,Delayed
+ORD138611,Manish Khanna,Amazon Logistics,2026-01-26,2026-01-27,2026-01-27,0.0,0,On Time
+ORD776402,Arjun Joshi,Delhivery,2026-03-04,2026-03-08,2026-03-11,0.0,3,Delayed
+ORD837411,Kabir Desai,XpressBees,2026-05-24,2026-05-30,2026-06-02,0.0,3,Delayed
+ORD871781,Manish Patel,Amazon Logistics,2026-01-20,2026-01-25,,0.0,0,In Transit
+ORD300199,Aarav Khanna,Bluedart,2026-07-07,2026-07-11,,0.0,0,In Transit
+ORD349841,Arjun Singh,XpressBees,,2026-06-23,,0.0,0,Not Shipped
+ORD769970,Gaurav Patel,XpressBees,2026-03-23,2026-03-26,,0.0,0,In Transit
+ORD920569,Riya Rao,DTDC,2026-07-14,2026-07-20,2026-07-20,0.0,0,On Time
+ORD279516,Shreya Nair,Delhivery,2026-05-29,2026-06-04,2026-06-04,0.0,0,On Time
+ORD362422,Akash Reddy,India Post,2026-06-03,2026-06-06,2026-06-06,0.0,0,On Time
+ORD337705,Manish Pillai,Ekart,2026-05-02,2026-05-08,,0.0,0,Cancelled
+ORD985447,Nisha Rao,Amazon Logistics,2026-05-19,2026-05-21,,0.0,0,Cancelled
+ORD478542,Shreya Verma,Amazon Logistics,2026-06-12,2026-06-16,2026-06-16,0.0,0,On Time
+ORD920835,Vikram Patel,Delhivery,,2026-04-27,,0.0,0,Not Shipped
+ORD694849,Anjali Iyer,Amazon Logistics,2026-03-20,2026-03-26,2026-03-26,0.0,0,On Time
+ORD141120,Meera Iyer,XpressBees,2026-04-21,2026-04-25,2026-04-25,0.0,0,On Time
+ORD248865,Pooja Pillai,Bluedart,2026-04-23,2026-04-28,2026-04-28,0.0,0,On Time
+ORD978017,Karan Rao,Ekart,2026-06-25,2026-06-29,2026-06-29,0.0,0,On Time
+ORD768460,Akash Khanna,Ekart,2026-02-17,2026-02-23,2026-02-25,0.0,2,Delayed
+ORD671710,Varun Agarwal,DTDC,2026-05-29,2026-05-30,2026-05-30,0.0,0,On Time
+ORD833694,Anjali Rao,XpressBees,,2026-07-25,,0.0,0,Not Shipped
+ORD672511,Kabir Bose,DTDC,2026-05-10,2026-05-16,2026-05-16,0.0,0,On Time
+ORD992644,Shreya Gupta,Amazon Logistics,2026-04-16,2026-04-18,2026-04-18,111.02,0,On Time
+ORD722321,Aarav Joshi,Amazon Logistics,2026-01-29,2026-02-04,,0.0,0,In Transit
+ORD166863,Sneha Singh,Amazon Logistics,2026-01-22,2026-01-27,,0.0,0,Cancelled
+ORD560130,Ananya Nair,DTDC,2026-07-18,2026-07-22,2026-07-22,0.0,0,On Time
+ORD865040,Ananya Nair,Bluedart,2026-01-18,2026-01-21,2026-01-24,0.0,3,Delayed
+ORD578856,Manish Chopra,Bluedart,2026-01-30,2026-02-04,2026-02-04,0.0,0,On Time
+ORD528649,Isha Nair,Delhivery,2026-01-25,2026-01-31,2026-01-31,0.0,0,On Time
+ORD714592,Meera Saxena,Bluedart,2026-02-01,2026-02-03,2026-02-03,0.0,0,On Time
+ORD939946,Neha Malhotra,Delhivery,2026-04-05,2026-04-11,,0.0,0,Cancelled
+ORD402434,Shreya Mehta,XpressBees,2026-07-25,2026-07-31,,0.0,0,Cancelled
+ORD131063,Anjali Malhotra,XpressBees,2026-05-30,2026-06-03,,0.0,0,Cancelled
+ORD918144,Siddharth Bose,Ekart,2026-06-24,2026-06-30,,0.0,0,Cancelled
+ORD366296,Rohan Reddy,Ekart,2026-04-28,2026-04-29,2026-04-29,0.0,0,On Time
+ORD812991,Tanvi Desai,DTDC,2026-05-29,2026-06-04,,0.0,0,In Transit
+ORD294607,Manish Agarwal,Delhivery,2026-04-13,2026-04-14,,0.0,0,Cancelled
+ORD558768,Aditya Reddy,India Post,2026-01-18,2026-01-22,,0.0,0,Cancelled
+ORD347600,Ananya Malhotra,XpressBees,2026-03-08,2026-03-13,,0.0,0,In Transit
+ORD137939,Meera Agarwal,DTDC,2026-07-13,2026-07-19,2026-07-19,0.0,0,On Time
+ORD660077,Akash Khanna,Delhivery,2026-07-12,2026-07-13,2026-07-13,0.0,0,On Time
+ORD699958,Aarav Malhotra,Delhivery,2026-06-01,2026-06-05,2026-06-06,0.0,1,Delayed
+ORD946309,Shreya Desai,India Post,2026-05-22,2026-05-27,,0.0,0,Cancelled
+ORD584469,Manish Khanna,DTDC,2026-05-28,2026-05-29,2026-05-29,0.0,0,On Time
+ORD668977,Sneha Gupta,Amazon Logistics,,2026-04-08,,0.0,0,Not Shipped
+ORD923354,Ananya Saxena,Amazon Logistics,2026-05-08,2026-05-09,,0.0,0,Cancelled
+ORD878761,Saurabh Verma,Amazon Logistics,2026-05-31,2026-06-02,2026-06-02,0.0,0,On Time
+ORD250268,Vikram Iyer,Bluedart,2026-01-29,2026-01-30,2026-01-30,0.0,0,On Time
+ORD984293,Varun Nair,Bluedart,2026-06-25,2026-06-30,2026-06-30,0.0,0,On Time
+ORD380932,Kavya Khanna,Bluedart,2026-05-07,2026-05-08,2026-05-08,0.0,0,On Time
+ORD777233,Tanvi Sharma,Delhivery,2026-05-27,2026-05-31,2026-06-03,0.0,3,Delayed
+ORD915158,Karan Rao,Delhivery,2026-07-17,2026-07-20,2026-07-20,0.0,0,On Time
+ORD219565,Manish Pillai,Amazon Logistics,2026-04-04,2026-04-09,2026-04-09,0.0,0,On Time
+ORD826888,Kavya Saxena,Amazon Logistics,2026-05-13,2026-05-16,2026-05-16,0.0,0,On Time
+ORD597305,Vikram Reddy,India Post,2026-01-29,2026-02-03,,0.0,0,Cancelled
+ORD776758,Vikram Singh,Amazon Logistics,2026-02-02,2026-02-03,2026-02-03,0.0,0,On Time
+ORD955267,Riya Khanna,Ekart,2026-05-23,2026-05-25,2026-05-28,174.53,3,Delayed
+ORD571777,Kabir Saxena,Delhivery,2026-04-03,2026-04-08,2026-04-08,0.0,0,On Time
+ORD610094,Aditya Malhotra,DTDC,2026-02-14,2026-02-15,2026-02-15,0.0,0,On Time
+ORD647025,Rahul Bose,Amazon Logistics,2026-04-12,2026-04-14,,0.0,0,In Transit
+ORD686455,Tanvi Chopra,Bluedart,2026-03-02,2026-03-05,,0.0,0,Cancelled
+ORD534714,Rohan Kumar,Amazon Logistics,2026-04-20,2026-04-22,2026-04-22,0.0,0,On Time
+ORD397148,Akash Joshi,Amazon Logistics,2026-03-26,2026-04-01,2026-04-01,0.0,0,On Time
+ORD937200,Karan Saxena,India Post,2026-06-28,2026-07-04,2026-07-04,0.0,0,On Time
+ORD521322,Arjun Chopra,Delhivery,2026-04-24,2026-04-28,2026-04-29,0.0,1,Delayed
+ORD930072,Isha Mehta,DTDC,2026-02-10,2026-02-11,2026-02-14,0.0,3,Delayed
+ORD423284,Tanvi Khanna,Ekart,2026-07-30,2026-07-31,2026-07-31,0.0,0,On Time
+ORD939634,Arjun Mehta,DTDC,2026-06-03,2026-06-04,,0.0,0,In Transit
+ORD459527,Kabir Patel,Ekart,2026-07-29,2026-08-01,2026-08-02,0.0,1,Delayed
+ORD371442,Isha Malhotra,Ekart,2026-05-02,2026-05-03,2026-05-03,0.0,0,On Time
+ORD347243,Neha Rao,Bluedart,2026-06-01,2026-06-02,2026-06-02,162.06,0,On Time
+ORD729554,Sneha Desai,India Post,2026-03-03,2026-03-07,,0.0,0,In Transit
+ORD726997,Manish Rao,Ekart,,2026-07-05,,0.0,0,Not Shipped
+ORD500913,Harsh Nair,India Post,2026-06-11,2026-06-14,2026-06-14,0.0,0,On Time
+ORD475121,Rahul Iyer,Delhivery,2026-02-11,2026-02-14,2026-02-17,0.0,3,Delayed
+ORD524099,Shreya Khanna,Ekart,2026-05-10,2026-05-16,2026-05-16,0.0,0,On Time
+ORD144509,Rahul Pillai,India Post,2026-01-10,2026-01-15,2026-01-17,0.0,2,Delayed
+ORD118473,Tanvi Desai,India Post,2026-06-21,2026-06-22,,50.69,0,Cancelled
+ORD507561,Kabir Malhotra,Amazon Logistics,2026-05-29,2026-05-31,2026-05-31,0.0,0,On Time
+ORD865654,Aditya Nair,India Post,2026-07-23,2026-07-29,,0.0,0,In Transit
+ORD237294,Akash Patel,Amazon Logistics,2026-05-11,2026-05-17,2026-05-20,0.0,3,Delayed
+ORD499024,Saurabh Iyer,Amazon Logistics,2026-03-02,2026-03-07,2026-03-07,0.0,0,On Time
+ORD769915,Karan Rao,DTDC,2026-06-29,2026-07-02,2026-07-03,0.0,1,Delayed
+ORD719852,Karan Patel,Ekart,,2026-04-04,,0.0,0,Not Shipped
+ORD395175,Meera Chopra,Ekart,2026-02-09,2026-02-10,,137.06,0,In Transit
+ORD286655,Siddharth Mehta,XpressBees,2026-06-09,2026-06-12,2026-06-13,0.0,1,Delayed
+ORD787796,Rohan Iyer,Bluedart,2026-07-25,2026-07-31,2026-07-31,0.0,0,On Time
+ORD422914,Meera Khanna,India Post,2026-03-09,2026-03-10,2026-03-10,0.0,0,On Time
+ORD657540,Pooja Desai,DTDC,2026-01-06,2026-01-07,,0.0,0,Cancelled
+ORD524659,Karan Khanna,Amazon Logistics,2026-04-28,2026-04-30,2026-04-30,0.0,0,On Time
+ORD745663,Riya Gupta,Amazon Logistics,2026-04-18,2026-04-19,2026-04-19,0.0,0,On Time
+ORD579434,Divya Joshi,XpressBees,2026-05-29,2026-06-04,2026-06-04,155.81,0,On Time
+ORD348658,Tanvi Desai,Delhivery,2026-02-21,2026-02-27,,0.0,0,In Transit
+ORD498676,Saurabh Iyer,Amazon Logistics,2026-07-30,2026-08-04,2026-08-04,0.0,0,On Time
+ORD367435,Ananya Mehta,Amazon Logistics,2026-07-05,2026-07-10,2026-07-12,0.0,2,Delayed
+ORD327738,Karan Joshi,Ekart,2026-04-10,2026-04-12,,0.0,0,Cancelled
+ORD927782,Nisha Malhotra,Bluedart,,2026-07-03,,0.0,0,Not Shipped
+ORD274118,Sneha Verma,Delhivery,2026-03-26,2026-03-29,,0.0,0,In Transit
+ORD390716,Anjali Reddy,Amazon Logistics,2026-06-22,2026-06-24,2026-06-25,0.0,1,Delayed
+ORD309156,Aditya Gupta,Ekart,2026-05-29,2026-06-01,2026-06-01,0.0,0,On Time
+ORD696613,Rahul Gupta,Bluedart,2026-07-04,2026-07-10,2026-07-10,0.0,0,On Time
+ORD210010,Harsh Nair,Ekart,2026-02-01,2026-02-07,2026-02-07,0.0,0,On Time
+ORD521351,Anjali Pillai,DTDC,2026-02-15,2026-02-20,,0.0,0,In Transit
+ORD945609,Saurabh Verma,Bluedart,2026-04-13,2026-04-16,2026-04-16,0.0,0,On Time
+ORD864336,Sneha Sharma,Ekart,2026-06-06,2026-06-09,,0.0,0,Cancelled
+ORD547082,Kavya Sharma,Ekart,2026-04-22,2026-04-28,2026-04-28,0.0,0,On Time
+ORD720977,Nisha Gupta,Bluedart,,2026-07-04,,0.0,0,Not Shipped
+ORD951876,Kabir Chopra,Bluedart,2026-07-10,2026-07-15,2026-07-15,0.0,0,On Time
+ORD700347,Varun Kumar,Bluedart,2026-02-21,2026-02-25,2026-02-25,0.0,0,On Time
+ORD842222,Meera Joshi,Delhivery,2026-01-07,2026-01-11,2026-01-11,0.0,0,On Time
+ORD905635,Aditya Reddy,DTDC,2026-05-19,2026-05-21,2026-05-21,0.0,0,On Time
+ORD249336,Ananya Singh,DTDC,2026-04-04,2026-04-10,2026-04-11,0.0,1,Delayed
+ORD434042,Kavya Gupta,Ekart,2026-05-08,2026-05-14,2026-05-14,0.0,0,On Time
+ORD442019,Pooja Verma,Bluedart,2026-03-08,2026-03-09,2026-03-09,61.23,0,On Time
+ORD143691,Tanvi Gupta,Bluedart,2026-07-01,2026-07-03,,0.0,0,Cancelled
+ORD262934,Sneha Chopra,DTDC,2026-03-31,2026-04-06,2026-04-11,0.0,5,Delayed
+ORD866577,Nisha Singh,DTDC,2026-05-09,2026-05-14,,0.0,0,In Transit
+ORD832538,Ritu Malhotra,Ekart,2026-05-29,2026-06-02,2026-06-02,0.0,0,On Time
+ORD523355,Sneha Sharma,Delhivery,2026-04-19,2026-04-20,,0.0,0,Cancelled
+ORD464440,Kavya Desai,Delhivery,,2026-01-30,,0.0,0,Not Shipped
+ORD649334,Isha Nair,Bluedart,,2026-03-30,,0.0,0,Not Shipped
+ORD962529,Pooja Saxena,Amazon Logistics,,2026-06-06,,0.0,0,Not Shipped
+ORD559438,Meera Rao,Amazon Logistics,2026-03-06,2026-03-07,2026-03-07,0.0,0,On Time
+ORD174247,Kabir Desai,DTDC,2026-07-18,2026-07-22,2026-07-22,43.04,0,On Time
+ORD507539,Sneha Kumar,Delhivery,2026-02-20,2026-02-22,2026-02-22,0.0,0,On Time
+ORD784280,Tanvi Chopra,Amazon Logistics,2026-01-26,2026-01-28,,0.0,0,Cancelled
+ORD662473,Karan Saxena,Delhivery,2026-05-22,2026-05-23,2026-05-23,109.56,0,On Time
+ORD440467,Anjali Agarwal,Delhivery,2026-06-15,2026-06-17,,0.0,0,Cancelled
+ORD290005,Sneha Singh,Amazon Logistics,2026-01-13,2026-01-19,2026-01-19,0.0,0,On Time
+ORD893188,Vikram Singh,DTDC,2026-05-25,2026-05-26,2026-05-26,0.0,0,On Time
+ORD496175,Riya Gupta,DTDC,,2026-07-20,,0.0,0,Not Shipped
+ORD198957,Karan Rao,Bluedart,2026-05-04,2026-05-05,2026-05-05,0.0,0,On Time
+ORD124911,Isha Verma,Amazon Logistics,2026-02-18,2026-02-24,2026-03-01,0.0,5,Delayed
+ORD247360,Pooja Nair,DTDC,2026-07-17,2026-07-21,2026-07-21,0.0,0,On Time
+ORD755898,Aditya Joshi,Ekart,2026-02-12,2026-02-13,2026-02-13,0.0,0,On Time
+ORD247548,Isha Verma,Amazon Logistics,2026-02-08,2026-02-12,,0.0,0,Cancelled
+ORD522448,Priya Verma,Bluedart,2026-01-15,2026-01-17,2026-01-17,0.0,0,On Time
+ORD308876,Ritu Saxena,Delhivery,2026-05-01,2026-05-04,2026-05-04,0.0,0,On Time
+ORD597690,Nisha Joshi,Bluedart,2026-04-29,2026-05-03,2026-05-03,0.0,0,On Time
+ORD215041,Sneha Reddy,Ekart,2026-03-10,2026-03-13,,0.0,0,Cancelled
+ORD292890,Tanvi Khanna,Amazon Logistics,2026-07-01,2026-07-02,,0.0,0,In Transit
+ORD280854,Neha Joshi,XpressBees,2026-06-11,2026-06-13,2026-06-13,0.0,0,On Time
+ORD226153,Karan Saxena,Amazon Logistics,2026-04-11,2026-04-16,,0.0,0,Cancelled
+ORD727387,Vikram Agarwal,Ekart,2026-05-23,2026-05-26,,69.5,0,Cancelled
+ORD871669,Harsh Reddy,DTDC,2026-06-22,2026-06-23,,0.0,0,In Transit
+ORD526932,Sneha Nair,Delhivery,2026-06-11,2026-06-17,2026-06-17,0.0,0,On Time
+ORD814827,Gaurav Gupta,India Post,2026-07-05,2026-07-11,,0.0,0,In Transit
+ORD435036,Saurabh Reddy,Delhivery,2026-01-17,2026-01-23,,0.0,0,In Transit
+ORD727401,Riya Verma,Bluedart,2026-03-21,2026-03-26,,0.0,0,Cancelled
+ORD233732,Varun Gupta,Ekart,2026-02-09,2026-02-15,2026-02-15,0.0,0,On Time
+ORD690467,Kabir Nair,India Post,2026-06-17,2026-06-23,,0.0,0,Cancelled
+ORD699989,Akash Kumar,Delhivery,2026-01-18,2026-01-20,2026-01-20,0.0,0,On Time
+ORD658582,Harsh Joshi,XpressBees,2026-05-25,2026-05-30,2026-06-02,174.08,3,Delayed
+ORD347418,Akash Reddy,DTDC,,2026-03-17,,0.0,0,Not Shipped
+ORD593912,Karan Desai,DTDC,2026-05-21,2026-05-22,2026-05-22,0.0,0,On Time
+ORD703304,Aditya Singh,XpressBees,2026-04-17,2026-04-18,2026-04-18,0.0,0,On Time
+ORD506798,Manish Nair,Ekart,2026-07-16,2026-07-17,,0.0,0,Cancelled
+ORD392369,Gaurav Malhotra,XpressBees,2026-07-30,2026-08-05,2026-08-05,0.0,0,On Time
+ORD200251,Karan Mehta,DTDC,2026-07-28,2026-08-03,2026-08-03,0.0,0,On Time
+ORD545807,Varun Desai,Delhivery,2026-05-29,2026-06-02,,0.0,0,In Transit
+ORD554611,Varun Malhotra,DTDC,,2026-05-08,,0.0,0,Not Shipped
+ORD812573,Ananya Sharma,DTDC,2026-05-14,2026-05-19,2026-05-19,0.0,0,On Time
+ORD287615,Akash Sharma,Delhivery,2026-01-07,2026-01-12,2026-01-12,0.0,0,On Time
+ORD895262,Akash Desai,XpressBees,2026-05-08,2026-05-13,2026-05-13,0.0,0,On Time
+ORD228205,Meera Kumar,Ekart,2026-02-04,2026-02-07,2026-02-09,0.0,2,Delayed
+ORD832162,Ananya Patel,India Post,2026-06-26,2026-06-27,,0.0,0,In Transit
+ORD328783,Isha Rao,Bluedart,2026-07-12,2026-07-17,,0.0,0,In Transit
+ORD190684,Harsh Kumar,Bluedart,2026-03-12,2026-03-18,2026-03-18,0.0,0,On Time
+ORD155130,Isha Gupta,Delhivery,2026-07-26,2026-07-27,2026-07-27,74.97,0,On Time
+ORD263315,Aarav Joshi,India Post,2026-05-04,2026-05-05,,0.0,0,In Transit
+ORD851807,Arjun Mehta,Amazon Logistics,2026-02-05,2026-02-08,,131.88,0,Cancelled
+ORD221746,Aditya Singh,Amazon Logistics,2026-04-12,2026-04-17,,0.0,0,Cancelled
+ORD905598,Priya Sharma,DTDC,2026-05-23,2026-05-28,2026-05-28,0.0,0,On Time
+ORD571155,Isha Kumar,XpressBees,2026-02-22,2026-02-25,,0.0,0,Cancelled
+ORD638176,Divya Agarwal,Delhivery,2026-05-11,2026-05-14,2026-05-17,0.0,3,Delayed
+ORD840319,Neha Malhotra,Bluedart,2026-05-11,2026-05-17,,0.0,0,In Transit
+ORD373893,Anjali Saxena,Amazon Logistics,2026-06-21,2026-06-24,,0.0,0,In Transit
+ORD101049,Gaurav Bose,India Post,2026-01-05,2026-01-07,,0.0,0,In Transit
+ORD721091,Manish Malhotra,Delhivery,2026-04-08,2026-04-11,2026-04-11,0.0,0,On Time
+ORD820843,Isha Chopra,Delhivery,2026-01-12,2026-01-16,,0.0,0,Cancelled
+ORD756291,Rohan Pillai,Ekart,2026-01-07,2026-01-09,2026-01-11,0.0,2,Delayed
+ORD308773,Ananya Iyer,Delhivery,2026-02-25,2026-03-01,,0.0,0,Cancelled
+ORD521398,Neha Iyer,Delhivery,2026-03-08,2026-03-13,2026-03-13,0.0,0,On Time
+ORD480931,Aarav Rao,Amazon Logistics,,2026-07-08,,0.0,0,Not Shipped
+ORD317271,Gaurav Malhotra,Delhivery,,2026-05-04,,0.0,0,Not Shipped
+ORD774062,Vikram Mehta,Amazon Logistics,2026-03-17,2026-03-22,,0.0,0,In Transit
+ORD106687,Pooja Patel,Delhivery,2026-07-19,2026-07-20,,0.0,0,In Transit
+ORD584422,Rahul Reddy,DTDC,2026-04-15,2026-04-21,,0.0,0,Cancelled
+ORD653984,Varun Sharma,Amazon Logistics,2026-02-10,2026-02-15,2026-02-15,0.0,0,On Time
+ORD417659,Rahul Malhotra,India Post,2026-07-31,2026-08-01,,0.0,0,In Transit
+ORD425577,Varun Nair,Bluedart,2026-03-13,2026-03-14,2026-03-15,0.0,1,Delayed
+ORD948456,Varun Mehta,Delhivery,,2026-05-01,,0.0,0,Not Shipped
+ORD975392,Riya Sharma,Ekart,2026-04-13,2026-04-15,2026-04-18,0.0,3,Delayed
+ORD680990,Sneha Khanna,XpressBees,2026-07-25,2026-07-26,2026-07-29,0.0,3,Delayed
+ORD256543,Kabir Pillai,Amazon Logistics,2026-01-22,2026-01-28,2026-01-28,168.1,0,On Time
+ORD409287,Gaurav Iyer,XpressBees,2026-01-15,2026-01-20,2026-01-22,0.0,2,Delayed
+ORD828817,Divya Kumar,Ekart,2026-07-16,2026-07-18,2026-07-18,85.4,0,On Time
+ORD656228,Sneha Sharma,Amazon Logistics,2026-03-20,2026-03-25,,0.0,0,In Transit
+ORD654285,Sneha Khanna,XpressBees,2026-04-10,2026-04-11,,0.0,0,Cancelled
+ORD499812,Gaurav Chopra,Ekart,2026-07-28,2026-07-29,2026-07-29,0.0,0,On Time
+ORD143884,Ritu Patel,Delhivery,2026-07-09,2026-07-10,,0.0,0,Cancelled
+ORD171736,Pooja Malhotra,Bluedart,,2026-03-29,,0.0,0,Not Shipped
+ORD452661,Isha Malhotra,Delhivery,2026-02-01,2026-02-04,2026-02-04,0.0,0,On Time
+ORD886500,Gaurav Reddy,Amazon Logistics,2026-06-21,2026-06-27,,0.0,0,In Transit
+ORD922143,Meera Joshi,DTDC,2026-02-21,2026-02-22,2026-02-22,57.83,0,On Time
+ORD683715,Kavya Mehta,Bluedart,2026-07-21,2026-07-26,2026-07-26,0.0,0,On Time
+ORD634819,Kabir Iyer,Bluedart,2026-05-25,2026-05-30,,0.0,0,Cancelled
+ORD557999,Arjun Saxena,DTDC,2026-04-03,2026-04-08,,0.0,0,Cancelled
+ORD110785,Harsh Rao,Delhivery,2026-01-22,2026-01-28,2026-01-28,0.0,0,On Time
+ORD950965,Kavya Reddy,India Post,2026-04-17,2026-04-20,,0.0,0,Cancelled
+ORD515582,Tanvi Joshi,Ekart,2026-07-14,2026-07-18,,0.0,0,In Transit
+ORD405145,Shreya Sharma,Ekart,2026-01-20,2026-01-26,2026-01-27,0.0,1,Delayed
+ORD660774,Varun Singh,XpressBees,,2026-02-18,,0.0,0,Not Shipped
+ORD263984,Neha Pillai,Ekart,2026-06-10,2026-06-12,2026-06-12,0.0,0,On Time
+ORD693677,Pooja Kumar,XpressBees,2026-06-29,2026-06-30,2026-06-30,0.0,0,On Time
+ORD849646,Arjun Singh,Delhivery,,2026-02-02,,0.0,0,Not Shipped
+ORD976391,Nisha Chopra,Delhivery,2026-05-18,2026-05-22,2026-05-22,0.0,0,On Time
+ORD376021,Riya Verma,DTDC,2026-05-14,2026-05-20,2026-05-23,0.0,3,Delayed
+ORD858422,Ritu Patel,Delhivery,2026-01-20,2026-01-26,,0.0,0,In Transit
+ORD391011,Divya Khanna,DTDC,2026-05-14,2026-05-18,2026-05-18,0.0,0,On Time
+ORD877093,Manish Chopra,DTDC,2026-06-04,2026-06-06,2026-06-06,119.52,0,On Time
+ORD133095,Shreya Patel,India Post,2026-03-29,2026-04-03,2026-04-04,0.0,1,Delayed
+ORD197321,Isha Joshi,Amazon Logistics,2026-03-24,2026-03-25,,0.0,0,In Transit
+ORD347864,Aarav Joshi,Bluedart,2026-05-20,2026-05-22,2026-05-27,0.0,5,Delayed
+ORD409106,Kabir Reddy,India Post,2026-03-06,2026-03-10,,0.0,0,Cancelled
+ORD763721,Anjali Singh,Bluedart,2026-01-10,2026-01-13,2026-01-13,0.0,0,On Time
+ORD787247,Kabir Khanna,Ekart,,2026-08-02,,0.0,0,Not Shipped
+ORD187009,Vikram Patel,DTDC,,2026-03-21,,0.0,0,Not Shipped
+ORD922092,Akash Singh,Bluedart,2026-05-06,2026-05-12,2026-05-12,0.0,0,On Time
+ORD860863,Pooja Joshi,DTDC,2026-06-09,2026-06-15,2026-06-15,0.0,0,On Time
+ORD209167,Manish Mehta,Bluedart,2026-04-03,2026-04-09,2026-04-09,0.0,0,On Time
+ORD724918,Aarav Singh,DTDC,2026-06-28,2026-07-03,2026-07-05,0.0,2,Delayed
+ORD654310,Rohan Patel,Ekart,2026-06-03,2026-06-05,,0.0,0,Cancelled
+ORD985816,Gaurav Chopra,Bluedart,2026-07-17,2026-07-18,2026-07-18,0.0,0,On Time
+ORD539257,Kabir Desai,Delhivery,2026-01-29,2026-01-31,2026-01-31,0.0,0,On Time
+ORD718964,Nisha Chopra,Amazon Logistics,2026-06-24,2026-06-27,,0.0,0,Cancelled
+ORD518675,Saurabh Sharma,Amazon Logistics,2026-01-28,2026-01-31,,0.0,0,In Transit
+ORD156084,Harsh Nair,Ekart,2026-05-02,2026-05-03,2026-05-03,0.0,0,On Time
+ORD979962,Aarav Malhotra,India Post,2026-06-20,2026-06-22,2026-06-22,0.0,0,On Time
+ORD947026,Harsh Bose,XpressBees,2026-01-20,2026-01-24,2026-01-24,0.0,0,On Time
+ORD968454,Ritu Agarwal,India Post,2026-02-12,2026-02-18,2026-02-19,0.0,1,Delayed
+ORD440140,Pooja Iyer,India Post,2026-02-13,2026-02-16,2026-02-16,0.0,0,On Time
+ORD303895,Kabir Gupta,Ekart,2026-01-19,2026-01-20,2026-01-20,0.0,0,On Time
+ORD771452,Rahul Iyer,DTDC,2026-02-07,2026-02-12,2026-02-12,0.0,0,On Time
+ORD334873,Divya Saxena,XpressBees,,2026-03-30,,0.0,0,Not Shipped
+ORD764545,Gaurav Bose,XpressBees,,2026-06-03,,0.0,0,Not Shipped
+ORD902915,Siddharth Malhotra,DTDC,,2026-03-07,,0.0,0,Not Shipped
+ORD685362,Ananya Nair,XpressBees,2026-06-16,2026-06-20,,0.0,0,In Transit
+ORD832229,Vikram Kumar,XpressBees,2026-05-20,2026-05-24,,92.15,0,Cancelled
+ORD598303,Rohan Joshi,Bluedart,,2026-06-03,,0.0,0,Not Shipped
+ORD219396,Meera Iyer,India Post,2026-02-02,2026-02-05,2026-02-05,161.4,0,On Time
+ORD117447,Riya Sharma,India Post,2026-07-05,2026-07-06,2026-07-06,0.0,0,On Time
+ORD713583,Vikram Nair,XpressBees,2026-05-29,2026-06-01,2026-06-01,0.0,0,On Time
+ORD786406,Rohan Agarwal,Delhivery,2026-07-09,2026-07-12,,0.0,0,Cancelled
+ORD812197,Manish Pillai,India Post,2026-07-18,2026-07-19,,0.0,0,Cancelled
+ORD609774,Aarav Joshi,Bluedart,2026-06-06,2026-06-07,2026-06-10,37.17,3,Delayed
+ORD833111,Arjun Malhotra,XpressBees,2026-04-13,2026-04-17,2026-04-17,77.01,0,On Time
+ORD813446,Kabir Reddy,Amazon Logistics,2026-07-12,2026-07-15,,0.0,0,In Transit
+ORD474664,Harsh Desai,Ekart,,2026-01-30,,0.0,0,Not Shipped
+ORD769111,Shreya Singh,Bluedart,2026-03-05,2026-03-10,,0.0,0,In Transit
+ORD964191,Nisha Agarwal,Bluedart,2026-07-16,2026-07-20,,128.82,0,Cancelled
+ORD111230,Meera Iyer,XpressBees,,2026-06-08,,0.0,0,Not Shipped
+ORD345834,Harsh Mehta,Delhivery,2026-07-20,2026-07-21,,145.0,0,In Transit
+ORD333500,Shreya Singh,Amazon Logistics,2026-03-03,2026-03-05,2026-03-07,0.0,2,Delayed
+ORD802978,Ananya Desai,XpressBees,,2026-07-15,,0.0,0,Not Shipped
+ORD171606,Karan Verma,India Post,2026-01-17,2026-01-23,2026-01-23,0.0,0,On Time
+ORD281283,Kavya Saxena,DTDC,2026-03-22,2026-03-24,2026-03-24,0.0,0,On Time
+ORD255805,Akash Malhotra,XpressBees,2026-06-16,2026-06-20,2026-06-20,0.0,0,On Time
+ORD183360,Riya Mehta,Delhivery,2026-01-16,2026-01-18,2026-01-23,0.0,5,Delayed
+ORD282313,Nisha Reddy,Delhivery,2026-05-25,2026-05-30,2026-05-30,0.0,0,On Time
+ORD690184,Shreya Mehta,XpressBees,2026-01-06,2026-01-09,2026-01-09,31.54,0,On Time
+ORD780500,Ananya Rao,DTDC,2026-07-23,2026-07-24,2026-07-24,0.0,0,On Time
+ORD624255,Kavya Joshi,Delhivery,2026-05-30,2026-05-31,2026-05-31,0.0,0,On Time
+ORD888981,Varun Bose,Bluedart,2026-04-14,2026-04-15,2026-04-15,0.0,0,On Time
+ORD966597,Varun Bose,Ekart,2026-04-21,2026-04-25,2026-04-28,0.0,3,Delayed
+ORD378001,Sneha Agarwal,Amazon Logistics,2026-03-05,2026-03-07,,0.0,0,In Transit
+ORD151353,Meera Malhotra,DTDC,2026-02-13,2026-02-14,2026-02-14,0.0,0,On Time
+ORD809893,Ritu Singh,DTDC,,2026-05-13,,0.0,0,Not Shipped
+ORD462006,Riya Verma,DTDC,2026-02-25,2026-02-28,2026-02-28,0.0,0,On Time
+ORD704704,Tanvi Chopra,Ekart,,2026-04-26,,0.0,0,Not Shipped
+ORD266131,Aditya Nair,India Post,2026-04-24,2026-04-28,,0.0,0,In Transit
+ORD148484,Shreya Patel,India Post,2026-03-26,2026-04-01,2026-04-01,0.0,0,On Time
+ORD206928,Aarav Singh,Amazon Logistics,2026-07-18,2026-07-23,,0.0,0,In Transit
+ORD571359,Ananya Agarwal,XpressBees,2026-07-30,2026-07-31,2026-07-31,0.0,0,On Time
+ORD725409,Isha Malhotra,DTDC,,2026-02-19,,0.0,0,Not Shipped
+ORD842216,Kavya Bose,XpressBees,2026-04-01,2026-04-05,2026-04-05,0.0,0,On Time
+ORD737364,Gaurav Bose,DTDC,2026-02-28,2026-03-06,2026-03-06,0.0,0,On Time
+ORD274444,Ananya Reddy,Bluedart,2026-02-18,2026-02-19,,0.0,0,Cancelled
+ORD770242,Vikram Malhotra,DTDC,2026-05-02,2026-05-06,,0.0,0,In Transit
+ORD253668,Riya Pillai,Ekart,2026-04-03,2026-04-04,2026-04-04,0.0,0,On Time
+ORD592147,Sneha Kumar,Delhivery,2026-01-19,2026-01-25,2026-01-25,0.0,0,On Time
+ORD309472,Divya Singh,DTDC,,2026-07-03,,0.0,0,Not Shipped
+ORD527545,Siddharth Gupta,DTDC,2026-05-06,2026-05-08,,0.0,0,In Transit
+ORD122580,Riya Malhotra,Ekart,2026-02-04,2026-02-09,2026-02-09,0.0,0,On Time
+ORD692415,Nisha Gupta,Bluedart,2026-01-25,2026-01-28,2026-01-29,0.0,1,Delayed
+ORD639086,Varun Chopra,Bluedart,2026-05-28,2026-05-30,2026-06-01,0.0,2,Delayed
+ORD887475,Rohan Singh,Ekart,2026-01-21,2026-01-24,2026-01-24,0.0,0,On Time
+ORD346961,Meera Bose,Bluedart,2026-07-09,2026-07-12,2026-07-12,0.0,0,On Time
+ORD305045,Karan Gupta,XpressBees,2026-06-05,2026-06-09,,0.0,0,Cancelled
+ORD607047,Priya Mehta,Amazon Logistics,2026-03-15,2026-03-18,2026-03-18,0.0,0,On Time
+ORD608887,Meera Iyer,DTDC,2026-07-09,2026-07-12,2026-07-15,0.0,3,Delayed
+ORD699482,Divya Iyer,Delhivery,2026-03-06,2026-03-10,2026-03-10,88.38,0,On Time
+ORD866553,Akash Agarwal,Amazon Logistics,2026-01-06,2026-01-10,2026-01-10,0.0,0,On Time
+ORD876366,Divya Saxena,DTDC,,2026-06-30,,0.0,0,Not Shipped
+ORD502882,Manish Saxena,Delhivery,2026-05-11,2026-05-12,2026-05-12,0.0,0,On Time
+ORD487967,Gaurav Verma,Delhivery,2026-07-27,2026-07-30,2026-07-30,0.0,0,On Time
+ORD255073,Harsh Bose,Bluedart,2026-01-22,2026-01-24,,0.0,0,In Transit
+ORD216341,Sneha Chopra,Delhivery,2026-04-09,2026-04-13,2026-04-15,0.0,2,Delayed
+ORD913149,Neha Sharma,Ekart,2026-01-05,2026-01-10,,0.0,0,In Transit
+ORD160231,Siddharth Agarwal,DTDC,2026-05-01,2026-05-03,2026-05-03,0.0,0,On Time
+ORD923856,Vikram Chopra,Bluedart,2026-02-06,2026-02-07,2026-02-07,0.0,0,On Time
+ORD637837,Riya Malhotra,Amazon Logistics,2026-03-01,2026-03-06,2026-03-07,0.0,1,Delayed
+ORD773567,Vikram Gupta,Delhivery,2026-01-20,2026-01-23,,0.0,0,In Transit
+ORD626604,Kavya Joshi,Amazon Logistics,2026-04-08,2026-04-13,2026-04-16,0.0,3,Delayed
+ORD707245,Harsh Rao,Bluedart,2026-03-16,2026-03-19,,0.0,0,Cancelled
+ORD572298,Siddharth Bose,India Post,2026-01-14,2026-01-15,2026-01-15,0.0,0,On Time
+ORD537889,Kavya Joshi,DTDC,2026-02-18,2026-02-22,,0.0,0,In Transit
+ORD809532,Varun Verma,XpressBees,2026-05-09,2026-05-14,2026-05-14,0.0,0,On Time
+ORD308893,Kavya Iyer,Bluedart,2026-01-17,2026-01-19,2026-01-19,0.0,0,On Time
+ORD816812,Ananya Khanna,India Post,2026-01-26,2026-01-31,,0.0,0,In Transit
+ORD402311,Meera Chopra,DTDC,2026-01-11,2026-01-15,,0.0,0,In Transit
+ORD641187,Akash Saxena,Amazon Logistics,,2026-07-29,,0.0,0,Not Shipped
+ORD577328,Shreya Reddy,XpressBees,2026-01-10,2026-01-11,2026-01-16,0.0,5,Delayed
+ORD353584,Aarav Saxena,Bluedart,2026-04-02,2026-04-08,,0.0,0,In Transit
+ORD187164,Nisha Saxena,DTDC,2026-01-15,2026-01-16,,0.0,0,Cancelled
+ORD845115,Karan Agarwal,India Post,2026-06-28,2026-06-29,2026-06-29,0.0,0,On Time
+ORD214621,Tanvi Rao,XpressBees,2026-01-09,2026-01-10,,0.0,0,In Transit
+ORD238976,Vikram Patel,XpressBees,,2026-07-17,,0.0,0,Not Shipped
+ORD168879,Sneha Gupta,XpressBees,2026-07-17,2026-07-21,2026-07-21,0.0,0,On Time
+ORD767579,Sneha Joshi,XpressBees,,2026-04-04,,0.0,0,Not Shipped
+ORD158382,Gaurav Malhotra,XpressBees,2026-04-14,2026-04-18,2026-04-18,0.0,0,On Time
+ORD245535,Karan Rao,Bluedart,2026-03-11,2026-03-14,2026-03-15,0.0,1,Delayed
+ORD748663,Gaurav Chopra,Ekart,2026-07-21,2026-07-27,2026-07-27,0.0,0,On Time
+ORD550118,Ritu Chopra,Amazon Logistics,2026-07-07,2026-07-09,2026-07-09,0.0,0,On Time
+ORD259123,Shreya Joshi,Bluedart,2026-07-05,2026-07-06,2026-07-06,0.0,0,On Time
+ORD708536,Gaurav Saxena,XpressBees,2026-04-19,2026-04-24,,0.0,0,In Transit
+ORD619585,Ananya Agarwal,Ekart,,2026-01-10,,0.0,0,Not Shipped
+ORD620248,Rahul Gupta,DTDC,2026-05-30,2026-06-01,2026-06-01,0.0,0,On Time
+ORD124847,Rahul Nair,India Post,,2026-01-21,,0.0,0,Not Shipped
+ORD515449,Siddharth Malhotra,XpressBees,2026-06-06,2026-06-11,2026-06-11,0.0,0,On Time
+ORD660769,Arjun Desai,Amazon Logistics,2026-04-26,2026-04-28,2026-04-28,0.0,0,On Time
+ORD274722,Isha Reddy,Delhivery,2026-01-18,2026-01-22,,0.0,0,Cancelled
+ORD760737,Karan Reddy,Amazon Logistics,,2026-08-01,,0.0,0,Not Shipped
+ORD371521,Shreya Malhotra,Amazon Logistics,2026-01-31,2026-02-05,,0.0,0,Cancelled
+ORD703538,Gaurav Khanna,XpressBees,2026-07-06,2026-07-09,,158.57,0,In Transit
+ORD766791,Rohan Sharma,Delhivery,2026-04-12,2026-04-15,2026-04-15,0.0,0,On Time
+ORD522866,Siddharth Agarwal,DTDC,2026-04-16,2026-04-17,,0.0,0,Cancelled
+ORD628671,Divya Mehta,Delhivery,2026-03-21,2026-03-22,2026-03-22,0.0,0,On Time
+ORD210636,Neha Singh,India Post,2026-07-08,2026-07-12,2026-07-12,0.0,0,On Time
+ORD808340,Kavya Iyer,DTDC,2026-05-28,2026-06-03,2026-06-03,0.0,0,On Time
+ORD677236,Meera Gupta,Delhivery,2026-05-28,2026-06-03,2026-06-05,0.0,2,Delayed
+ORD792759,Neha Malhotra,India Post,2026-04-03,2026-04-05,,0.0,0,Cancelled
+ORD112831,Tanvi Nair,XpressBees,2026-02-21,2026-02-24,,0.0,0,In Transit
+ORD699650,Siddharth Agarwal,Ekart,2026-07-11,2026-07-13,2026-07-13,43.1,0,On Time
+ORD311976,Ritu Saxena,XpressBees,2026-05-18,2026-05-19,2026-05-19,0.0,0,On Time
+ORD333939,Kabir Rao,Bluedart,2026-07-21,2026-07-22,,0.0,0,Cancelled
+ORD903362,Nisha Joshi,Ekart,2026-04-23,2026-04-25,2026-04-25,0.0,0,On Time
+ORD782243,Nisha Sharma,XpressBees,2026-05-16,2026-05-18,2026-05-18,0.0,0,On Time
+ORD842012,Siddharth Mehta,DTDC,2026-07-29,2026-07-30,2026-07-30,0.0,0,On Time
+ORD222964,Harsh Verma,Delhivery,2026-03-16,2026-03-22,2026-03-22,0.0,0,On Time
+ORD421806,Ananya Rao,Amazon Logistics,2026-06-20,2026-06-24,2026-06-25,0.0,1,Delayed
+ORD697934,Siddharth Saxena,Bluedart,2026-03-29,2026-03-31,2026-03-31,0.0,0,On Time
+ORD746551,Sneha Verma,XpressBees,2026-03-08,2026-03-09,,0.0,0,Cancelled
+ORD644274,Riya Khanna,Ekart,2026-03-09,2026-03-13,2026-03-18,0.0,5,Delayed
+ORD115208,Karan Kumar,Bluedart,,2026-03-31,,0.0,0,Not Shipped
+ORD612036,Divya Sharma,Bluedart,2026-05-19,2026-05-21,2026-05-21,0.0,0,On Time
+ORD680476,Vikram Joshi,India Post,2026-07-25,2026-07-30,2026-07-31,0.0,1,Delayed
+ORD849662,Aarav Verma,Bluedart,,2026-01-13,,0.0,0,Not Shipped

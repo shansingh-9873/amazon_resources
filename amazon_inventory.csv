@@ -1,0 +1,2001 @@
+inventory_id,product_id,product_name,category,warehouse,stock_quantity,reorder_level,stock_status,last_restock_date,next_restock_date
+INV00001,P0001,Echo Dot (5th Gen),Electronics,Kolkata-WH6,431,30,In Stock,2026-03-15,2026-04-19
+INV00002,P0002,Fire TV Stick 4K Max,Electronics,Hyderabad-WH5,442,50,In Stock,2026-06-18,2026-06-27
+INV00003,P0003,Wireless Bluetooth Earbuds,Electronics,Bengaluru-WH3,129,20,In Stock,2026-07-21,2026-08-20
+INV00004,P0004,Noise Cancelling Headphones,Electronics,Delhi-WH4,226,75,In Stock,2026-02-16,2026-04-02
+INV00005,P0005,27-inch Full HD Monitor,Electronics,Lucknow-WH1,286,50,In Stock,2026-06-26,2026-08-05
+INV00006,P0006,Mechanical Gaming Keyboard,Electronics,Chennai-WH7,161,30,In Stock,2026-06-17,2026-07-10
+INV00007,P0007,Wireless Mouse,Electronics,Kolkata-WH6,449,20,In Stock,2026-03-05,2026-04-09
+INV00008,P0008,Portable Power Bank 20000mAh,Electronics,Kolkata-WH6,143,100,In Stock,2026-01-12,2026-02-18
+INV00009,P0009,Smartwatch Series 5,Electronics,Lucknow-WH1,191,30,In Stock,2026-05-20,2026-06-09
+INV00010,P0010,Bluetooth Speaker,Electronics,Delhi-WH4,373,100,In Stock,2026-04-09,2026-05-11
+INV00011,P0011,65W Fast Charger,Electronics,Delhi-WH4,95,100,Low Stock,2026-02-03,2026-02-25
+INV00012,P0012,USB-C Hub Adapter,Electronics,Chennai-WH7,307,75,In Stock,2026-03-22,2026-05-01
+INV00013,P0013,Laptop Cooling Pad,Electronics,Lucknow-WH1,356,50,In Stock,2026-07-30,2026-08-07
+INV00014,P0014,Webcam 1080p,Electronics,Pune-WH8,113,75,In Stock,2026-02-26,2026-03-08
+INV00015,P0015,Smart LED Bulb,Electronics,Hyderabad-WH5,44,50,Low Stock,2026-01-04,2026-02-04
+INV00016,P0016,Wireless Charging Pad,Electronics,Delhi-WH4,90,50,In Stock,2026-01-11,2026-02-07
+INV00017,P0017,Action Camera 4K,Electronics,Mumbai-WH2,23,30,Low Stock,2026-04-18,2026-05-18
+INV00018,P0018,Gaming Mouse Pad XL,Electronics,Delhi-WH4,445,100,In Stock,2026-04-29,2026-06-12
+INV00019,P0019,Portable SSD 1TB,Electronics,Chennai-WH7,105,30,In Stock,2026-03-19,2026-04-20
+INV00020,P0020,HDMI Cable 2m,Electronics,Pune-WH8,143,75,In Stock,2026-03-13,2026-04-14
+INV00021,P0021,Non-Stick Cookware Set,Home & Kitchen,Chennai-WH7,381,20,In Stock,2026-03-08,2026-03-28
+INV00022,P0022,Electric Kettle 1.5L,Home & Kitchen,Bengaluru-WH3,462,75,In Stock,2026-02-23,2026-04-07
+INV00023,P0023,Cotton Bedsheet Set,Home & Kitchen,Pune-WH8,135,20,In Stock,2026-03-30,2026-05-14
+INV00024,P0024,Stainless Steel Water Bottle,Home & Kitchen,Bengaluru-WH3,400,20,In Stock,2026-07-04,2026-08-16
+INV00025,P0025,Air Fryer 4L,Home & Kitchen,Hyderabad-WH5,418,20,In Stock,2026-01-17,2026-01-29
+INV00026,P0026,Vacuum Flask 1L,Home & Kitchen,Lucknow-WH1,91,75,In Stock,2026-04-25,2026-05-04
+INV00027,P0027,Ceramic Dinner Set 24pc,Home & Kitchen,Pune-WH8,411,100,In Stock,2026-02-01,2026-03-18
+INV00028,P0028,Memory Foam Pillow,Home & Kitchen,Kolkata-WH6,58,75,Low Stock,2026-03-21,2026-04-30
+INV00029,P0029,Mixer Grinder 750W,Home & Kitchen,Hyderabad-WH5,303,75,In Stock,2026-05-05,2026-06-17
+INV00030,P0030,Induction Cooktop,Home & Kitchen,Pune-WH8,103,100,In Stock,2026-02-23,2026-03-17
+INV00031,P0031,Microfiber Bath Towel Set,Home & Kitchen,Lucknow-WH1,218,20,In Stock,2026-03-12,2026-04-04
+INV00032,P0032,LED Table Lamp,Home & Kitchen,Delhi-WH4,455,50,In Stock,2026-04-28,2026-05-28
+INV00033,P0033,Storage Containers Set,Home & Kitchen,Hyderabad-WH5,361,75,In Stock,2026-05-19,2026-07-02
+INV00034,P0034,Pressure Cooker 5L,Home & Kitchen,Delhi-WH4,437,50,In Stock,2026-01-09,2026-02-07
+INV00035,P0035,Curtain Set 2pc,Home & Kitchen,Bengaluru-WH3,209,20,In Stock,2026-02-20,2026-03-28
+INV00036,P0036,Knife Set 6pc,Home & Kitchen,Lucknow-WH1,371,75,In Stock,2026-05-19,2026-06-25
+INV00037,P0037,Door Mat Set,Home & Kitchen,Kolkata-WH6,221,75,In Stock,2026-01-19,2026-02-25
+INV00038,P0038,Wall Clock,Home & Kitchen,Mumbai-WH2,325,100,In Stock,2026-06-27,2026-07-11
+INV00039,P0039,Atomic Habits,Books,Bengaluru-WH3,307,30,In Stock,2026-03-06,2026-04-07
+INV00040,P0040,The Alchemist,Books,Mumbai-WH2,441,30,In Stock,2026-05-29,2026-06-12
+INV00041,P0041,Rich Dad Poor Dad,Books,Bengaluru-WH3,96,75,In Stock,2026-05-02,2026-05-25
+INV00042,P0042,Sapiens,Books,Kolkata-WH6,306,100,In Stock,2026-05-17,2026-06-12
+INV00043,P0043,Ikigai,Books,Mumbai-WH2,358,30,In Stock,2026-03-08,2026-04-15
+INV00044,P0044,Think and Grow Rich,Books,Chennai-WH7,478,100,In Stock,2026-04-28,2026-05-05
+INV00045,P0045,Wings of Fire,Books,Kolkata-WH6,469,100,In Stock,2026-07-22,2026-07-29
+INV00046,P0046,The Power of Habit,Books,Pune-WH8,296,20,In Stock,2026-07-17,2026-07-26
+INV00047,P0047,Deep Work,Books,Chennai-WH7,432,50,In Stock,2026-02-03,2026-02-11
+INV00048,P0048,Zero to One,Books,Chennai-WH7,136,20,In Stock,2026-05-10,2026-05-19
+INV00049,P0049,The Lean Startup,Books,Pune-WH8,270,30,In Stock,2026-07-17,2026-08-27
+INV00050,P0050,Educated: A Memoir,Books,Hyderabad-WH5,225,100,In Stock,2026-07-10,2026-08-03
+INV00051,P0051,Python Crash Course,Books,Delhi-WH4,412,20,In Stock,2026-03-03,2026-03-26
+INV00052,P0052,Clean Code,Books,Kolkata-WH6,236,30,In Stock,2026-04-24,2026-05-22
+INV00053,P0053,NCERT Mathematics Class 10,Books,Hyderabad-WH5,353,20,In Stock,2026-03-19,2026-04-11
+INV00054,P0054,Men's Cotton T-Shirt,Clothing,Bengaluru-WH3,245,30,In Stock,2026-05-15,2026-05-25
+INV00055,P0055,Women's Kurta Set,Clothing,Lucknow-WH1,96,20,In Stock,2026-04-29,2026-06-10
+INV00056,P0056,Men's Slim Fit Jeans,Clothing,Delhi-WH4,405,75,In Stock,2026-07-28,2026-08-20
+INV00057,P0057,Women's Yoga Leggings,Clothing,Delhi-WH4,378,20,In Stock,2026-04-23,2026-05-31
+INV00058,P0058,Men's Formal Shirt,Clothing,Kolkata-WH6,382,100,In Stock,2026-05-12,2026-06-05
+INV00059,P0059,Women's Casual Dress,Clothing,Hyderabad-WH5,136,20,In Stock,2026-05-25,2026-07-06
+INV00060,P0060,Men's Hoodie,Clothing,Kolkata-WH6,380,100,In Stock,2026-02-28,2026-03-08
+INV00061,P0061,Women's Denim Jacket,Clothing,Delhi-WH4,95,20,In Stock,2026-05-02,2026-06-01
+INV00062,P0062,Men's Track Pants,Clothing,Chennai-WH7,2,50,Low Stock,2026-02-12,2026-03-18
+INV00063,P0063,Women's Saree,Clothing,Lucknow-WH1,63,50,In Stock,2026-02-13,2026-03-05
+INV00064,P0064,Kids' T-Shirt Pack of 3,Clothing,Lucknow-WH1,460,30,In Stock,2026-06-08,2026-07-23
+INV00065,P0065,Men's Formal Trousers,Clothing,Chennai-WH7,195,30,In Stock,2026-03-01,2026-03-09
+INV00066,P0066,Women's Sports Bra,Clothing,Bengaluru-WH3,466,30,In Stock,2026-04-05,2026-05-07
+INV00067,P0067,Men's Winter Jacket,Clothing,Kolkata-WH6,135,20,In Stock,2026-03-07,2026-03-15
+INV00068,P0068,Yoga Mat 6mm,Sports & Fitness,Pune-WH8,305,100,In Stock,2026-02-03,2026-03-04
+INV00069,P0069,Adjustable Dumbbells Set,Sports & Fitness,Hyderabad-WH5,412,20,In Stock,2026-07-28,2026-08-15
+INV00070,P0070,Resistance Bands Set,Sports & Fitness,Pune-WH8,106,30,In Stock,2026-01-10,2026-01-24
+INV00071,P0071,Skipping Rope,Sports & Fitness,Bengaluru-WH3,443,100,In Stock,2026-04-05,2026-04-25
+INV00072,P0072,Cricket Bat Kashmir Willow,Sports & Fitness,Mumbai-WH2,285,50,In Stock,2026-01-05,2026-01-13
+INV00073,P0073,Badminton Racket Set,Sports & Fitness,Hyderabad-WH5,65,30,In Stock,2026-01-24,2026-03-06
+INV00074,P0074,Football Size 5,Sports & Fitness,Bengaluru-WH3,358,20,In Stock,2026-07-17,2026-08-17
+INV00075,P0075,Treadmill Foldable,Sports & Fitness,Bengaluru-WH3,413,20,In Stock,2026-03-22,2026-05-01
+INV00076,P0076,Gym Gloves,Sports & Fitness,Mumbai-WH2,400,20,In Stock,2026-05-29,2026-06-20
+INV00077,P0077,Protein Shaker Bottle,Sports & Fitness,Lucknow-WH1,465,50,In Stock,2026-03-21,2026-04-30
+INV00078,P0078,Yoga Block Set,Sports & Fitness,Hyderabad-WH5,362,75,In Stock,2026-02-28,2026-04-09
+INV00079,P0079,Cycling Helmet,Sports & Fitness,Kolkata-WH6,227,75,In Stock,2026-06-06,2026-07-11
+INV00080,P0080,Fitness Tracker Band,Sports & Fitness,Delhi-WH4,300,100,In Stock,2026-07-14,2026-07-30
+INV00081,P0081,Camping Tent 4-Person,Sports & Fitness,Hyderabad-WH5,425,50,In Stock,2026-06-16,2026-07-13
+INV00082,P0082,Vitamin C Face Serum,Beauty & Personal Care,Delhi-WH4,269,20,In Stock,2026-04-09,2026-04-21
+INV00083,P0083,Sunscreen SPF 50,Beauty & Personal Care,Bengaluru-WH3,248,30,In Stock,2026-06-26,2026-07-15
+INV00084,P0084,Hair Dryer 1800W,Beauty & Personal Care,Bengaluru-WH3,223,50,In Stock,2026-02-06,2026-03-22
+INV00085,P0085,Electric Trimmer,Beauty & Personal Care,Kolkata-WH6,444,20,In Stock,2026-05-13,2026-06-10
+INV00086,P0086,Face Wash Charcoal,Beauty & Personal Care,Bengaluru-WH3,445,50,In Stock,2026-04-07,2026-05-13
+INV00087,P0087,Lipstick Matte Finish,Beauty & Personal Care,Chennai-WH7,396,100,In Stock,2026-07-23,2026-09-01
+INV00088,P0088,Moisturizing Body Lotion,Beauty & Personal Care,Mumbai-WH2,172,50,In Stock,2026-06-04,2026-06-13
+INV00089,P0089,Hair Straightener,Beauty & Personal Care,Delhi-WH4,27,100,Low Stock,2026-02-04,2026-03-19
+INV00090,P0090,Perfume Eau de Parfum,Beauty & Personal Care,Chennai-WH7,372,100,In Stock,2026-03-29,2026-04-24
+INV00091,P0091,Anti-Dandruff Shampoo,Beauty & Personal Care,Hyderabad-WH5,379,100,In Stock,2026-04-30,2026-05-31
+INV00092,P0092,Beard Oil,Beauty & Personal Care,Mumbai-WH2,345,50,In Stock,2026-01-07,2026-02-01
+INV00093,P0093,Makeup Brush Set,Beauty & Personal Care,Hyderabad-WH5,299,20,In Stock,2026-07-05,2026-08-01
+INV00094,P0094,Nail Polish Set,Beauty & Personal Care,Lucknow-WH1,261,100,In Stock,2026-02-07,2026-03-02
+INV00095,P0095,Face Mask Sheet Pack,Beauty & Personal Care,Hyderabad-WH5,208,50,In Stock,2026-01-14,2026-02-05
+INV00096,P0096,Building Blocks Set 500pc,Toys & Games,Kolkata-WH6,13,75,Low Stock,2026-04-19,2026-06-03
+INV00097,P0097,Remote Control Car,Toys & Games,Kolkata-WH6,177,50,In Stock,2026-06-06,2026-06-26
+INV00098,P0098,Board Game Monopoly,Toys & Games,Kolkata-WH6,440,50,In Stock,2026-05-14,2026-06-22
+INV00099,P0099,Puzzle 1000 Pieces,Toys & Games,Mumbai-WH2,439,20,In Stock,2026-05-13,2026-05-28
+INV00100,P0100,Soft Toy Teddy Bear,Toys & Games,Bengaluru-WH3,228,75,In Stock,2026-07-21,2026-08-18
+INV00101,P0101,Action Figure Set,Toys & Games,Hyderabad-WH5,228,75,In Stock,2026-06-13,2026-07-21
+INV00102,P0102,Rubik's Cube,Toys & Games,Pune-WH8,139,50,In Stock,2026-05-31,2026-06-18
+INV00103,P0103,Kids' Tricycle,Toys & Games,Kolkata-WH6,145,20,In Stock,2026-02-05,2026-02-25
+INV00104,P0104,Educational Learning Tablet,Toys & Games,Pune-WH8,75,50,In Stock,2026-07-11,2026-08-24
+INV00105,P0105,Card Game UNO,Toys & Games,Delhi-WH4,247,100,In Stock,2026-05-04,2026-05-13
+INV00106,P0106,Drone for Kids,Toys & Games,Lucknow-WH1,252,20,In Stock,2026-07-04,2026-07-29
+INV00107,P0107,Art and Craft Kit,Toys & Games,Kolkata-WH6,457,50,In Stock,2026-06-06,2026-07-01
+INV00108,P0108,Basmati Rice 5kg,Grocery,Hyderabad-WH5,291,75,In Stock,2026-05-02,2026-05-25
+INV00109,P0109,Cooking Oil 1L,Grocery,Mumbai-WH2,223,75,In Stock,2026-02-06,2026-02-25
+INV00110,P0110,Whole Wheat Atta 5kg,Grocery,Kolkata-WH6,403,75,In Stock,2026-06-21,2026-07-29
+INV00111,P0111,Toor Dal 1kg,Grocery,Mumbai-WH2,78,50,In Stock,2026-04-07,2026-05-21
+INV00112,P0112,Green Tea Bags 100pc,Grocery,Delhi-WH4,175,20,In Stock,2026-02-16,2026-03-23
+INV00113,P0113,Instant Coffee 200g,Grocery,Chennai-WH7,228,50,In Stock,2026-06-12,2026-06-20
+INV00114,P0114,Almonds 500g,Grocery,Chennai-WH7,154,20,In Stock,2026-07-23,2026-08-08
+INV00115,P0115,Honey 500g,Grocery,Bengaluru-WH3,251,30,In Stock,2026-06-26,2026-08-02
+INV00116,P0116,Masala Tea 250g,Grocery,Chennai-WH7,184,30,In Stock,2026-07-29,2026-08-09
+INV00117,P0117,Peanut Butter 1kg,Grocery,Hyderabad-WH5,418,50,In Stock,2026-02-01,2026-02-20
+INV00118,P0118,Olive Oil 500ml,Grocery,Hyderabad-WH5,52,75,Low Stock,2026-06-16,2026-06-26
+INV00119,P0119,Breakfast Cereal 500g,Grocery,Lucknow-WH1,173,50,In Stock,2026-04-07,2026-05-05
+INV00120,P0120,Car Vacuum Cleaner,Automotive,Delhi-WH4,404,50,In Stock,2026-04-04,2026-05-03
+INV00121,P0121,Car Phone Holder,Automotive,Kolkata-WH6,454,50,In Stock,2026-04-25,2026-05-13
+INV00122,P0122,Engine Oil 1L,Automotive,Mumbai-WH2,217,100,In Stock,2026-06-22,2026-07-12
+INV00123,P0123,Car Seat Cover Set,Automotive,Delhi-WH4,190,75,In Stock,2026-07-02,2026-08-04
+INV00124,P0124,Tyre Inflator Portable,Automotive,Chennai-WH7,260,20,In Stock,2026-05-27,2026-06-25
+INV00125,P0125,Car Dashboard Camera,Automotive,Lucknow-WH1,154,100,In Stock,2026-01-27,2026-02-04
+INV00126,P0126,Bike Helmet,Automotive,Chennai-WH7,388,20,In Stock,2026-03-20,2026-04-08
+INV00127,P0127,Car Air Freshener,Automotive,Mumbai-WH2,242,20,In Stock,2026-04-08,2026-05-06
+INV00128,P0128,Car Floor Mats,Automotive,Pune-WH8,286,50,In Stock,2026-07-19,2026-08-05
+INV00129,P0129,Jumper Cables Heavy Duty,Automotive,Mumbai-WH2,320,100,In Stock,2026-04-30,2026-06-13
+INV00130,P0130,Bike Cover Waterproof,Automotive,Delhi-WH4,114,75,In Stock,2026-05-26,2026-06-26
+INV00131,P0131,Digital Blood Pressure Monitor,Health & Wellness,Lucknow-WH1,398,100,In Stock,2026-06-27,2026-07-19
+INV00132,P0132,Multivitamin Tablets 60ct,Health & Wellness,Mumbai-WH2,342,75,In Stock,2026-01-13,2026-02-22
+INV00133,P0133,Whey Protein 1kg,Health & Wellness,Kolkata-WH6,330,20,In Stock,2026-01-26,2026-02-04
+INV00134,P0134,Digital Thermometer,Health & Wellness,Kolkata-WH6,190,100,In Stock,2026-02-23,2026-04-09
+INV00135,P0135,Pulse Oximeter,Health & Wellness,Mumbai-WH2,47,20,In Stock,2026-04-08,2026-04-28
+INV00136,P0136,Omega-3 Fish Oil Capsules,Health & Wellness,Bengaluru-WH3,22,30,Low Stock,2026-04-17,2026-05-12
+INV00137,P0137,First Aid Kit,Health & Wellness,Lucknow-WH1,16,100,Low Stock,2026-07-04,2026-07-23
+INV00138,P0138,Weighing Scale Digital,Health & Wellness,Delhi-WH4,362,30,In Stock,2026-05-30,2026-07-03
+INV00139,P0139,Hand Sanitizer 500ml,Health & Wellness,Delhi-WH4,255,100,In Stock,2026-01-14,2026-02-01
+INV00140,P0140,N95 Face Masks Pack of 20,Health & Wellness,Lucknow-WH1,340,30,In Stock,2026-05-23,2026-07-04
+INV00141,P0141,Knee Support Brace,Health & Wellness,Pune-WH8,265,30,In Stock,2026-06-20,2026-07-01
+INV00142,P0142,Immunity Booster Tablets,Health & Wellness,Delhi-WH4,270,50,In Stock,2026-03-17,2026-04-21
+INV00143,P0001,Echo Dot (5th Gen),Electronics,Mumbai-WH2,385,75,In Stock,2026-07-20,2026-08-24
+INV00144,P0002,Fire TV Stick 4K Max,Electronics,Chennai-WH7,206,30,In Stock,2026-07-14,2026-08-07
+INV00145,P0003,Wireless Bluetooth Earbuds,Electronics,Bengaluru-WH3,378,20,In Stock,2026-05-23,2026-06-13
+INV00146,P0004,Noise Cancelling Headphones,Electronics,Hyderabad-WH5,262,20,In Stock,2026-02-20,2026-03-17
+INV00147,P0005,27-inch Full HD Monitor,Electronics,Bengaluru-WH3,380,75,In Stock,2026-04-25,2026-05-20
+INV00148,P0006,Mechanical Gaming Keyboard,Electronics,Pune-WH8,142,30,In Stock,2026-07-09,2026-08-11
+INV00149,P0007,Wireless Mouse,Electronics,Hyderabad-WH5,140,20,In Stock,2026-03-10,2026-04-15
+INV00150,P0008,Portable Power Bank 20000mAh,Electronics,Delhi-WH4,392,30,In Stock,2026-07-17,2026-08-24
+INV00151,P0009,Smartwatch Series 5,Electronics,Chennai-WH7,208,30,In Stock,2026-04-27,2026-06-11
+INV00152,P0010,Bluetooth Speaker,Electronics,Kolkata-WH6,265,20,In Stock,2026-06-27,2026-08-08
+INV00153,P0011,65W Fast Charger,Electronics,Pune-WH8,227,50,In Stock,2026-03-14,2026-04-26
+INV00154,P0012,USB-C Hub Adapter,Electronics,Bengaluru-WH3,159,75,In Stock,2026-05-18,2026-06-22
+INV00155,P0013,Laptop Cooling Pad,Electronics,Mumbai-WH2,156,50,In Stock,2026-04-12,2026-05-02
+INV00156,P0014,Webcam 1080p,Electronics,Kolkata-WH6,127,20,In Stock,2026-07-30,2026-08-26
+INV00157,P0015,Smart LED Bulb,Electronics,Kolkata-WH6,413,75,In Stock,2026-04-17,2026-05-13
+INV00158,P0016,Wireless Charging Pad,Electronics,Bengaluru-WH3,100,100,In Stock,2026-03-16,2026-03-23
+INV00159,P0017,Action Camera 4K,Electronics,Bengaluru-WH3,320,75,In Stock,2026-07-25,2026-09-07
+INV00160,P0018,Gaming Mouse Pad XL,Electronics,Lucknow-WH1,433,100,In Stock,2026-05-28,2026-06-28
+INV00161,P0019,Portable SSD 1TB,Electronics,Hyderabad-WH5,392,100,In Stock,2026-04-13,2026-05-14
+INV00162,P0020,HDMI Cable 2m,Electronics,Chennai-WH7,341,100,In Stock,2026-01-20,2026-02-03
+INV00163,P0021,Non-Stick Cookware Set,Home & Kitchen,Bengaluru-WH3,429,30,In Stock,2026-05-31,2026-06-16
+INV00164,P0022,Electric Kettle 1.5L,Home & Kitchen,Delhi-WH4,340,30,In Stock,2026-03-13,2026-04-13
+INV00165,P0023,Cotton Bedsheet Set,Home & Kitchen,Pune-WH8,70,30,In Stock,2026-01-17,2026-02-07
+INV00166,P0024,Stainless Steel Water Bottle,Home & Kitchen,Pune-WH8,106,30,In Stock,2026-05-08,2026-06-19
+INV00167,P0025,Air Fryer 4L,Home & Kitchen,Hyderabad-WH5,27,75,Low Stock,2026-06-25,2026-07-06
+INV00168,P0026,Vacuum Flask 1L,Home & Kitchen,Delhi-WH4,263,75,In Stock,2026-05-09,2026-06-04
+INV00169,P0027,Ceramic Dinner Set 24pc,Home & Kitchen,Kolkata-WH6,253,100,In Stock,2026-03-07,2026-03-17
+INV00170,P0028,Memory Foam Pillow,Home & Kitchen,Hyderabad-WH5,403,50,In Stock,2026-03-28,2026-05-11
+INV00171,P0029,Mixer Grinder 750W,Home & Kitchen,Chennai-WH7,351,50,In Stock,2026-06-25,2026-07-30
+INV00172,P0030,Induction Cooktop,Home & Kitchen,Chennai-WH7,333,50,In Stock,2026-07-28,2026-09-02
+INV00173,P0031,Microfiber Bath Towel Set,Home & Kitchen,Chennai-WH7,287,20,In Stock,2026-01-17,2026-02-15
+INV00174,P0032,LED Table Lamp,Home & Kitchen,Kolkata-WH6,34,30,In Stock,2026-04-15,2026-05-22
+INV00175,P0033,Storage Containers Set,Home & Kitchen,Chennai-WH7,133,50,In Stock,2026-06-07,2026-06-30
+INV00176,P0034,Pressure Cooker 5L,Home & Kitchen,Delhi-WH4,495,75,In Stock,2026-03-02,2026-03-19
+INV00177,P0035,Curtain Set 2pc,Home & Kitchen,Pune-WH8,18,50,Low Stock,2026-04-19,2026-05-02
+INV00178,P0036,Knife Set 6pc,Home & Kitchen,Hyderabad-WH5,492,75,In Stock,2026-04-04,2026-04-23
+INV00179,P0037,Door Mat Set,Home & Kitchen,Hyderabad-WH5,409,50,In Stock,2026-02-18,2026-02-27
+INV00180,P0038,Wall Clock,Home & Kitchen,Lucknow-WH1,149,30,In Stock,2026-01-26,2026-03-06
+INV00181,P0039,Atomic Habits,Books,Chennai-WH7,226,50,In Stock,2026-04-30,2026-05-13
+INV00182,P0040,The Alchemist,Books,Kolkata-WH6,70,20,In Stock,2026-03-08,2026-04-04
+INV00183,P0041,Rich Dad Poor Dad,Books,Mumbai-WH2,323,100,In Stock,2026-01-27,2026-03-11
+INV00184,P0042,Sapiens,Books,Kolkata-WH6,343,20,In Stock,2026-07-28,2026-08-25
+INV00185,P0043,Ikigai,Books,Chennai-WH7,191,20,In Stock,2026-03-05,2026-03-26
+INV00186,P0044,Think and Grow Rich,Books,Kolkata-WH6,450,100,In Stock,2026-03-26,2026-04-05
+INV00187,P0045,Wings of Fire,Books,Mumbai-WH2,320,50,In Stock,2026-02-21,2026-03-11
+INV00188,P0046,The Power of Habit,Books,Bengaluru-WH3,363,100,In Stock,2026-05-12,2026-06-18
+INV00189,P0047,Deep Work,Books,Chennai-WH7,210,30,In Stock,2026-02-20,2026-03-30
+INV00190,P0048,Zero to One,Books,Lucknow-WH1,399,50,In Stock,2026-02-05,2026-02-25
+INV00191,P0049,The Lean Startup,Books,Delhi-WH4,280,20,In Stock,2026-01-04,2026-02-05
+INV00192,P0050,Educated: A Memoir,Books,Lucknow-WH1,471,100,In Stock,2026-06-10,2026-06-21
+INV00193,P0051,Python Crash Course,Books,Pune-WH8,22,20,In Stock,2026-04-07,2026-04-23
+INV00194,P0052,Clean Code,Books,Bengaluru-WH3,308,20,In Stock,2026-05-19,2026-06-12
+INV00195,P0053,NCERT Mathematics Class 10,Books,Kolkata-WH6,235,50,In Stock,2026-06-01,2026-07-04
+INV00196,P0054,Men's Cotton T-Shirt,Clothing,Kolkata-WH6,316,100,In Stock,2026-01-09,2026-02-06
+INV00197,P0055,Women's Kurta Set,Clothing,Bengaluru-WH3,242,20,In Stock,2026-07-03,2026-07-21
+INV00198,P0056,Men's Slim Fit Jeans,Clothing,Kolkata-WH6,315,100,In Stock,2026-04-23,2026-05-06
+INV00199,P0057,Women's Yoga Leggings,Clothing,Mumbai-WH2,410,50,In Stock,2026-02-28,2026-03-27
+INV00200,P0058,Men's Formal Shirt,Clothing,Delhi-WH4,22,50,Low Stock,2026-01-05,2026-02-11
+INV00201,P0059,Women's Casual Dress,Clothing,Pune-WH8,374,50,In Stock,2026-02-04,2026-02-25
+INV00202,P0060,Men's Hoodie,Clothing,Lucknow-WH1,219,20,In Stock,2026-01-06,2026-02-20
+INV00203,P0061,Women's Denim Jacket,Clothing,Bengaluru-WH3,459,30,In Stock,2026-01-31,2026-03-04
+INV00204,P0062,Men's Track Pants,Clothing,Pune-WH8,147,50,In Stock,2026-07-28,2026-08-16
+INV00205,P0063,Women's Saree,Clothing,Pune-WH8,56,50,In Stock,2026-04-28,2026-05-20
+INV00206,P0064,Kids' T-Shirt Pack of 3,Clothing,Bengaluru-WH3,22,50,Low Stock,2026-03-07,2026-03-19
+INV00207,P0065,Men's Formal Trousers,Clothing,Bengaluru-WH3,227,50,In Stock,2026-03-08,2026-03-20
+INV00208,P0066,Women's Sports Bra,Clothing,Bengaluru-WH3,211,75,In Stock,2026-04-19,2026-05-18
+INV00209,P0067,Men's Winter Jacket,Clothing,Chennai-WH7,438,20,In Stock,2026-02-17,2026-03-10
+INV00210,P0068,Yoga Mat 6mm,Sports & Fitness,Delhi-WH4,205,20,In Stock,2026-04-19,2026-05-18
+INV00211,P0069,Adjustable Dumbbells Set,Sports & Fitness,Kolkata-WH6,261,20,In Stock,2026-04-21,2026-05-07
+INV00212,P0070,Resistance Bands Set,Sports & Fitness,Hyderabad-WH5,232,50,In Stock,2026-03-29,2026-04-26
+INV00213,P0071,Skipping Rope,Sports & Fitness,Bengaluru-WH3,215,75,In Stock,2026-02-08,2026-02-18
+INV00214,P0072,Cricket Bat Kashmir Willow,Sports & Fitness,Delhi-WH4,207,75,In Stock,2026-07-14,2026-07-24
+INV00215,P0073,Badminton Racket Set,Sports & Fitness,Bengaluru-WH3,232,50,In Stock,2026-02-01,2026-02-08
+INV00216,P0074,Football Size 5,Sports & Fitness,Lucknow-WH1,455,50,In Stock,2026-07-14,2026-08-17
+INV00217,P0075,Treadmill Foldable,Sports & Fitness,Pune-WH8,21,75,Low Stock,2026-06-01,2026-06-08
+INV00218,P0076,Gym Gloves,Sports & Fitness,Kolkata-WH6,236,20,In Stock,2026-07-20,2026-07-31
+INV00219,P0077,Protein Shaker Bottle,Sports & Fitness,Bengaluru-WH3,42,100,Low Stock,2026-01-27,2026-02-27
+INV00220,P0078,Yoga Block Set,Sports & Fitness,Pune-WH8,445,100,In Stock,2026-02-24,2026-03-14
+INV00221,P0079,Cycling Helmet,Sports & Fitness,Delhi-WH4,186,30,In Stock,2026-05-31,2026-06-21
+INV00222,P0080,Fitness Tracker Band,Sports & Fitness,Delhi-WH4,8,50,Low Stock,2026-03-14,2026-04-23
+INV00223,P0081,Camping Tent 4-Person,Sports & Fitness,Hyderabad-WH5,375,100,In Stock,2026-07-02,2026-07-29
+INV00224,P0082,Vitamin C Face Serum,Beauty & Personal Care,Mumbai-WH2,445,75,In Stock,2026-03-29,2026-05-05
+INV00225,P0083,Sunscreen SPF 50,Beauty & Personal Care,Lucknow-WH1,458,75,In Stock,2026-06-01,2026-06-26
+INV00226,P0084,Hair Dryer 1800W,Beauty & Personal Care,Delhi-WH4,74,20,In Stock,2026-07-03,2026-08-12
+INV00227,P0085,Electric Trimmer,Beauty & Personal Care,Delhi-WH4,16,30,Low Stock,2026-03-14,2026-04-01
+INV00228,P0086,Face Wash Charcoal,Beauty & Personal Care,Chennai-WH7,349,50,In Stock,2026-04-19,2026-05-29
+INV00229,P0087,Lipstick Matte Finish,Beauty & Personal Care,Kolkata-WH6,321,50,In Stock,2026-07-12,2026-07-26
+INV00230,P0088,Moisturizing Body Lotion,Beauty & Personal Care,Lucknow-WH1,73,20,In Stock,2026-03-22,2026-04-02
+INV00231,P0089,Hair Straightener,Beauty & Personal Care,Mumbai-WH2,165,50,In Stock,2026-05-23,2026-07-01
+INV00232,P0090,Perfume Eau de Parfum,Beauty & Personal Care,Lucknow-WH1,398,50,In Stock,2026-01-29,2026-02-08
+INV00233,P0091,Anti-Dandruff Shampoo,Beauty & Personal Care,Delhi-WH4,97,50,In Stock,2026-04-14,2026-05-14
+INV00234,P0092,Beard Oil,Beauty & Personal Care,Delhi-WH4,114,75,In Stock,2026-02-24,2026-03-18
+INV00235,P0093,Makeup Brush Set,Beauty & Personal Care,Lucknow-WH1,161,75,In Stock,2026-07-04,2026-08-03
+INV00236,P0094,Nail Polish Set,Beauty & Personal Care,Hyderabad-WH5,99,75,In Stock,2026-07-02,2026-07-12
+INV00237,P0095,Face Mask Sheet Pack,Beauty & Personal Care,Lucknow-WH1,295,100,In Stock,2026-03-17,2026-03-31
+INV00238,P0096,Building Blocks Set 500pc,Toys & Games,Chennai-WH7,394,50,In Stock,2026-03-04,2026-04-08
+INV00239,P0097,Remote Control Car,Toys & Games,Pune-WH8,16,30,Low Stock,2026-01-28,2026-03-05
+INV00240,P0098,Board Game Monopoly,Toys & Games,Lucknow-WH1,424,50,In Stock,2026-04-26,2026-05-06
+INV00241,P0099,Puzzle 1000 Pieces,Toys & Games,Mumbai-WH2,419,30,In Stock,2026-04-01,2026-04-18
+INV00242,P0100,Soft Toy Teddy Bear,Toys & Games,Delhi-WH4,441,30,In Stock,2026-06-13,2026-07-26
+INV00243,P0101,Action Figure Set,Toys & Games,Pune-WH8,47,75,Low Stock,2026-06-17,2026-07-28
+INV00244,P0102,Rubik's Cube,Toys & Games,Kolkata-WH6,194,100,In Stock,2026-01-31,2026-03-08
+INV00245,P0103,Kids' Tricycle,Toys & Games,Chennai-WH7,309,75,In Stock,2026-04-09,2026-04-18
+INV00246,P0104,Educational Learning Tablet,Toys & Games,Kolkata-WH6,309,20,In Stock,2026-05-10,2026-06-01
+INV00247,P0105,Card Game UNO,Toys & Games,Delhi-WH4,15,20,Low Stock,2026-01-18,2026-02-16
+INV00248,P0106,Drone for Kids,Toys & Games,Kolkata-WH6,456,100,In Stock,2026-01-25,2026-02-25
+INV00249,P0107,Art and Craft Kit,Toys & Games,Delhi-WH4,126,20,In Stock,2026-05-08,2026-06-21
+INV00250,P0108,Basmati Rice 5kg,Grocery,Delhi-WH4,455,75,In Stock,2026-03-18,2026-04-25
+INV00251,P0109,Cooking Oil 1L,Grocery,Lucknow-WH1,265,100,In Stock,2026-07-05,2026-07-28
+INV00252,P0110,Whole Wheat Atta 5kg,Grocery,Hyderabad-WH5,22,75,Low Stock,2026-04-03,2026-04-28
+INV00253,P0111,Toor Dal 1kg,Grocery,Kolkata-WH6,423,30,In Stock,2026-07-12,2026-08-09
+INV00254,P0112,Green Tea Bags 100pc,Grocery,Delhi-WH4,476,50,In Stock,2026-05-03,2026-05-11
+INV00255,P0113,Instant Coffee 200g,Grocery,Pune-WH8,436,75,In Stock,2026-04-08,2026-04-15
+INV00256,P0114,Almonds 500g,Grocery,Hyderabad-WH5,200,30,In Stock,2026-01-07,2026-02-13
+INV00257,P0115,Honey 500g,Grocery,Kolkata-WH6,217,30,In Stock,2026-06-20,2026-07-08
+INV00258,P0116,Masala Tea 250g,Grocery,Pune-WH8,56,100,Low Stock,2026-06-22,2026-07-09
+INV00259,P0117,Peanut Butter 1kg,Grocery,Chennai-WH7,13,30,Low Stock,2026-06-14,2026-07-15
+INV00260,P0118,Olive Oil 500ml,Grocery,Mumbai-WH2,62,100,Low Stock,2026-04-25,2026-06-03
+INV00261,P0119,Breakfast Cereal 500g,Grocery,Lucknow-WH1,378,20,In Stock,2026-01-10,2026-02-24
+INV00262,P0120,Car Vacuum Cleaner,Automotive,Delhi-WH4,223,20,In Stock,2026-06-03,2026-06-14
+INV00263,P0121,Car Phone Holder,Automotive,Hyderabad-WH5,432,100,In Stock,2026-01-04,2026-02-15
+INV00264,P0122,Engine Oil 1L,Automotive,Mumbai-WH2,334,75,In Stock,2026-01-16,2026-01-26
+INV00265,P0123,Car Seat Cover Set,Automotive,Delhi-WH4,69,75,Low Stock,2026-06-29,2026-07-31
+INV00266,P0124,Tyre Inflator Portable,Automotive,Bengaluru-WH3,270,20,In Stock,2026-04-02,2026-05-12
+INV00267,P0125,Car Dashboard Camera,Automotive,Pune-WH8,238,75,In Stock,2026-05-10,2026-05-20
+INV00268,P0126,Bike Helmet,Automotive,Mumbai-WH2,142,100,In Stock,2026-05-02,2026-05-17
+INV00269,P0127,Car Air Freshener,Automotive,Chennai-WH7,259,30,In Stock,2026-01-29,2026-02-11
+INV00270,P0128,Car Floor Mats,Automotive,Kolkata-WH6,218,100,In Stock,2026-04-16,2026-05-12
+INV00271,P0129,Jumper Cables Heavy Duty,Automotive,Chennai-WH7,14,75,Low Stock,2026-04-29,2026-05-18
+INV00272,P0130,Bike Cover Waterproof,Automotive,Kolkata-WH6,492,100,In Stock,2026-04-06,2026-05-07
+INV00273,P0131,Digital Blood Pressure Monitor,Health & Wellness,Mumbai-WH2,303,30,In Stock,2026-02-11,2026-02-20
+INV00274,P0132,Multivitamin Tablets 60ct,Health & Wellness,Kolkata-WH6,443,20,In Stock,2026-02-25,2026-03-27
+INV00275,P0133,Whey Protein 1kg,Health & Wellness,Chennai-WH7,122,100,In Stock,2026-07-12,2026-08-17
+INV00276,P0134,Digital Thermometer,Health & Wellness,Hyderabad-WH5,374,100,In Stock,2026-07-23,2026-08-10
+INV00277,P0135,Pulse Oximeter,Health & Wellness,Kolkata-WH6,22,20,In Stock,2026-05-10,2026-06-08
+INV00278,P0136,Omega-3 Fish Oil Capsules,Health & Wellness,Mumbai-WH2,217,75,In Stock,2026-07-14,2026-08-07
+INV00279,P0137,First Aid Kit,Health & Wellness,Chennai-WH7,327,75,In Stock,2026-02-21,2026-03-23
+INV00280,P0138,Weighing Scale Digital,Health & Wellness,Mumbai-WH2,282,30,In Stock,2026-07-10,2026-07-24
+INV00281,P0139,Hand Sanitizer 500ml,Health & Wellness,Pune-WH8,372,75,In Stock,2026-03-12,2026-04-20
+INV00282,P0140,N95 Face Masks Pack of 20,Health & Wellness,Pune-WH8,483,50,In Stock,2026-05-11,2026-06-15
+INV00283,P0141,Knee Support Brace,Health & Wellness,Delhi-WH4,191,100,In Stock,2026-06-12,2026-07-10
+INV00284,P0142,Immunity Booster Tablets,Health & Wellness,Hyderabad-WH5,110,100,In Stock,2026-03-05,2026-04-04
+INV00285,P0001,Echo Dot (5th Gen),Electronics,Chennai-WH7,309,100,In Stock,2026-06-04,2026-07-11
+INV00286,P0002,Fire TV Stick 4K Max,Electronics,Mumbai-WH2,90,50,In Stock,2026-02-10,2026-02-19
+INV00287,P0003,Wireless Bluetooth Earbuds,Electronics,Mumbai-WH2,313,30,In Stock,2026-01-19,2026-02-19
+INV00288,P0004,Noise Cancelling Headphones,Electronics,Hyderabad-WH5,218,100,In Stock,2026-02-04,2026-02-20
+INV00289,P0005,27-inch Full HD Monitor,Electronics,Chennai-WH7,414,75,In Stock,2026-02-01,2026-03-16
+INV00290,P0006,Mechanical Gaming Keyboard,Electronics,Mumbai-WH2,291,75,In Stock,2026-06-02,2026-07-15
+INV00291,P0007,Wireless Mouse,Electronics,Delhi-WH4,107,50,In Stock,2026-03-06,2026-03-15
+INV00292,P0008,Portable Power Bank 20000mAh,Electronics,Delhi-WH4,321,20,In Stock,2026-03-07,2026-04-18
+INV00293,P0009,Smartwatch Series 5,Electronics,Pune-WH8,285,30,In Stock,2026-01-14,2026-02-10
+INV00294,P0010,Bluetooth Speaker,Electronics,Chennai-WH7,271,30,In Stock,2026-05-15,2026-06-21
+INV00295,P0011,65W Fast Charger,Electronics,Kolkata-WH6,118,30,In Stock,2026-03-29,2026-04-26
+INV00296,P0012,USB-C Hub Adapter,Electronics,Bengaluru-WH3,216,30,In Stock,2026-01-17,2026-02-01
+INV00297,P0013,Laptop Cooling Pad,Electronics,Hyderabad-WH5,397,100,In Stock,2026-05-09,2026-06-01
+INV00298,P0014,Webcam 1080p,Electronics,Pune-WH8,258,20,In Stock,2026-02-02,2026-02-20
+INV00299,P0015,Smart LED Bulb,Electronics,Bengaluru-WH3,206,100,In Stock,2026-06-23,2026-08-06
+INV00300,P0016,Wireless Charging Pad,Electronics,Delhi-WH4,148,50,In Stock,2026-02-04,2026-03-11
+INV00301,P0017,Action Camera 4K,Electronics,Delhi-WH4,292,30,In Stock,2026-07-27,2026-08-11
+INV00302,P0018,Gaming Mouse Pad XL,Electronics,Bengaluru-WH3,296,30,In Stock,2026-01-25,2026-03-01
+INV00303,P0019,Portable SSD 1TB,Electronics,Pune-WH8,261,75,In Stock,2026-03-30,2026-04-06
+INV00304,P0020,HDMI Cable 2m,Electronics,Delhi-WH4,290,50,In Stock,2026-06-28,2026-08-02
+INV00305,P0021,Non-Stick Cookware Set,Home & Kitchen,Kolkata-WH6,428,20,In Stock,2026-03-25,2026-04-21
+INV00306,P0022,Electric Kettle 1.5L,Home & Kitchen,Pune-WH8,354,75,In Stock,2026-07-08,2026-08-14
+INV00307,P0023,Cotton Bedsheet Set,Home & Kitchen,Mumbai-WH2,234,50,In Stock,2026-02-25,2026-03-08
+INV00308,P0024,Stainless Steel Water Bottle,Home & Kitchen,Bengaluru-WH3,342,50,In Stock,2026-02-27,2026-03-25
+INV00309,P0025,Air Fryer 4L,Home & Kitchen,Kolkata-WH6,105,50,In Stock,2026-03-08,2026-04-16
+INV00310,P0026,Vacuum Flask 1L,Home & Kitchen,Mumbai-WH2,35,50,Low Stock,2026-05-10,2026-06-08
+INV00311,P0027,Ceramic Dinner Set 24pc,Home & Kitchen,Lucknow-WH1,438,100,In Stock,2026-02-09,2026-03-17
+INV00312,P0028,Memory Foam Pillow,Home & Kitchen,Bengaluru-WH3,25,100,Low Stock,2026-03-14,2026-04-22
+INV00313,P0029,Mixer Grinder 750W,Home & Kitchen,Lucknow-WH1,375,30,In Stock,2026-04-11,2026-05-25
+INV00314,P0030,Induction Cooktop,Home & Kitchen,Kolkata-WH6,230,50,In Stock,2026-04-20,2026-05-08
+INV00315,P0031,Microfiber Bath Towel Set,Home & Kitchen,Hyderabad-WH5,100,30,In Stock,2026-05-31,2026-06-13
+INV00316,P0032,LED Table Lamp,Home & Kitchen,Chennai-WH7,274,75,In Stock,2026-07-25,2026-08-30
+INV00317,P0033,Storage Containers Set,Home & Kitchen,Lucknow-WH1,412,100,In Stock,2026-05-21,2026-06-17
+INV00318,P0034,Pressure Cooker 5L,Home & Kitchen,Kolkata-WH6,8,75,Low Stock,2026-05-30,2026-06-23
+INV00319,P0035,Curtain Set 2pc,Home & Kitchen,Delhi-WH4,396,100,In Stock,2026-06-17,2026-07-11
+INV00320,P0036,Knife Set 6pc,Home & Kitchen,Hyderabad-WH5,410,20,In Stock,2026-01-19,2026-01-30
+INV00321,P0037,Door Mat Set,Home & Kitchen,Lucknow-WH1,153,30,In Stock,2026-05-08,2026-06-21
+INV00322,P0038,Wall Clock,Home & Kitchen,Pune-WH8,133,100,In Stock,2026-02-22,2026-03-23
+INV00323,P0039,Atomic Habits,Books,Hyderabad-WH5,430,100,In Stock,2026-02-11,2026-02-25
+INV00324,P0040,The Alchemist,Books,Lucknow-WH1,54,100,Low Stock,2026-07-27,2026-08-07
+INV00325,P0041,Rich Dad Poor Dad,Books,Chennai-WH7,312,100,In Stock,2026-06-17,2026-07-01
+INV00326,P0042,Sapiens,Books,Delhi-WH4,491,30,In Stock,2026-07-18,2026-08-31
+INV00327,P0043,Ikigai,Books,Delhi-WH4,189,75,In Stock,2026-03-27,2026-04-16
+INV00328,P0044,Think and Grow Rich,Books,Hyderabad-WH5,407,100,In Stock,2026-06-15,2026-06-26
+INV00329,P0045,Wings of Fire,Books,Mumbai-WH2,45,50,Low Stock,2026-07-06,2026-08-13
+INV00330,P0046,The Power of Habit,Books,Lucknow-WH1,437,30,In Stock,2026-03-21,2026-04-26
+INV00331,P0047,Deep Work,Books,Kolkata-WH6,202,20,In Stock,2026-06-17,2026-06-29
+INV00332,P0048,Zero to One,Books,Chennai-WH7,146,30,In Stock,2026-04-12,2026-04-30
+INV00333,P0049,The Lean Startup,Books,Hyderabad-WH5,426,50,In Stock,2026-03-27,2026-04-21
+INV00334,P0050,Educated: A Memoir,Books,Chennai-WH7,83,20,In Stock,2026-02-18,2026-03-04
+INV00335,P0051,Python Crash Course,Books,Delhi-WH4,174,50,In Stock,2026-07-26,2026-08-26
+INV00336,P0052,Clean Code,Books,Bengaluru-WH3,73,30,In Stock,2026-05-29,2026-06-23
+INV00337,P0053,NCERT Mathematics Class 10,Books,Lucknow-WH1,250,20,In Stock,2026-07-15,2026-08-19
+INV00338,P0054,Men's Cotton T-Shirt,Clothing,Delhi-WH4,341,50,In Stock,2026-03-03,2026-03-27
+INV00339,P0055,Women's Kurta Set,Clothing,Chennai-WH7,196,20,In Stock,2026-07-28,2026-08-25
+INV00340,P0056,Men's Slim Fit Jeans,Clothing,Hyderabad-WH5,241,20,In Stock,2026-07-07,2026-07-17
+INV00341,P0057,Women's Yoga Leggings,Clothing,Chennai-WH7,25,30,Low Stock,2026-05-30,2026-07-09
+INV00342,P0058,Men's Formal Shirt,Clothing,Mumbai-WH2,26,75,Low Stock,2026-05-31,2026-06-29
+INV00343,P0059,Women's Casual Dress,Clothing,Mumbai-WH2,200,30,In Stock,2026-03-31,2026-04-15
+INV00344,P0060,Men's Hoodie,Clothing,Mumbai-WH2,132,20,In Stock,2026-07-12,2026-07-30
+INV00345,P0061,Women's Denim Jacket,Clothing,Lucknow-WH1,467,30,In Stock,2026-02-15,2026-03-12
+INV00346,P0062,Men's Track Pants,Clothing,Mumbai-WH2,249,50,In Stock,2026-04-16,2026-04-27
+INV00347,P0063,Women's Saree,Clothing,Chennai-WH7,263,20,In Stock,2026-06-08,2026-07-06
+INV00348,P0064,Kids' T-Shirt Pack of 3,Clothing,Chennai-WH7,129,20,In Stock,2026-05-19,2026-06-16
+INV00349,P0065,Men's Formal Trousers,Clothing,Hyderabad-WH5,62,30,In Stock,2026-02-28,2026-03-19
+INV00350,P0066,Women's Sports Bra,Clothing,Chennai-WH7,200,50,In Stock,2026-07-10,2026-07-17
+INV00351,P0067,Men's Winter Jacket,Clothing,Bengaluru-WH3,265,50,In Stock,2026-06-05,2026-06-16
+INV00352,P0068,Yoga Mat 6mm,Sports & Fitness,Kolkata-WH6,463,75,In Stock,2026-07-01,2026-07-28
+INV00353,P0069,Adjustable Dumbbells Set,Sports & Fitness,Mumbai-WH2,224,100,In Stock,2026-01-29,2026-02-28
+INV00354,P0070,Resistance Bands Set,Sports & Fitness,Pune-WH8,280,30,In Stock,2026-05-28,2026-06-07
+INV00355,P0071,Skipping Rope,Sports & Fitness,Kolkata-WH6,90,50,In Stock,2026-06-04,2026-06-22
+INV00356,P0072,Cricket Bat Kashmir Willow,Sports & Fitness,Bengaluru-WH3,43,100,Low Stock,2026-02-02,2026-02-15
+INV00357,P0073,Badminton Racket Set,Sports & Fitness,Hyderabad-WH5,81,100,Low Stock,2026-06-02,2026-07-17
+INV00358,P0074,Football Size 5,Sports & Fitness,Hyderabad-WH5,257,20,In Stock,2026-03-19,2026-04-02
+INV00359,P0075,Treadmill Foldable,Sports & Fitness,Hyderabad-WH5,3,20,Low Stock,2026-02-28,2026-04-08
+INV00360,P0076,Gym Gloves,Sports & Fitness,Kolkata-WH6,355,75,In Stock,2026-05-31,2026-07-14
+INV00361,P0077,Protein Shaker Bottle,Sports & Fitness,Delhi-WH4,297,20,In Stock,2026-03-17,2026-04-03
+INV00362,P0078,Yoga Block Set,Sports & Fitness,Chennai-WH7,164,30,In Stock,2026-01-05,2026-01-19
+INV00363,P0079,Cycling Helmet,Sports & Fitness,Bengaluru-WH3,420,20,In Stock,2026-01-31,2026-03-07
+INV00364,P0080,Fitness Tracker Band,Sports & Fitness,Hyderabad-WH5,455,20,In Stock,2026-02-11,2026-02-21
+INV00365,P0081,Camping Tent 4-Person,Sports & Fitness,Hyderabad-WH5,359,50,In Stock,2026-04-25,2026-06-03
+INV00366,P0082,Vitamin C Face Serum,Beauty & Personal Care,Chennai-WH7,206,50,In Stock,2026-06-12,2026-07-08
+INV00367,P0083,Sunscreen SPF 50,Beauty & Personal Care,Mumbai-WH2,353,100,In Stock,2026-02-10,2026-03-18
+INV00368,P0084,Hair Dryer 1800W,Beauty & Personal Care,Bengaluru-WH3,481,100,In Stock,2026-02-04,2026-02-26
+INV00369,P0085,Electric Trimmer,Beauty & Personal Care,Chennai-WH7,234,50,In Stock,2026-06-08,2026-06-21
+INV00370,P0086,Face Wash Charcoal,Beauty & Personal Care,Chennai-WH7,159,50,In Stock,2026-06-30,2026-08-12
+INV00371,P0087,Lipstick Matte Finish,Beauty & Personal Care,Mumbai-WH2,465,50,In Stock,2026-02-21,2026-03-09
+INV00372,P0088,Moisturizing Body Lotion,Beauty & Personal Care,Mumbai-WH2,286,20,In Stock,2026-01-28,2026-02-10
+INV00373,P0089,Hair Straightener,Beauty & Personal Care,Delhi-WH4,31,100,Low Stock,2026-03-25,2026-04-09
+INV00374,P0090,Perfume Eau de Parfum,Beauty & Personal Care,Delhi-WH4,52,50,In Stock,2026-04-17,2026-05-28
+INV00375,P0091,Anti-Dandruff Shampoo,Beauty & Personal Care,Bengaluru-WH3,454,30,In Stock,2026-03-19,2026-04-06
+INV00376,P0092,Beard Oil,Beauty & Personal Care,Hyderabad-WH5,478,20,In Stock,2026-07-09,2026-07-24
+INV00377,P0093,Makeup Brush Set,Beauty & Personal Care,Bengaluru-WH3,451,50,In Stock,2026-04-15,2026-05-03
+INV00378,P0094,Nail Polish Set,Beauty & Personal Care,Chennai-WH7,244,20,In Stock,2026-06-14,2026-07-06
+INV00379,P0095,Face Mask Sheet Pack,Beauty & Personal Care,Bengaluru-WH3,5,30,Low Stock,2026-03-25,2026-04-16
+INV00380,P0096,Building Blocks Set 500pc,Toys & Games,Hyderabad-WH5,81,30,In Stock,2026-05-21,2026-06-24
+INV00381,P0097,Remote Control Car,Toys & Games,Pune-WH8,409,20,In Stock,2026-04-28,2026-06-04
+INV00382,P0098,Board Game Monopoly,Toys & Games,Chennai-WH7,15,50,Low Stock,2026-07-20,2026-08-04
+INV00383,P0099,Puzzle 1000 Pieces,Toys & Games,Delhi-WH4,333,100,In Stock,2026-07-15,2026-08-25
+INV00384,P0100,Soft Toy Teddy Bear,Toys & Games,Pune-WH8,327,75,In Stock,2026-07-04,2026-08-05
+INV00385,P0101,Action Figure Set,Toys & Games,Pune-WH8,154,20,In Stock,2026-05-22,2026-06-29
+INV00386,P0102,Rubik's Cube,Toys & Games,Pune-WH8,441,30,In Stock,2026-01-23,2026-02-01
+INV00387,P0103,Kids' Tricycle,Toys & Games,Pune-WH8,332,50,In Stock,2026-02-18,2026-03-15
+INV00388,P0104,Educational Learning Tablet,Toys & Games,Lucknow-WH1,10,30,Low Stock,2026-02-28,2026-03-09
+INV00389,P0105,Card Game UNO,Toys & Games,Kolkata-WH6,437,20,In Stock,2026-01-08,2026-02-22
+INV00390,P0106,Drone for Kids,Toys & Games,Pune-WH8,494,30,In Stock,2026-03-17,2026-04-22
+INV00391,P0107,Art and Craft Kit,Toys & Games,Bengaluru-WH3,176,50,In Stock,2026-02-19,2026-03-25
+INV00392,P0108,Basmati Rice 5kg,Grocery,Kolkata-WH6,148,20,In Stock,2026-04-25,2026-06-05
+INV00393,P0109,Cooking Oil 1L,Grocery,Delhi-WH4,303,30,In Stock,2026-05-08,2026-06-11
+INV00394,P0110,Whole Wheat Atta 5kg,Grocery,Delhi-WH4,297,100,In Stock,2026-03-26,2026-04-13
+INV00395,P0111,Toor Dal 1kg,Grocery,Delhi-WH4,284,20,In Stock,2026-07-29,2026-09-09
+INV00396,P0112,Green Tea Bags 100pc,Grocery,Bengaluru-WH3,407,100,In Stock,2026-05-31,2026-06-19
+INV00397,P0113,Instant Coffee 200g,Grocery,Chennai-WH7,331,30,In Stock,2026-06-24,2026-07-11
+INV00398,P0114,Almonds 500g,Grocery,Pune-WH8,281,75,In Stock,2026-05-16,2026-05-24
+INV00399,P0115,Honey 500g,Grocery,Pune-WH8,452,20,In Stock,2026-03-15,2026-04-02
+INV00400,P0116,Masala Tea 250g,Grocery,Delhi-WH4,180,75,In Stock,2026-07-20,2026-08-10
+INV00401,P0117,Peanut Butter 1kg,Grocery,Mumbai-WH2,266,100,In Stock,2026-06-07,2026-07-07
+INV00402,P0118,Olive Oil 500ml,Grocery,Delhi-WH4,36,20,In Stock,2026-07-08,2026-08-11
+INV00403,P0119,Breakfast Cereal 500g,Grocery,Bengaluru-WH3,345,20,In Stock,2026-06-19,2026-07-08
+INV00404,P0120,Car Vacuum Cleaner,Automotive,Kolkata-WH6,127,50,In Stock,2026-07-04,2026-08-09
+INV00405,P0121,Car Phone Holder,Automotive,Lucknow-WH1,177,20,In Stock,2026-05-04,2026-05-11
+INV00406,P0122,Engine Oil 1L,Automotive,Pune-WH8,245,50,In Stock,2026-01-05,2026-02-16
+INV00407,P0123,Car Seat Cover Set,Automotive,Hyderabad-WH5,289,50,In Stock,2026-06-21,2026-08-03
+INV00408,P0124,Tyre Inflator Portable,Automotive,Chennai-WH7,101,50,In Stock,2026-04-30,2026-05-31
+INV00409,P0125,Car Dashboard Camera,Automotive,Chennai-WH7,360,75,In Stock,2026-02-05,2026-02-16
+INV00410,P0126,Bike Helmet,Automotive,Delhi-WH4,279,20,In Stock,2026-07-30,2026-08-26
+INV00411,P0127,Car Air Freshener,Automotive,Kolkata-WH6,37,100,Low Stock,2026-07-22,2026-08-14
+INV00412,P0128,Car Floor Mats,Automotive,Hyderabad-WH5,378,50,In Stock,2026-03-16,2026-04-02
+INV00413,P0129,Jumper Cables Heavy Duty,Automotive,Bengaluru-WH3,460,50,In Stock,2026-06-02,2026-06-30
+INV00414,P0130,Bike Cover Waterproof,Automotive,Kolkata-WH6,51,30,In Stock,2026-02-21,2026-03-02
+INV00415,P0131,Digital Blood Pressure Monitor,Health & Wellness,Kolkata-WH6,313,20,In Stock,2026-04-03,2026-04-28
+INV00416,P0132,Multivitamin Tablets 60ct,Health & Wellness,Mumbai-WH2,297,75,In Stock,2026-02-26,2026-03-27
+INV00417,P0133,Whey Protein 1kg,Health & Wellness,Mumbai-WH2,471,20,In Stock,2026-01-10,2026-02-24
+INV00418,P0134,Digital Thermometer,Health & Wellness,Chennai-WH7,254,50,In Stock,2026-04-01,2026-04-14
+INV00419,P0135,Pulse Oximeter,Health & Wellness,Delhi-WH4,500,75,In Stock,2026-03-03,2026-04-04
+INV00420,P0136,Omega-3 Fish Oil Capsules,Health & Wellness,Kolkata-WH6,375,100,In Stock,2026-01-06,2026-02-03
+INV00421,P0137,First Aid Kit,Health & Wellness,Lucknow-WH1,128,20,In Stock,2026-05-09,2026-05-31
+INV00422,P0138,Weighing Scale Digital,Health & Wellness,Pune-WH8,452,30,In Stock,2026-02-09,2026-03-03
+INV00423,P0139,Hand Sanitizer 500ml,Health & Wellness,Hyderabad-WH5,68,75,Low Stock,2026-07-02,2026-08-09
+INV00424,P0140,N95 Face Masks Pack of 20,Health & Wellness,Pune-WH8,444,20,In Stock,2026-07-04,2026-07-23
+INV00425,P0141,Knee Support Brace,Health & Wellness,Bengaluru-WH3,110,100,In Stock,2026-02-01,2026-02-16
+INV00426,P0142,Immunity Booster Tablets,Health & Wellness,Mumbai-WH2,225,20,In Stock,2026-07-25,2026-09-03
+INV00427,P0001,Echo Dot (5th Gen),Electronics,Delhi-WH4,180,50,In Stock,2026-06-25,2026-07-30
+INV00428,P0002,Fire TV Stick 4K Max,Electronics,Kolkata-WH6,449,30,In Stock,2026-02-03,2026-02-14
+INV00429,P0003,Wireless Bluetooth Earbuds,Electronics,Bengaluru-WH3,225,50,In Stock,2026-06-01,2026-07-05
+INV00430,P0004,Noise Cancelling Headphones,Electronics,Delhi-WH4,387,75,In Stock,2026-02-28,2026-03-11
+INV00431,P0005,27-inch Full HD Monitor,Electronics,Mumbai-WH2,156,100,In Stock,2026-02-25,2026-03-19
+INV00432,P0006,Mechanical Gaming Keyboard,Electronics,Mumbai-WH2,459,20,In Stock,2026-05-20,2026-06-28
+INV00433,P0007,Wireless Mouse,Electronics,Chennai-WH7,82,30,In Stock,2026-01-17,2026-02-20
+INV00434,P0008,Portable Power Bank 20000mAh,Electronics,Kolkata-WH6,400,100,In Stock,2026-03-11,2026-03-19
+INV00435,P0009,Smartwatch Series 5,Electronics,Lucknow-WH1,120,100,In Stock,2026-01-28,2026-03-08
+INV00436,P0010,Bluetooth Speaker,Electronics,Lucknow-WH1,124,75,In Stock,2026-03-21,2026-05-02
+INV00437,P0011,65W Fast Charger,Electronics,Kolkata-WH6,366,20,In Stock,2026-06-26,2026-07-05
+INV00438,P0012,USB-C Hub Adapter,Electronics,Lucknow-WH1,66,20,In Stock,2026-05-12,2026-05-28
+INV00439,P0013,Laptop Cooling Pad,Electronics,Hyderabad-WH5,38,50,Low Stock,2026-01-10,2026-02-20
+INV00440,P0014,Webcam 1080p,Electronics,Mumbai-WH2,229,20,In Stock,2026-02-07,2026-03-19
+INV00441,P0015,Smart LED Bulb,Electronics,Hyderabad-WH5,497,75,In Stock,2026-01-20,2026-02-23
+INV00442,P0016,Wireless Charging Pad,Electronics,Pune-WH8,272,75,In Stock,2026-06-17,2026-07-06
+INV00443,P0017,Action Camera 4K,Electronics,Bengaluru-WH3,388,20,In Stock,2026-03-17,2026-04-29
+INV00444,P0018,Gaming Mouse Pad XL,Electronics,Pune-WH8,441,20,In Stock,2026-02-26,2026-03-13
+INV00445,P0019,Portable SSD 1TB,Electronics,Lucknow-WH1,143,30,In Stock,2026-06-17,2026-07-13
+INV00446,P0020,HDMI Cable 2m,Electronics,Pune-WH8,130,30,In Stock,2026-07-08,2026-07-28
+INV00447,P0021,Non-Stick Cookware Set,Home & Kitchen,Hyderabad-WH5,156,30,In Stock,2026-01-30,2026-02-08
+INV00448,P0022,Electric Kettle 1.5L,Home & Kitchen,Chennai-WH7,184,20,In Stock,2026-01-15,2026-01-23
+INV00449,P0023,Cotton Bedsheet Set,Home & Kitchen,Hyderabad-WH5,431,75,In Stock,2026-01-04,2026-01-15
+INV00450,P0024,Stainless Steel Water Bottle,Home & Kitchen,Lucknow-WH1,322,50,In Stock,2026-02-01,2026-02-20
+INV00451,P0025,Air Fryer 4L,Home & Kitchen,Mumbai-WH2,120,50,In Stock,2026-04-07,2026-05-05
+INV00452,P0026,Vacuum Flask 1L,Home & Kitchen,Pune-WH8,292,50,In Stock,2026-02-07,2026-02-17
+INV00453,P0027,Ceramic Dinner Set 24pc,Home & Kitchen,Pune-WH8,389,30,In Stock,2026-06-28,2026-07-13
+INV00454,P0028,Memory Foam Pillow,Home & Kitchen,Delhi-WH4,305,50,In Stock,2026-04-22,2026-05-28
+INV00455,P0029,Mixer Grinder 750W,Home & Kitchen,Bengaluru-WH3,336,20,In Stock,2026-05-09,2026-06-09
+INV00456,P0030,Induction Cooktop,Home & Kitchen,Mumbai-WH2,363,100,In Stock,2026-07-27,2026-09-10
+INV00457,P0031,Microfiber Bath Towel Set,Home & Kitchen,Pune-WH8,366,100,In Stock,2026-04-30,2026-06-07
+INV00458,P0032,LED Table Lamp,Home & Kitchen,Chennai-WH7,243,75,In Stock,2026-04-08,2026-04-19
+INV00459,P0033,Storage Containers Set,Home & Kitchen,Delhi-WH4,256,75,In Stock,2026-05-02,2026-05-13
+INV00460,P0034,Pressure Cooker 5L,Home & Kitchen,Bengaluru-WH3,404,30,In Stock,2026-06-08,2026-07-19
+INV00461,P0035,Curtain Set 2pc,Home & Kitchen,Mumbai-WH2,272,100,In Stock,2026-03-02,2026-04-07
+INV00462,P0036,Knife Set 6pc,Home & Kitchen,Bengaluru-WH3,21,50,Low Stock,2026-05-13,2026-06-19
+INV00463,P0037,Door Mat Set,Home & Kitchen,Delhi-WH4,19,50,Low Stock,2026-04-06,2026-04-20
+INV00464,P0038,Wall Clock,Home & Kitchen,Hyderabad-WH5,163,50,In Stock,2026-07-12,2026-08-20
+INV00465,P0039,Atomic Habits,Books,Chennai-WH7,475,100,In Stock,2026-07-29,2026-08-10
+INV00466,P0040,The Alchemist,Books,Pune-WH8,424,30,In Stock,2026-03-16,2026-03-30
+INV00467,P0041,Rich Dad Poor Dad,Books,Lucknow-WH1,255,100,In Stock,2026-06-21,2026-07-23
+INV00468,P0042,Sapiens,Books,Hyderabad-WH5,372,20,In Stock,2026-03-08,2026-03-21
+INV00469,P0043,Ikigai,Books,Kolkata-WH6,448,75,In Stock,2026-07-29,2026-08-25
+INV00470,P0044,Think and Grow Rich,Books,Kolkata-WH6,317,30,In Stock,2026-05-29,2026-06-11
+INV00471,P0045,Wings of Fire,Books,Kolkata-WH6,122,75,In Stock,2026-07-07,2026-07-22
+INV00472,P0046,The Power of Habit,Books,Lucknow-WH1,185,50,In Stock,2026-03-23,2026-05-07
+INV00473,P0047,Deep Work,Books,Delhi-WH4,392,30,In Stock,2026-06-02,2026-06-20
+INV00474,P0048,Zero to One,Books,Pune-WH8,41,100,Low Stock,2026-03-25,2026-04-17
+INV00475,P0049,The Lean Startup,Books,Lucknow-WH1,482,75,In Stock,2026-03-03,2026-04-12
+INV00476,P0050,Educated: A Memoir,Books,Kolkata-WH6,433,75,In Stock,2026-04-30,2026-05-07
+INV00477,P0051,Python Crash Course,Books,Bengaluru-WH3,500,20,In Stock,2026-07-12,2026-08-17
+INV00478,P0052,Clean Code,Books,Mumbai-WH2,393,50,In Stock,2026-02-23,2026-03-31
+INV00479,P0053,NCERT Mathematics Class 10,Books,Hyderabad-WH5,95,20,In Stock,2026-06-28,2026-07-27
+INV00480,P0054,Men's Cotton T-Shirt,Clothing,Kolkata-WH6,349,50,In Stock,2026-07-07,2026-08-04
+INV00481,P0055,Women's Kurta Set,Clothing,Delhi-WH4,344,50,In Stock,2026-03-13,2026-04-07
+INV00482,P0056,Men's Slim Fit Jeans,Clothing,Lucknow-WH1,230,100,In Stock,2026-07-04,2026-08-17
+INV00483,P0057,Women's Yoga Leggings,Clothing,Chennai-WH7,233,75,In Stock,2026-07-01,2026-08-09
+INV00484,P0058,Men's Formal Shirt,Clothing,Bengaluru-WH3,329,30,In Stock,2026-07-27,2026-08-09
+INV00485,P0059,Women's Casual Dress,Clothing,Lucknow-WH1,379,20,In Stock,2026-04-30,2026-05-15
+INV00486,P0060,Men's Hoodie,Clothing,Lucknow-WH1,473,50,In Stock,2026-01-09,2026-02-04
+INV00487,P0061,Women's Denim Jacket,Clothing,Pune-WH8,389,20,In Stock,2026-02-04,2026-02-22
+INV00488,P0062,Men's Track Pants,Clothing,Hyderabad-WH5,206,20,In Stock,2026-06-29,2026-08-03
+INV00489,P0063,Women's Saree,Clothing,Kolkata-WH6,342,75,In Stock,2026-05-21,2026-05-28
+INV00490,P0064,Kids' T-Shirt Pack of 3,Clothing,Hyderabad-WH5,48,20,In Stock,2026-06-30,2026-07-26
+INV00491,P0065,Men's Formal Trousers,Clothing,Chennai-WH7,209,75,In Stock,2026-01-24,2026-03-05
+INV00492,P0066,Women's Sports Bra,Clothing,Chennai-WH7,131,50,In Stock,2026-02-11,2026-03-17
+INV00493,P0067,Men's Winter Jacket,Clothing,Bengaluru-WH3,394,50,In Stock,2026-03-21,2026-04-28
+INV00494,P0068,Yoga Mat 6mm,Sports & Fitness,Lucknow-WH1,356,50,In Stock,2026-05-28,2026-07-09
+INV00495,P0069,Adjustable Dumbbells Set,Sports & Fitness,Chennai-WH7,240,20,In Stock,2026-02-02,2026-02-10
+INV00496,P0070,Resistance Bands Set,Sports & Fitness,Mumbai-WH2,257,75,In Stock,2026-05-03,2026-05-10
+INV00497,P0071,Skipping Rope,Sports & Fitness,Delhi-WH4,124,30,In Stock,2026-03-28,2026-05-03
+INV00498,P0072,Cricket Bat Kashmir Willow,Sports & Fitness,Lucknow-WH1,354,50,In Stock,2026-06-21,2026-07-16
+INV00499,P0073,Badminton Racket Set,Sports & Fitness,Delhi-WH4,402,20,In Stock,2026-05-02,2026-05-24
+INV00500,P0074,Football Size 5,Sports & Fitness,Bengaluru-WH3,157,75,In Stock,2026-06-21,2026-07-25
+INV00501,P0075,Treadmill Foldable,Sports & Fitness,Pune-WH8,336,50,In Stock,2026-06-06,2026-06-16
+INV00502,P0076,Gym Gloves,Sports & Fitness,Delhi-WH4,327,20,In Stock,2026-03-11,2026-04-01
+INV00503,P0077,Protein Shaker Bottle,Sports & Fitness,Mumbai-WH2,411,75,In Stock,2026-04-27,2026-06-11
+INV00504,P0078,Yoga Block Set,Sports & Fitness,Bengaluru-WH3,133,75,In Stock,2026-05-30,2026-06-16
+INV00505,P0079,Cycling Helmet,Sports & Fitness,Hyderabad-WH5,239,20,In Stock,2026-03-17,2026-04-26
+INV00506,P0080,Fitness Tracker Band,Sports & Fitness,Mumbai-WH2,53,30,In Stock,2026-01-19,2026-01-31
+INV00507,P0081,Camping Tent 4-Person,Sports & Fitness,Chennai-WH7,393,50,In Stock,2026-03-07,2026-03-22
+INV00508,P0082,Vitamin C Face Serum,Beauty & Personal Care,Delhi-WH4,42,50,Low Stock,2026-04-05,2026-05-06
+INV00509,P0083,Sunscreen SPF 50,Beauty & Personal Care,Kolkata-WH6,49,100,Low Stock,2026-07-24,2026-08-07
+INV00510,P0084,Hair Dryer 1800W,Beauty & Personal Care,Bengaluru-WH3,237,50,In Stock,2026-06-05,2026-06-17
+INV00511,P0085,Electric Trimmer,Beauty & Personal Care,Pune-WH8,29,20,In Stock,2026-03-07,2026-03-31
+INV00512,P0086,Face Wash Charcoal,Beauty & Personal Care,Delhi-WH4,462,75,In Stock,2026-03-14,2026-04-02
+INV00513,P0087,Lipstick Matte Finish,Beauty & Personal Care,Bengaluru-WH3,181,75,In Stock,2026-07-29,2026-09-04
+INV00514,P0088,Moisturizing Body Lotion,Beauty & Personal Care,Hyderabad-WH5,14,50,Low Stock,2026-02-26,2026-03-29
+INV00515,P0089,Hair Straightener,Beauty & Personal Care,Bengaluru-WH3,161,20,In Stock,2026-06-19,2026-07-05
+INV00516,P0090,Perfume Eau de Parfum,Beauty & Personal Care,Delhi-WH4,63,20,In Stock,2026-03-31,2026-04-23
+INV00517,P0091,Anti-Dandruff Shampoo,Beauty & Personal Care,Mumbai-WH2,326,20,In Stock,2026-02-02,2026-03-18
+INV00518,P0092,Beard Oil,Beauty & Personal Care,Lucknow-WH1,327,30,In Stock,2026-01-11,2026-02-11
+INV00519,P0093,Makeup Brush Set,Beauty & Personal Care,Lucknow-WH1,250,20,In Stock,2026-03-08,2026-04-09
+INV00520,P0094,Nail Polish Set,Beauty & Personal Care,Delhi-WH4,27,20,In Stock,2026-04-06,2026-04-21
+INV00521,P0095,Face Mask Sheet Pack,Beauty & Personal Care,Bengaluru-WH3,38,50,Low Stock,2026-03-12,2026-03-29
+INV00522,P0096,Building Blocks Set 500pc,Toys & Games,Chennai-WH7,401,75,In Stock,2026-06-20,2026-07-12
+INV00523,P0097,Remote Control Car,Toys & Games,Kolkata-WH6,417,30,In Stock,2026-05-27,2026-06-19
+INV00524,P0098,Board Game Monopoly,Toys & Games,Bengaluru-WH3,161,75,In Stock,2026-02-03,2026-02-17
+INV00525,P0099,Puzzle 1000 Pieces,Toys & Games,Chennai-WH7,55,50,In Stock,2026-06-24,2026-08-06
+INV00526,P0100,Soft Toy Teddy Bear,Toys & Games,Hyderabad-WH5,138,30,In Stock,2026-04-19,2026-05-01
+INV00527,P0101,Action Figure Set,Toys & Games,Hyderabad-WH5,435,50,In Stock,2026-03-25,2026-04-14
+INV00528,P0102,Rubik's Cube,Toys & Games,Pune-WH8,390,50,In Stock,2026-05-21,2026-06-06
+INV00529,P0103,Kids' Tricycle,Toys & Games,Chennai-WH7,271,30,In Stock,2026-07-07,2026-08-06
+INV00530,P0104,Educational Learning Tablet,Toys & Games,Lucknow-WH1,273,20,In Stock,2026-03-14,2026-04-27
+INV00531,P0105,Card Game UNO,Toys & Games,Hyderabad-WH5,495,20,In Stock,2026-02-19,2026-03-10
+INV00532,P0106,Drone for Kids,Toys & Games,Bengaluru-WH3,99,50,In Stock,2026-05-26,2026-06-25
+INV00533,P0107,Art and Craft Kit,Toys & Games,Delhi-WH4,422,50,In Stock,2026-05-14,2026-05-24
+INV00534,P0108,Basmati Rice 5kg,Grocery,Delhi-WH4,485,50,In Stock,2026-06-18,2026-07-05
+INV00535,P0109,Cooking Oil 1L,Grocery,Lucknow-WH1,172,20,In Stock,2026-07-29,2026-09-05
+INV00536,P0110,Whole Wheat Atta 5kg,Grocery,Kolkata-WH6,23,75,Low Stock,2026-07-06,2026-08-14
+INV00537,P0111,Toor Dal 1kg,Grocery,Mumbai-WH2,299,75,In Stock,2026-07-29,2026-08-18
+INV00538,P0112,Green Tea Bags 100pc,Grocery,Kolkata-WH6,132,50,In Stock,2026-02-06,2026-03-07
+INV00539,P0113,Instant Coffee 200g,Grocery,Bengaluru-WH3,143,75,In Stock,2026-05-10,2026-06-17
+INV00540,P0114,Almonds 500g,Grocery,Pune-WH8,129,50,In Stock,2026-07-22,2026-08-15
+INV00541,P0115,Honey 500g,Grocery,Chennai-WH7,135,100,In Stock,2026-03-07,2026-03-16
+INV00542,P0116,Masala Tea 250g,Grocery,Hyderabad-WH5,218,50,In Stock,2026-07-29,2026-08-08
+INV00543,P0117,Peanut Butter 1kg,Grocery,Lucknow-WH1,222,20,In Stock,2026-04-12,2026-05-25
+INV00544,P0118,Olive Oil 500ml,Grocery,Bengaluru-WH3,199,50,In Stock,2026-05-23,2026-06-26
+INV00545,P0119,Breakfast Cereal 500g,Grocery,Bengaluru-WH3,491,75,In Stock,2026-04-07,2026-05-07
+INV00546,P0120,Car Vacuum Cleaner,Automotive,Delhi-WH4,254,75,In Stock,2026-06-04,2026-06-25
+INV00547,P0121,Car Phone Holder,Automotive,Kolkata-WH6,462,50,In Stock,2026-06-20,2026-07-21
+INV00548,P0122,Engine Oil 1L,Automotive,Lucknow-WH1,298,20,In Stock,2026-02-08,2026-02-22
+INV00549,P0123,Car Seat Cover Set,Automotive,Lucknow-WH1,453,50,In Stock,2026-01-10,2026-02-15
+INV00550,P0124,Tyre Inflator Portable,Automotive,Bengaluru-WH3,440,50,In Stock,2026-03-09,2026-04-07
+INV00551,P0125,Car Dashboard Camera,Automotive,Delhi-WH4,308,75,In Stock,2026-01-15,2026-01-27
+INV00552,P0126,Bike Helmet,Automotive,Chennai-WH7,30,100,Low Stock,2026-06-10,2026-07-01
+INV00553,P0127,Car Air Freshener,Automotive,Bengaluru-WH3,431,50,In Stock,2026-05-03,2026-05-11
+INV00554,P0128,Car Floor Mats,Automotive,Pune-WH8,288,30,In Stock,2026-04-15,2026-04-30
+INV00555,P0129,Jumper Cables Heavy Duty,Automotive,Kolkata-WH6,342,20,In Stock,2026-07-03,2026-08-09
+INV00556,P0130,Bike Cover Waterproof,Automotive,Hyderabad-WH5,103,20,In Stock,2026-06-28,2026-07-30
+INV00557,P0131,Digital Blood Pressure Monitor,Health & Wellness,Lucknow-WH1,111,30,In Stock,2026-04-09,2026-04-19
+INV00558,P0132,Multivitamin Tablets 60ct,Health & Wellness,Delhi-WH4,383,100,In Stock,2026-03-21,2026-04-12
+INV00559,P0133,Whey Protein 1kg,Health & Wellness,Hyderabad-WH5,485,50,In Stock,2026-02-12,2026-03-20
+INV00560,P0134,Digital Thermometer,Health & Wellness,Kolkata-WH6,79,30,In Stock,2026-04-23,2026-05-05
+INV00561,P0135,Pulse Oximeter,Health & Wellness,Pune-WH8,302,50,In Stock,2026-05-29,2026-07-01
+INV00562,P0136,Omega-3 Fish Oil Capsules,Health & Wellness,Hyderabad-WH5,172,50,In Stock,2026-06-07,2026-07-06
+INV00563,P0137,First Aid Kit,Health & Wellness,Kolkata-WH6,431,75,In Stock,2026-07-10,2026-08-18
+INV00564,P0138,Weighing Scale Digital,Health & Wellness,Mumbai-WH2,88,75,In Stock,2026-07-08,2026-07-27
+INV00565,P0139,Hand Sanitizer 500ml,Health & Wellness,Mumbai-WH2,252,50,In Stock,2026-06-27,2026-07-13
+INV00566,P0140,N95 Face Masks Pack of 20,Health & Wellness,Pune-WH8,373,20,In Stock,2026-05-19,2026-06-09
+INV00567,P0141,Knee Support Brace,Health & Wellness,Bengaluru-WH3,435,30,In Stock,2026-06-27,2026-07-21
+INV00568,P0142,Immunity Booster Tablets,Health & Wellness,Lucknow-WH1,82,30,In Stock,2026-06-06,2026-06-26
+INV00569,P0001,Echo Dot (5th Gen),Electronics,Chennai-WH7,441,30,In Stock,2026-05-05,2026-06-05
+INV00570,P0002,Fire TV Stick 4K Max,Electronics,Mumbai-WH2,236,75,In Stock,2026-03-14,2026-03-22
+INV00571,P0003,Wireless Bluetooth Earbuds,Electronics,Hyderabad-WH5,500,20,In Stock,2026-03-16,2026-04-16
+INV00572,P0004,Noise Cancelling Headphones,Electronics,Kolkata-WH6,339,50,In Stock,2026-01-29,2026-02-10
+INV00573,P0005,27-inch Full HD Monitor,Electronics,Bengaluru-WH3,282,75,In Stock,2026-03-04,2026-04-12
+INV00574,P0006,Mechanical Gaming Keyboard,Electronics,Mumbai-WH2,489,20,In Stock,2026-01-08,2026-02-06
+INV00575,P0007,Wireless Mouse,Electronics,Lucknow-WH1,480,30,In Stock,2026-07-04,2026-07-19
+INV00576,P0008,Portable Power Bank 20000mAh,Electronics,Bengaluru-WH3,19,75,Low Stock,2026-07-21,2026-08-15
+INV00577,P0009,Smartwatch Series 5,Electronics,Kolkata-WH6,300,50,In Stock,2026-02-16,2026-03-28
+INV00578,P0010,Bluetooth Speaker,Electronics,Bengaluru-WH3,226,75,In Stock,2026-05-09,2026-06-15
+INV00579,P0011,65W Fast Charger,Electronics,Hyderabad-WH5,93,30,In Stock,2026-06-12,2026-07-02
+INV00580,P0012,USB-C Hub Adapter,Electronics,Kolkata-WH6,357,50,In Stock,2026-02-28,2026-03-21
+INV00581,P0013,Laptop Cooling Pad,Electronics,Pune-WH8,99,30,In Stock,2026-07-06,2026-08-10
+INV00582,P0014,Webcam 1080p,Electronics,Delhi-WH4,311,75,In Stock,2026-07-20,2026-09-02
+INV00583,P0015,Smart LED Bulb,Electronics,Bengaluru-WH3,40,50,Low Stock,2026-02-03,2026-02-12
+INV00584,P0016,Wireless Charging Pad,Electronics,Lucknow-WH1,70,75,Low Stock,2026-01-04,2026-02-11
+INV00585,P0017,Action Camera 4K,Electronics,Pune-WH8,387,30,In Stock,2026-01-21,2026-02-13
+INV00586,P0018,Gaming Mouse Pad XL,Electronics,Delhi-WH4,457,50,In Stock,2026-07-01,2026-08-10
+INV00587,P0019,Portable SSD 1TB,Electronics,Chennai-WH7,489,100,In Stock,2026-06-23,2026-07-24
+INV00588,P0020,HDMI Cable 2m,Electronics,Kolkata-WH6,110,75,In Stock,2026-01-21,2026-02-20
+INV00589,P0021,Non-Stick Cookware Set,Home & Kitchen,Kolkata-WH6,243,30,In Stock,2026-02-01,2026-02-09
+INV00590,P0022,Electric Kettle 1.5L,Home & Kitchen,Kolkata-WH6,92,20,In Stock,2026-05-27,2026-07-09
+INV00591,P0023,Cotton Bedsheet Set,Home & Kitchen,Delhi-WH4,33,100,Low Stock,2026-04-30,2026-05-21
+INV00592,P0024,Stainless Steel Water Bottle,Home & Kitchen,Lucknow-WH1,340,100,In Stock,2026-04-06,2026-04-16
+INV00593,P0025,Air Fryer 4L,Home & Kitchen,Pune-WH8,318,30,In Stock,2026-03-04,2026-04-09
+INV00594,P0026,Vacuum Flask 1L,Home & Kitchen,Pune-WH8,435,30,In Stock,2026-01-30,2026-02-14
+INV00595,P0027,Ceramic Dinner Set 24pc,Home & Kitchen,Pune-WH8,98,50,In Stock,2026-01-25,2026-02-20
+INV00596,P0028,Memory Foam Pillow,Home & Kitchen,Kolkata-WH6,26,30,Low Stock,2026-06-28,2026-08-03
+INV00597,P0029,Mixer Grinder 750W,Home & Kitchen,Kolkata-WH6,310,20,In Stock,2026-05-18,2026-06-03
+INV00598,P0030,Induction Cooktop,Home & Kitchen,Chennai-WH7,278,20,In Stock,2026-01-04,2026-02-18
+INV00599,P0031,Microfiber Bath Towel Set,Home & Kitchen,Lucknow-WH1,241,30,In Stock,2026-02-17,2026-02-25
+INV00600,P0032,LED Table Lamp,Home & Kitchen,Pune-WH8,43,30,In Stock,2026-07-15,2026-07-29
+INV00601,P0033,Storage Containers Set,Home & Kitchen,Hyderabad-WH5,177,30,In Stock,2026-03-07,2026-04-21
+INV00602,P0034,Pressure Cooker 5L,Home & Kitchen,Kolkata-WH6,291,75,In Stock,2026-07-20,2026-07-29
+INV00603,P0035,Curtain Set 2pc,Home & Kitchen,Bengaluru-WH3,120,30,In Stock,2026-01-23,2026-02-19
+INV00604,P0036,Knife Set 6pc,Home & Kitchen,Pune-WH8,484,50,In Stock,2026-02-02,2026-03-10
+INV00605,P0037,Door Mat Set,Home & Kitchen,Kolkata-WH6,228,100,In Stock,2026-01-11,2026-01-30
+INV00606,P0038,Wall Clock,Home & Kitchen,Bengaluru-WH3,100,20,In Stock,2026-05-25,2026-07-04
+INV00607,P0039,Atomic Habits,Books,Lucknow-WH1,406,75,In Stock,2026-01-04,2026-02-18
+INV00608,P0040,The Alchemist,Books,Hyderabad-WH5,480,20,In Stock,2026-05-03,2026-05-31
+INV00609,P0041,Rich Dad Poor Dad,Books,Lucknow-WH1,86,50,In Stock,2026-02-04,2026-02-25
+INV00610,P0042,Sapiens,Books,Lucknow-WH1,24,75,Low Stock,2026-05-15,2026-06-25
+INV00611,P0043,Ikigai,Books,Chennai-WH7,252,50,In Stock,2026-05-16,2026-06-23
+INV00612,P0044,Think and Grow Rich,Books,Kolkata-WH6,174,100,In Stock,2026-03-31,2026-04-07
+INV00613,P0045,Wings of Fire,Books,Kolkata-WH6,294,20,In Stock,2026-03-22,2026-04-19
+INV00614,P0046,The Power of Habit,Books,Lucknow-WH1,151,100,In Stock,2026-04-26,2026-05-14
+INV00615,P0047,Deep Work,Books,Delhi-WH4,200,75,In Stock,2026-06-12,2026-07-07
+INV00616,P0048,Zero to One,Books,Chennai-WH7,65,75,Low Stock,2026-02-18,2026-03-29
+INV00617,P0049,The Lean Startup,Books,Chennai-WH7,489,50,In Stock,2026-01-30,2026-03-12
+INV00618,P0050,Educated: A Memoir,Books,Mumbai-WH2,147,30,In Stock,2026-01-14,2026-02-09
+INV00619,P0051,Python Crash Course,Books,Delhi-WH4,333,100,In Stock,2026-03-14,2026-04-10
+INV00620,P0052,Clean Code,Books,Lucknow-WH1,349,50,In Stock,2026-04-16,2026-05-02
+INV00621,P0053,NCERT Mathematics Class 10,Books,Mumbai-WH2,249,75,In Stock,2026-03-11,2026-03-30
+INV00622,P0054,Men's Cotton T-Shirt,Clothing,Hyderabad-WH5,309,30,In Stock,2026-05-30,2026-06-24
+INV00623,P0055,Women's Kurta Set,Clothing,Mumbai-WH2,217,75,In Stock,2026-04-28,2026-05-21
+INV00624,P0056,Men's Slim Fit Jeans,Clothing,Lucknow-WH1,226,100,In Stock,2026-06-26,2026-08-07
+INV00625,P0057,Women's Yoga Leggings,Clothing,Chennai-WH7,288,100,In Stock,2026-07-11,2026-08-10
+INV00626,P0058,Men's Formal Shirt,Clothing,Kolkata-WH6,228,50,In Stock,2026-06-11,2026-06-22
+INV00627,P0059,Women's Casual Dress,Clothing,Mumbai-WH2,27,75,Low Stock,2026-06-18,2026-07-22
+INV00628,P0060,Men's Hoodie,Clothing,Pune-WH8,328,30,In Stock,2026-04-23,2026-05-18
+INV00629,P0061,Women's Denim Jacket,Clothing,Mumbai-WH2,258,75,In Stock,2026-06-12,2026-07-04
+INV00630,P0062,Men's Track Pants,Clothing,Pune-WH8,275,100,In Stock,2026-03-26,2026-04-15
+INV00631,P0063,Women's Saree,Clothing,Pune-WH8,242,20,In Stock,2026-01-22,2026-02-08
+INV00632,P0064,Kids' T-Shirt Pack of 3,Clothing,Hyderabad-WH5,294,30,In Stock,2026-02-01,2026-03-07
+INV00633,P0065,Men's Formal Trousers,Clothing,Hyderabad-WH5,182,100,In Stock,2026-05-17,2026-06-02
+INV00634,P0066,Women's Sports Bra,Clothing,Hyderabad-WH5,126,75,In Stock,2026-05-23,2026-05-30
+INV00635,P0067,Men's Winter Jacket,Clothing,Hyderabad-WH5,225,20,In Stock,2026-03-19,2026-03-28
+INV00636,P0068,Yoga Mat 6mm,Sports & Fitness,Pune-WH8,321,100,In Stock,2026-02-24,2026-03-27
+INV00637,P0069,Adjustable Dumbbells Set,Sports & Fitness,Kolkata-WH6,34,100,Low Stock,2026-04-28,2026-05-28
+INV00638,P0070,Resistance Bands Set,Sports & Fitness,Chennai-WH7,402,100,In Stock,2026-02-18,2026-03-24
+INV00639,P0071,Skipping Rope,Sports & Fitness,Bengaluru-WH3,387,20,In Stock,2026-07-21,2026-08-11
+INV00640,P0072,Cricket Bat Kashmir Willow,Sports & Fitness,Bengaluru-WH3,240,30,In Stock,2026-04-01,2026-05-09
+INV00641,P0073,Badminton Racket Set,Sports & Fitness,Mumbai-WH2,72,50,In Stock,2026-04-13,2026-05-20
+INV00642,P0074,Football Size 5,Sports & Fitness,Bengaluru-WH3,37,30,In Stock,2026-03-08,2026-03-15
+INV00643,P0075,Treadmill Foldable,Sports & Fitness,Lucknow-WH1,282,50,In Stock,2026-05-01,2026-06-09
+INV00644,P0076,Gym Gloves,Sports & Fitness,Kolkata-WH6,403,100,In Stock,2026-02-02,2026-03-04
+INV00645,P0077,Protein Shaker Bottle,Sports & Fitness,Delhi-WH4,72,50,In Stock,2026-02-19,2026-03-19
+INV00646,P0078,Yoga Block Set,Sports & Fitness,Chennai-WH7,194,20,In Stock,2026-01-05,2026-02-18
+INV00647,P0079,Cycling Helmet,Sports & Fitness,Lucknow-WH1,448,50,In Stock,2026-05-09,2026-06-19
+INV00648,P0080,Fitness Tracker Band,Sports & Fitness,Delhi-WH4,208,100,In Stock,2026-01-15,2026-02-04
+INV00649,P0081,Camping Tent 4-Person,Sports & Fitness,Lucknow-WH1,103,50,In Stock,2026-01-22,2026-02-13
+INV00650,P0082,Vitamin C Face Serum,Beauty & Personal Care,Chennai-WH7,173,30,In Stock,2026-02-05,2026-03-21
+INV00651,P0083,Sunscreen SPF 50,Beauty & Personal Care,Kolkata-WH6,222,100,In Stock,2026-03-13,2026-04-27
+INV00652,P0084,Hair Dryer 1800W,Beauty & Personal Care,Pune-WH8,443,75,In Stock,2026-01-11,2026-02-18
+INV00653,P0085,Electric Trimmer,Beauty & Personal Care,Lucknow-WH1,218,20,In Stock,2026-01-10,2026-02-17
+INV00654,P0086,Face Wash Charcoal,Beauty & Personal Care,Hyderabad-WH5,480,75,In Stock,2026-01-29,2026-02-22
+INV00655,P0087,Lipstick Matte Finish,Beauty & Personal Care,Delhi-WH4,126,75,In Stock,2026-01-12,2026-01-22
+INV00656,P0088,Moisturizing Body Lotion,Beauty & Personal Care,Hyderabad-WH5,375,100,In Stock,2026-01-24,2026-03-03
+INV00657,P0089,Hair Straightener,Beauty & Personal Care,Hyderabad-WH5,456,50,In Stock,2026-02-23,2026-03-26
+INV00658,P0090,Perfume Eau de Parfum,Beauty & Personal Care,Pune-WH8,42,75,Low Stock,2026-03-06,2026-04-14
+INV00659,P0091,Anti-Dandruff Shampoo,Beauty & Personal Care,Pune-WH8,223,30,In Stock,2026-01-24,2026-02-22
+INV00660,P0092,Beard Oil,Beauty & Personal Care,Pune-WH8,362,75,In Stock,2026-07-27,2026-08-22
+INV00661,P0093,Makeup Brush Set,Beauty & Personal Care,Lucknow-WH1,378,50,In Stock,2026-03-10,2026-04-09
+INV00662,P0094,Nail Polish Set,Beauty & Personal Care,Chennai-WH7,219,20,In Stock,2026-05-18,2026-06-03
+INV00663,P0095,Face Mask Sheet Pack,Beauty & Personal Care,Hyderabad-WH5,389,100,In Stock,2026-07-08,2026-08-15
+INV00664,P0096,Building Blocks Set 500pc,Toys & Games,Hyderabad-WH5,34,50,Low Stock,2026-02-16,2026-03-26
+INV00665,P0097,Remote Control Car,Toys & Games,Kolkata-WH6,451,30,In Stock,2026-06-13,2026-06-24
+INV00666,P0098,Board Game Monopoly,Toys & Games,Hyderabad-WH5,55,100,Low Stock,2026-05-12,2026-06-20
+INV00667,P0099,Puzzle 1000 Pieces,Toys & Games,Pune-WH8,88,75,In Stock,2026-02-26,2026-03-21
+INV00668,P0100,Soft Toy Teddy Bear,Toys & Games,Bengaluru-WH3,42,30,In Stock,2026-02-07,2026-02-27
+INV00669,P0101,Action Figure Set,Toys & Games,Delhi-WH4,295,100,In Stock,2026-07-28,2026-09-06
+INV00670,P0102,Rubik's Cube,Toys & Games,Bengaluru-WH3,62,50,In Stock,2026-05-28,2026-06-05
+INV00671,P0103,Kids' Tricycle,Toys & Games,Lucknow-WH1,236,20,In Stock,2026-02-27,2026-03-14
+INV00672,P0104,Educational Learning Tablet,Toys & Games,Lucknow-WH1,148,50,In Stock,2026-05-14,2026-06-06
+INV00673,P0105,Card Game UNO,Toys & Games,Kolkata-WH6,214,75,In Stock,2026-07-26,2026-09-01
+INV00674,P0106,Drone for Kids,Toys & Games,Mumbai-WH2,186,50,In Stock,2026-02-01,2026-03-09
+INV00675,P0107,Art and Craft Kit,Toys & Games,Chennai-WH7,199,20,In Stock,2026-03-20,2026-04-16
+INV00676,P0108,Basmati Rice 5kg,Grocery,Chennai-WH7,280,100,In Stock,2026-03-04,2026-04-16
+INV00677,P0109,Cooking Oil 1L,Grocery,Mumbai-WH2,456,20,In Stock,2026-04-16,2026-05-12
+INV00678,P0110,Whole Wheat Atta 5kg,Grocery,Kolkata-WH6,225,75,In Stock,2026-05-09,2026-06-13
+INV00679,P0111,Toor Dal 1kg,Grocery,Chennai-WH7,477,50,In Stock,2026-05-05,2026-06-08
+INV00680,P0112,Green Tea Bags 100pc,Grocery,Chennai-WH7,205,50,In Stock,2026-05-07,2026-06-08
+INV00681,P0113,Instant Coffee 200g,Grocery,Lucknow-WH1,287,50,In Stock,2026-02-05,2026-02-12
+INV00682,P0114,Almonds 500g,Grocery,Kolkata-WH6,435,30,In Stock,2026-06-03,2026-07-07
+INV00683,P0115,Honey 500g,Grocery,Hyderabad-WH5,168,50,In Stock,2026-02-20,2026-03-03
+INV00684,P0116,Masala Tea 250g,Grocery,Pune-WH8,186,20,In Stock,2026-03-18,2026-04-30
+INV00685,P0117,Peanut Butter 1kg,Grocery,Pune-WH8,270,30,In Stock,2026-06-04,2026-07-16
+INV00686,P0118,Olive Oil 500ml,Grocery,Pune-WH8,73,75,Low Stock,2026-04-06,2026-05-02
+INV00687,P0119,Breakfast Cereal 500g,Grocery,Hyderabad-WH5,72,30,In Stock,2026-01-05,2026-02-08
+INV00688,P0120,Car Vacuum Cleaner,Automotive,Mumbai-WH2,351,100,In Stock,2026-04-06,2026-04-15
+INV00689,P0121,Car Phone Holder,Automotive,Chennai-WH7,455,100,In Stock,2026-02-16,2026-04-02
+INV00690,P0122,Engine Oil 1L,Automotive,Pune-WH8,401,30,In Stock,2026-06-18,2026-07-28
+INV00691,P0123,Car Seat Cover Set,Automotive,Chennai-WH7,401,50,In Stock,2026-01-12,2026-01-22
+INV00692,P0124,Tyre Inflator Portable,Automotive,Chennai-WH7,409,75,In Stock,2026-02-08,2026-03-06
+INV00693,P0125,Car Dashboard Camera,Automotive,Chennai-WH7,440,75,In Stock,2026-02-24,2026-04-09
+INV00694,P0126,Bike Helmet,Automotive,Lucknow-WH1,125,30,In Stock,2026-07-27,2026-08-08
+INV00695,P0127,Car Air Freshener,Automotive,Hyderabad-WH5,126,20,In Stock,2026-02-22,2026-03-06
+INV00696,P0128,Car Floor Mats,Automotive,Delhi-WH4,290,30,In Stock,2026-03-06,2026-03-14
+INV00697,P0129,Jumper Cables Heavy Duty,Automotive,Mumbai-WH2,55,20,In Stock,2026-07-28,2026-09-05
+INV00698,P0130,Bike Cover Waterproof,Automotive,Hyderabad-WH5,342,20,In Stock,2026-04-16,2026-05-15
+INV00699,P0131,Digital Blood Pressure Monitor,Health & Wellness,Hyderabad-WH5,256,100,In Stock,2026-03-27,2026-04-24
+INV00700,P0132,Multivitamin Tablets 60ct,Health & Wellness,Pune-WH8,163,50,In Stock,2026-02-07,2026-03-04
+INV00701,P0133,Whey Protein 1kg,Health & Wellness,Kolkata-WH6,78,100,Low Stock,2026-04-14,2026-04-27
+INV00702,P0134,Digital Thermometer,Health & Wellness,Kolkata-WH6,38,50,Low Stock,2026-02-22,2026-03-27
+INV00703,P0135,Pulse Oximeter,Health & Wellness,Pune-WH8,479,50,In Stock,2026-04-02,2026-05-08
+INV00704,P0136,Omega-3 Fish Oil Capsules,Health & Wellness,Delhi-WH4,162,20,In Stock,2026-04-29,2026-06-11
+INV00705,P0137,First Aid Kit,Health & Wellness,Delhi-WH4,332,100,In Stock,2026-04-30,2026-05-12
+INV00706,P0138,Weighing Scale Digital,Health & Wellness,Delhi-WH4,168,50,In Stock,2026-04-15,2026-05-19
+INV00707,P0139,Hand Sanitizer 500ml,Health & Wellness,Chennai-WH7,498,30,In Stock,2026-06-21,2026-07-11
+INV00708,P0140,N95 Face Masks Pack of 20,Health & Wellness,Kolkata-WH6,363,100,In Stock,2026-04-25,2026-05-18
+INV00709,P0141,Knee Support Brace,Health & Wellness,Mumbai-WH2,237,100,In Stock,2026-02-09,2026-03-08
+INV00710,P0142,Immunity Booster Tablets,Health & Wellness,Chennai-WH7,462,20,In Stock,2026-06-30,2026-07-14
+INV00711,P0001,Echo Dot (5th Gen),Electronics,Mumbai-WH2,396,75,In Stock,2026-02-06,2026-03-01
+INV00712,P0002,Fire TV Stick 4K Max,Electronics,Chennai-WH7,478,100,In Stock,2026-03-23,2026-04-29
+INV00713,P0003,Wireless Bluetooth Earbuds,Electronics,Chennai-WH7,360,30,In Stock,2026-06-04,2026-06-23
+INV00714,P0004,Noise Cancelling Headphones,Electronics,Chennai-WH7,410,100,In Stock,2026-03-17,2026-04-01
+INV00715,P0005,27-inch Full HD Monitor,Electronics,Chennai-WH7,268,50,In Stock,2026-02-02,2026-03-12
+INV00716,P0006,Mechanical Gaming Keyboard,Electronics,Pune-WH8,97,75,In Stock,2026-05-07,2026-06-19
+INV00717,P0007,Wireless Mouse,Electronics,Lucknow-WH1,46,20,In Stock,2026-02-06,2026-03-16
+INV00718,P0008,Portable Power Bank 20000mAh,Electronics,Mumbai-WH2,310,20,In Stock,2026-06-26,2026-07-23
+INV00719,P0009,Smartwatch Series 5,Electronics,Bengaluru-WH3,428,20,In Stock,2026-02-21,2026-04-03
+INV00720,P0010,Bluetooth Speaker,Electronics,Pune-WH8,81,20,In Stock,2026-02-05,2026-02-19
+INV00721,P0011,65W Fast Charger,Electronics,Kolkata-WH6,326,20,In Stock,2026-05-30,2026-06-08
+INV00722,P0012,USB-C Hub Adapter,Electronics,Hyderabad-WH5,460,50,In Stock,2026-07-10,2026-08-10
+INV00723,P0013,Laptop Cooling Pad,Electronics,Bengaluru-WH3,423,50,In Stock,2026-07-08,2026-08-01
+INV00724,P0014,Webcam 1080p,Electronics,Chennai-WH7,352,30,In Stock,2026-02-11,2026-02-20
+INV00725,P0015,Smart LED Bulb,Electronics,Mumbai-WH2,200,50,In Stock,2026-04-22,2026-05-25
+INV00726,P0016,Wireless Charging Pad,Electronics,Delhi-WH4,323,30,In Stock,2026-06-07,2026-06-27
+INV00727,P0017,Action Camera 4K,Electronics,Kolkata-WH6,18,100,Low Stock,2026-02-12,2026-03-09
+INV00728,P0018,Gaming Mouse Pad XL,Electronics,Delhi-WH4,374,30,In Stock,2026-04-12,2026-04-27
+INV00729,P0019,Portable SSD 1TB,Electronics,Kolkata-WH6,123,100,In Stock,2026-01-27,2026-02-20
+INV00730,P0020,HDMI Cable 2m,Electronics,Lucknow-WH1,120,20,In Stock,2026-06-17,2026-07-25
+INV00731,P0021,Non-Stick Cookware Set,Home & Kitchen,Kolkata-WH6,160,100,In Stock,2026-07-16,2026-08-25
+INV00732,P0022,Electric Kettle 1.5L,Home & Kitchen,Hyderabad-WH5,33,50,Low Stock,2026-02-13,2026-02-23
+INV00733,P0023,Cotton Bedsheet Set,Home & Kitchen,Bengaluru-WH3,452,50,In Stock,2026-05-19,2026-06-14
+INV00734,P0024,Stainless Steel Water Bottle,Home & Kitchen,Delhi-WH4,385,50,In Stock,2026-01-16,2026-02-23
+INV00735,P0025,Air Fryer 4L,Home & Kitchen,Hyderabad-WH5,188,20,In Stock,2026-07-17,2026-08-31
+INV00736,P0026,Vacuum Flask 1L,Home & Kitchen,Delhi-WH4,377,30,In Stock,2026-02-20,2026-03-31
+INV00737,P0027,Ceramic Dinner Set 24pc,Home & Kitchen,Lucknow-WH1,437,100,In Stock,2026-06-16,2026-07-29
+INV00738,P0028,Memory Foam Pillow,Home & Kitchen,Pune-WH8,12,30,Low Stock,2026-03-12,2026-04-05
+INV00739,P0029,Mixer Grinder 750W,Home & Kitchen,Lucknow-WH1,154,30,In Stock,2026-01-26,2026-02-03
+INV00740,P0030,Induction Cooktop,Home & Kitchen,Lucknow-WH1,239,75,In Stock,2026-01-28,2026-03-11
+INV00741,P0031,Microfiber Bath Towel Set,Home & Kitchen,Bengaluru-WH3,120,50,In Stock,2026-07-02,2026-07-24
+INV00742,P0032,LED Table Lamp,Home & Kitchen,Bengaluru-WH3,387,75,In Stock,2026-05-05,2026-05-26
+INV00743,P0033,Storage Containers Set,Home & Kitchen,Pune-WH8,223,50,In Stock,2026-04-01,2026-04-24
+INV00744,P0034,Pressure Cooker 5L,Home & Kitchen,Pune-WH8,203,20,In Stock,2026-04-26,2026-05-11
+INV00745,P0035,Curtain Set 2pc,Home & Kitchen,Pune-WH8,182,75,In Stock,2026-03-02,2026-03-30
+INV00746,P0036,Knife Set 6pc,Home & Kitchen,Kolkata-WH6,158,100,In Stock,2026-01-31,2026-02-25
+INV00747,P0037,Door Mat Set,Home & Kitchen,Pune-WH8,480,20,In Stock,2026-02-19,2026-03-22
+INV00748,P0038,Wall Clock,Home & Kitchen,Chennai-WH7,219,20,In Stock,2026-03-31,2026-04-22
+INV00749,P0039,Atomic Habits,Books,Delhi-WH4,408,100,In Stock,2026-07-13,2026-07-28
+INV00750,P0040,The Alchemist,Books,Hyderabad-WH5,91,75,In Stock,2026-07-04,2026-07-14
+INV00751,P0041,Rich Dad Poor Dad,Books,Bengaluru-WH3,492,20,In Stock,2026-04-02,2026-04-12
+INV00752,P0042,Sapiens,Books,Mumbai-WH2,106,50,In Stock,2026-03-01,2026-03-23
+INV00753,P0043,Ikigai,Books,Lucknow-WH1,223,30,In Stock,2026-05-04,2026-06-14
+INV00754,P0044,Think and Grow Rich,Books,Kolkata-WH6,258,30,In Stock,2026-03-18,2026-04-22
+INV00755,P0045,Wings of Fire,Books,Pune-WH8,96,30,In Stock,2026-07-03,2026-08-15
+INV00756,P0046,The Power of Habit,Books,Mumbai-WH2,425,30,In Stock,2026-06-07,2026-07-22
+INV00757,P0047,Deep Work,Books,Lucknow-WH1,113,75,In Stock,2026-02-01,2026-03-18
+INV00758,P0048,Zero to One,Books,Mumbai-WH2,75,75,In Stock,2026-04-02,2026-05-17
+INV00759,P0049,The Lean Startup,Books,Delhi-WH4,290,50,In Stock,2026-03-25,2026-04-30
+INV00760,P0050,Educated: A Memoir,Books,Mumbai-WH2,485,50,In Stock,2026-07-28,2026-08-15
+INV00761,P0051,Python Crash Course,Books,Mumbai-WH2,404,20,In Stock,2026-04-21,2026-05-09
+INV00762,P0052,Clean Code,Books,Bengaluru-WH3,17,75,Low Stock,2026-06-20,2026-07-17
+INV00763,P0053,NCERT Mathematics Class 10,Books,Mumbai-WH2,23,20,In Stock,2026-07-06,2026-07-30
+INV00764,P0054,Men's Cotton T-Shirt,Clothing,Hyderabad-WH5,97,75,In Stock,2026-03-09,2026-03-29
+INV00765,P0055,Women's Kurta Set,Clothing,Chennai-WH7,136,50,In Stock,2026-03-09,2026-03-29
+INV00766,P0056,Men's Slim Fit Jeans,Clothing,Bengaluru-WH3,383,100,In Stock,2026-07-29,2026-08-31
+INV00767,P0057,Women's Yoga Leggings,Clothing,Mumbai-WH2,129,30,In Stock,2026-02-13,2026-02-20
+INV00768,P0058,Men's Formal Shirt,Clothing,Lucknow-WH1,237,30,In Stock,2026-02-15,2026-03-22
+INV00769,P0059,Women's Casual Dress,Clothing,Chennai-WH7,367,100,In Stock,2026-03-06,2026-04-02
+INV00770,P0060,Men's Hoodie,Clothing,Bengaluru-WH3,236,100,In Stock,2026-01-16,2026-02-24
+INV00771,P0061,Women's Denim Jacket,Clothing,Pune-WH8,471,100,In Stock,2026-03-26,2026-05-02
+INV00772,P0062,Men's Track Pants,Clothing,Mumbai-WH2,28,100,Low Stock,2026-02-28,2026-03-19
+INV00773,P0063,Women's Saree,Clothing,Kolkata-WH6,111,20,In Stock,2026-01-07,2026-01-16
+INV00774,P0064,Kids' T-Shirt Pack of 3,Clothing,Lucknow-WH1,460,20,In Stock,2026-06-23,2026-07-27
+INV00775,P0065,Men's Formal Trousers,Clothing,Delhi-WH4,324,30,In Stock,2026-04-01,2026-05-10
+INV00776,P0066,Women's Sports Bra,Clothing,Chennai-WH7,330,75,In Stock,2026-04-28,2026-05-26
+INV00777,P0067,Men's Winter Jacket,Clothing,Hyderabad-WH5,206,50,In Stock,2026-05-25,2026-06-27
+INV00778,P0068,Yoga Mat 6mm,Sports & Fitness,Mumbai-WH2,245,30,In Stock,2026-05-25,2026-06-20
+INV00779,P0069,Adjustable Dumbbells Set,Sports & Fitness,Pune-WH8,334,20,In Stock,2026-03-06,2026-03-31
+INV00780,P0070,Resistance Bands Set,Sports & Fitness,Hyderabad-WH5,411,75,In Stock,2026-06-16,2026-07-06
+INV00781,P0071,Skipping Rope,Sports & Fitness,Delhi-WH4,94,50,In Stock,2026-04-10,2026-05-09
+INV00782,P0072,Cricket Bat Kashmir Willow,Sports & Fitness,Chennai-WH7,438,100,In Stock,2026-03-17,2026-03-28
+INV00783,P0073,Badminton Racket Set,Sports & Fitness,Kolkata-WH6,151,75,In Stock,2026-07-11,2026-07-30
+INV00784,P0074,Football Size 5,Sports & Fitness,Kolkata-WH6,61,75,Low Stock,2026-03-25,2026-05-02
+INV00785,P0075,Treadmill Foldable,Sports & Fitness,Delhi-WH4,160,20,In Stock,2026-05-15,2026-06-14
+INV00786,P0076,Gym Gloves,Sports & Fitness,Mumbai-WH2,403,75,In Stock,2026-04-15,2026-05-28
+INV00787,P0077,Protein Shaker Bottle,Sports & Fitness,Chennai-WH7,183,100,In Stock,2026-04-06,2026-05-20
+INV00788,P0078,Yoga Block Set,Sports & Fitness,Chennai-WH7,167,75,In Stock,2026-01-07,2026-01-16
+INV00789,P0079,Cycling Helmet,Sports & Fitness,Delhi-WH4,361,30,In Stock,2026-04-28,2026-05-25
+INV00790,P0080,Fitness Tracker Band,Sports & Fitness,Bengaluru-WH3,93,100,Low Stock,2026-04-15,2026-05-09
+INV00791,P0081,Camping Tent 4-Person,Sports & Fitness,Hyderabad-WH5,326,30,In Stock,2026-01-26,2026-02-02
+INV00792,P0082,Vitamin C Face Serum,Beauty & Personal Care,Bengaluru-WH3,94,30,In Stock,2026-03-28,2026-04-09
+INV00793,P0083,Sunscreen SPF 50,Beauty & Personal Care,Hyderabad-WH5,173,50,In Stock,2026-05-06,2026-06-19
+INV00794,P0084,Hair Dryer 1800W,Beauty & Personal Care,Kolkata-WH6,429,30,In Stock,2026-04-30,2026-05-15
+INV00795,P0085,Electric Trimmer,Beauty & Personal Care,Delhi-WH4,248,75,In Stock,2026-04-19,2026-04-28
+INV00796,P0086,Face Wash Charcoal,Beauty & Personal Care,Hyderabad-WH5,35,50,Low Stock,2026-02-09,2026-03-15
+INV00797,P0087,Lipstick Matte Finish,Beauty & Personal Care,Hyderabad-WH5,109,20,In Stock,2026-02-20,2026-03-29
+INV00798,P0088,Moisturizing Body Lotion,Beauty & Personal Care,Lucknow-WH1,279,20,In Stock,2026-03-01,2026-04-08
+INV00799,P0089,Hair Straightener,Beauty & Personal Care,Bengaluru-WH3,91,100,Low Stock,2026-05-27,2026-06-12
+INV00800,P0090,Perfume Eau de Parfum,Beauty & Personal Care,Mumbai-WH2,8,100,Low Stock,2026-07-22,2026-08-10
+INV00801,P0091,Anti-Dandruff Shampoo,Beauty & Personal Care,Kolkata-WH6,326,30,In Stock,2026-03-24,2026-04-12
+INV00802,P0092,Beard Oil,Beauty & Personal Care,Bengaluru-WH3,85,100,Low Stock,2026-06-16,2026-07-16
+INV00803,P0093,Makeup Brush Set,Beauty & Personal Care,Lucknow-WH1,44,50,Low Stock,2026-05-29,2026-06-30
+INV00804,P0094,Nail Polish Set,Beauty & Personal Care,Bengaluru-WH3,285,50,In Stock,2026-01-10,2026-02-15
+INV00805,P0095,Face Mask Sheet Pack,Beauty & Personal Care,Chennai-WH7,346,100,In Stock,2026-07-30,2026-08-27
+INV00806,P0096,Building Blocks Set 500pc,Toys & Games,Delhi-WH4,308,20,In Stock,2026-05-23,2026-06-28
+INV00807,P0097,Remote Control Car,Toys & Games,Delhi-WH4,337,50,In Stock,2026-07-15,2026-08-22
+INV00808,P0098,Board Game Monopoly,Toys & Games,Chennai-WH7,234,100,In Stock,2026-01-10,2026-01-20
+INV00809,P0099,Puzzle 1000 Pieces,Toys & Games,Pune-WH8,258,30,In Stock,2026-03-24,2026-04-19
+INV00810,P0100,Soft Toy Teddy Bear,Toys & Games,Chennai-WH7,220,75,In Stock,2026-04-10,2026-05-25
+INV00811,P0101,Action Figure Set,Toys & Games,Hyderabad-WH5,352,100,In Stock,2026-03-01,2026-04-04
+INV00812,P0102,Rubik's Cube,Toys & Games,Lucknow-WH1,348,100,In Stock,2026-06-15,2026-07-11
+INV00813,P0103,Kids' Tricycle,Toys & Games,Delhi-WH4,265,75,In Stock,2026-05-13,2026-05-30
+INV00814,P0104,Educational Learning Tablet,Toys & Games,Kolkata-WH6,463,20,In Stock,2026-05-19,2026-06-15
+INV00815,P0105,Card Game UNO,Toys & Games,Kolkata-WH6,296,30,In Stock,2026-03-30,2026-05-03
+INV00816,P0106,Drone for Kids,Toys & Games,Bengaluru-WH3,292,75,In Stock,2026-07-25,2026-08-12
+INV00817,P0107,Art and Craft Kit,Toys & Games,Chennai-WH7,194,100,In Stock,2026-07-15,2026-07-31
+INV00818,P0108,Basmati Rice 5kg,Grocery,Delhi-WH4,413,30,In Stock,2026-03-28,2026-05-02
+INV00819,P0109,Cooking Oil 1L,Grocery,Bengaluru-WH3,249,30,In Stock,2026-06-14,2026-07-10
+INV00820,P0110,Whole Wheat Atta 5kg,Grocery,Chennai-WH7,471,100,In Stock,2026-07-06,2026-08-20
+INV00821,P0111,Toor Dal 1kg,Grocery,Bengaluru-WH3,242,20,In Stock,2026-07-09,2026-08-02
+INV00822,P0112,Green Tea Bags 100pc,Grocery,Pune-WH8,90,30,In Stock,2026-07-22,2026-08-13
+INV00823,P0113,Instant Coffee 200g,Grocery,Hyderabad-WH5,326,50,In Stock,2026-04-24,2026-05-27
+INV00824,P0114,Almonds 500g,Grocery,Chennai-WH7,53,20,In Stock,2026-04-04,2026-04-17
+INV00825,P0115,Honey 500g,Grocery,Hyderabad-WH5,306,75,In Stock,2026-01-26,2026-03-08
+INV00826,P0116,Masala Tea 250g,Grocery,Lucknow-WH1,193,100,In Stock,2026-04-15,2026-05-02
+INV00827,P0117,Peanut Butter 1kg,Grocery,Chennai-WH7,387,100,In Stock,2026-07-01,2026-08-10
+INV00828,P0118,Olive Oil 500ml,Grocery,Pune-WH8,482,100,In Stock,2026-02-16,2026-03-12
+INV00829,P0119,Breakfast Cereal 500g,Grocery,Hyderabad-WH5,309,50,In Stock,2026-01-08,2026-01-30
+INV00830,P0120,Car Vacuum Cleaner,Automotive,Kolkata-WH6,42,100,Low Stock,2026-04-23,2026-05-20
+INV00831,P0121,Car Phone Holder,Automotive,Chennai-WH7,409,20,In Stock,2026-03-03,2026-03-29
+INV00832,P0122,Engine Oil 1L,Automotive,Hyderabad-WH5,24,100,Low Stock,2026-05-22,2026-06-12
+INV00833,P0123,Car Seat Cover Set,Automotive,Delhi-WH4,444,20,In Stock,2026-05-23,2026-06-14
+INV00834,P0124,Tyre Inflator Portable,Automotive,Lucknow-WH1,62,75,Low Stock,2026-06-01,2026-06-20
+INV00835,P0125,Car Dashboard Camera,Automotive,Hyderabad-WH5,240,75,In Stock,2026-06-02,2026-06-13
+INV00836,P0126,Bike Helmet,Automotive,Bengaluru-WH3,330,30,In Stock,2026-05-10,2026-06-17
+INV00837,P0127,Car Air Freshener,Automotive,Delhi-WH4,323,100,In Stock,2026-05-25,2026-06-01
+INV00838,P0128,Car Floor Mats,Automotive,Mumbai-WH2,397,30,In Stock,2026-02-13,2026-02-21
+INV00839,P0129,Jumper Cables Heavy Duty,Automotive,Mumbai-WH2,197,30,In Stock,2026-01-28,2026-03-08
+INV00840,P0130,Bike Cover Waterproof,Automotive,Kolkata-WH6,92,20,In Stock,2026-01-05,2026-01-21
+INV00841,P0131,Digital Blood Pressure Monitor,Health & Wellness,Delhi-WH4,296,20,In Stock,2026-04-07,2026-04-23
+INV00842,P0132,Multivitamin Tablets 60ct,Health & Wellness,Delhi-WH4,37,30,In Stock,2026-03-07,2026-04-08
+INV00843,P0133,Whey Protein 1kg,Health & Wellness,Delhi-WH4,347,20,In Stock,2026-03-19,2026-03-26
+INV00844,P0134,Digital Thermometer,Health & Wellness,Bengaluru-WH3,40,30,In Stock,2026-05-08,2026-05-17
+INV00845,P0135,Pulse Oximeter,Health & Wellness,Bengaluru-WH3,125,20,In Stock,2026-05-24,2026-07-08
+INV00846,P0136,Omega-3 Fish Oil Capsules,Health & Wellness,Chennai-WH7,247,30,In Stock,2026-01-12,2026-01-26
+INV00847,P0137,First Aid Kit,Health & Wellness,Bengaluru-WH3,318,50,In Stock,2026-06-07,2026-06-15
+INV00848,P0138,Weighing Scale Digital,Health & Wellness,Delhi-WH4,50,75,Low Stock,2026-05-08,2026-06-04
+INV00849,P0139,Hand Sanitizer 500ml,Health & Wellness,Chennai-WH7,462,100,In Stock,2026-07-01,2026-07-08
+INV00850,P0140,N95 Face Masks Pack of 20,Health & Wellness,Lucknow-WH1,357,20,In Stock,2026-06-29,2026-07-12
+INV00851,P0141,Knee Support Brace,Health & Wellness,Mumbai-WH2,487,75,In Stock,2026-04-10,2026-05-08
+INV00852,P0142,Immunity Booster Tablets,Health & Wellness,Delhi-WH4,420,30,In Stock,2026-03-20,2026-04-15
+INV00853,P0001,Echo Dot (5th Gen),Electronics,Delhi-WH4,131,30,In Stock,2026-07-23,2026-08-31
+INV00854,P0002,Fire TV Stick 4K Max,Electronics,Pune-WH8,58,50,In Stock,2026-01-22,2026-02-18
+INV00855,P0003,Wireless Bluetooth Earbuds,Electronics,Hyderabad-WH5,368,75,In Stock,2026-03-22,2026-04-25
+INV00856,P0004,Noise Cancelling Headphones,Electronics,Mumbai-WH2,58,75,Low Stock,2026-06-13,2026-06-23
+INV00857,P0005,27-inch Full HD Monitor,Electronics,Pune-WH8,5,30,Low Stock,2026-05-07,2026-05-23
+INV00858,P0006,Mechanical Gaming Keyboard,Electronics,Bengaluru-WH3,463,20,In Stock,2026-03-10,2026-03-20
+INV00859,P0007,Wireless Mouse,Electronics,Lucknow-WH1,319,30,In Stock,2026-06-21,2026-07-31
+INV00860,P0008,Portable Power Bank 20000mAh,Electronics,Lucknow-WH1,440,100,In Stock,2026-07-09,2026-07-28
+INV00861,P0009,Smartwatch Series 5,Electronics,Hyderabad-WH5,321,100,In Stock,2026-06-17,2026-07-01
+INV00862,P0010,Bluetooth Speaker,Electronics,Bengaluru-WH3,428,30,In Stock,2026-02-15,2026-03-01
+INV00863,P0011,65W Fast Charger,Electronics,Chennai-WH7,341,20,In Stock,2026-01-10,2026-02-09
+INV00864,P0012,USB-C Hub Adapter,Electronics,Delhi-WH4,91,50,In Stock,2026-07-01,2026-07-12
+INV00865,P0013,Laptop Cooling Pad,Electronics,Delhi-WH4,71,50,In Stock,2026-02-20,2026-03-27
+INV00866,P0014,Webcam 1080p,Electronics,Chennai-WH7,82,50,In Stock,2026-02-10,2026-02-19
+INV00867,P0015,Smart LED Bulb,Electronics,Bengaluru-WH3,45,30,In Stock,2026-02-01,2026-02-14
+INV00868,P0016,Wireless Charging Pad,Electronics,Chennai-WH7,239,100,In Stock,2026-04-02,2026-04-27
+INV00869,P0017,Action Camera 4K,Electronics,Bengaluru-WH3,270,30,In Stock,2026-02-15,2026-03-18
+INV00870,P0018,Gaming Mouse Pad XL,Electronics,Pune-WH8,347,20,In Stock,2026-01-29,2026-02-10
+INV00871,P0019,Portable SSD 1TB,Electronics,Chennai-WH7,228,100,In Stock,2026-02-01,2026-02-15
+INV00872,P0020,HDMI Cable 2m,Electronics,Chennai-WH7,472,75,In Stock,2026-07-26,2026-09-05
+INV00873,P0021,Non-Stick Cookware Set,Home & Kitchen,Chennai-WH7,377,30,In Stock,2026-06-06,2026-06-13
+INV00874,P0022,Electric Kettle 1.5L,Home & Kitchen,Bengaluru-WH3,163,20,In Stock,2026-03-30,2026-04-18
+INV00875,P0023,Cotton Bedsheet Set,Home & Kitchen,Chennai-WH7,447,50,In Stock,2026-07-16,2026-08-02
+INV00876,P0024,Stainless Steel Water Bottle,Home & Kitchen,Chennai-WH7,226,30,In Stock,2026-07-22,2026-07-30
+INV00877,P0025,Air Fryer 4L,Home & Kitchen,Bengaluru-WH3,87,20,In Stock,2026-06-10,2026-07-23
+INV00878,P0026,Vacuum Flask 1L,Home & Kitchen,Hyderabad-WH5,42,75,Low Stock,2026-06-28,2026-07-26
+INV00879,P0027,Ceramic Dinner Set 24pc,Home & Kitchen,Delhi-WH4,328,20,In Stock,2026-03-17,2026-03-24
+INV00880,P0028,Memory Foam Pillow,Home & Kitchen,Kolkata-WH6,405,30,In Stock,2026-01-23,2026-03-09
+INV00881,P0029,Mixer Grinder 750W,Home & Kitchen,Hyderabad-WH5,399,20,In Stock,2026-01-19,2026-02-16
+INV00882,P0030,Induction Cooktop,Home & Kitchen,Lucknow-WH1,229,50,In Stock,2026-07-26,2026-08-22
+INV00883,P0031,Microfiber Bath Towel Set,Home & Kitchen,Lucknow-WH1,270,50,In Stock,2026-05-12,2026-06-08
+INV00884,P0032,LED Table Lamp,Home & Kitchen,Bengaluru-WH3,280,50,In Stock,2026-04-19,2026-05-27
+INV00885,P0033,Storage Containers Set,Home & Kitchen,Pune-WH8,31,30,In Stock,2026-07-23,2026-08-30
+INV00886,P0034,Pressure Cooker 5L,Home & Kitchen,Hyderabad-WH5,223,75,In Stock,2026-06-09,2026-07-17
+INV00887,P0035,Curtain Set 2pc,Home & Kitchen,Lucknow-WH1,375,20,In Stock,2026-05-27,2026-06-17
+INV00888,P0036,Knife Set 6pc,Home & Kitchen,Lucknow-WH1,333,75,In Stock,2026-04-14,2026-05-08
+INV00889,P0037,Door Mat Set,Home & Kitchen,Hyderabad-WH5,425,20,In Stock,2026-03-31,2026-05-09
+INV00890,P0038,Wall Clock,Home & Kitchen,Delhi-WH4,164,50,In Stock,2026-07-06,2026-07-13
+INV00891,P0039,Atomic Habits,Books,Mumbai-WH2,254,30,In Stock,2026-04-27,2026-05-14
+INV00892,P0040,The Alchemist,Books,Pune-WH8,328,100,In Stock,2026-04-27,2026-05-19
+INV00893,P0041,Rich Dad Poor Dad,Books,Bengaluru-WH3,280,30,In Stock,2026-05-28,2026-06-05
+INV00894,P0042,Sapiens,Books,Mumbai-WH2,433,100,In Stock,2026-03-05,2026-03-20
+INV00895,P0043,Ikigai,Books,Lucknow-WH1,184,20,In Stock,2026-01-27,2026-02-13
+INV00896,P0044,Think and Grow Rich,Books,Mumbai-WH2,423,30,In Stock,2026-03-10,2026-03-18
+INV00897,P0045,Wings of Fire,Books,Chennai-WH7,458,30,In Stock,2026-04-12,2026-05-23
+INV00898,P0046,The Power of Habit,Books,Lucknow-WH1,37,100,Low Stock,2026-06-05,2026-06-14
+INV00899,P0047,Deep Work,Books,Kolkata-WH6,15,30,Low Stock,2026-03-22,2026-03-31
+INV00900,P0048,Zero to One,Books,Chennai-WH7,161,20,In Stock,2026-01-20,2026-02-26
+INV00901,P0049,The Lean Startup,Books,Hyderabad-WH5,438,75,In Stock,2026-07-28,2026-08-08
+INV00902,P0050,Educated: A Memoir,Books,Mumbai-WH2,235,20,In Stock,2026-06-24,2026-07-26
+INV00903,P0051,Python Crash Course,Books,Hyderabad-WH5,276,50,In Stock,2026-07-30,2026-09-03
+INV00904,P0052,Clean Code,Books,Chennai-WH7,467,100,In Stock,2026-05-26,2026-06-27
+INV00905,P0053,NCERT Mathematics Class 10,Books,Delhi-WH4,322,20,In Stock,2026-02-14,2026-03-09
+INV00906,P0054,Men's Cotton T-Shirt,Clothing,Lucknow-WH1,229,100,In Stock,2026-01-10,2026-02-05
+INV00907,P0055,Women's Kurta Set,Clothing,Hyderabad-WH5,278,20,In Stock,2026-03-08,2026-04-18
+INV00908,P0056,Men's Slim Fit Jeans,Clothing,Mumbai-WH2,295,20,In Stock,2026-02-04,2026-02-17
+INV00909,P0057,Women's Yoga Leggings,Clothing,Hyderabad-WH5,420,50,In Stock,2026-07-01,2026-08-03
+INV00910,P0058,Men's Formal Shirt,Clothing,Pune-WH8,407,75,In Stock,2026-05-02,2026-06-06
+INV00911,P0059,Women's Casual Dress,Clothing,Chennai-WH7,461,20,In Stock,2026-06-02,2026-06-30
+INV00912,P0060,Men's Hoodie,Clothing,Bengaluru-WH3,137,100,In Stock,2026-04-16,2026-04-24
+INV00913,P0061,Women's Denim Jacket,Clothing,Mumbai-WH2,247,20,In Stock,2026-05-29,2026-06-14
+INV00914,P0062,Men's Track Pants,Clothing,Mumbai-WH2,230,75,In Stock,2026-03-23,2026-04-20
+INV00915,P0063,Women's Saree,Clothing,Mumbai-WH2,477,75,In Stock,2026-05-03,2026-05-12
+INV00916,P0064,Kids' T-Shirt Pack of 3,Clothing,Bengaluru-WH3,452,30,In Stock,2026-06-23,2026-07-13
+INV00917,P0065,Men's Formal Trousers,Clothing,Lucknow-WH1,128,50,In Stock,2026-03-03,2026-03-29
+INV00918,P0066,Women's Sports Bra,Clothing,Pune-WH8,258,30,In Stock,2026-04-26,2026-06-01
+INV00919,P0067,Men's Winter Jacket,Clothing,Bengaluru-WH3,165,30,In Stock,2026-07-09,2026-07-25
+INV00920,P0068,Yoga Mat 6mm,Sports & Fitness,Lucknow-WH1,316,50,In Stock,2026-06-15,2026-07-29
+INV00921,P0069,Adjustable Dumbbells Set,Sports & Fitness,Bengaluru-WH3,272,50,In Stock,2026-05-18,2026-06-30
+INV00922,P0070,Resistance Bands Set,Sports & Fitness,Pune-WH8,401,30,In Stock,2026-04-06,2026-05-15
+INV00923,P0071,Skipping Rope,Sports & Fitness,Pune-WH8,89,75,In Stock,2026-02-16,2026-04-02
+INV00924,P0072,Cricket Bat Kashmir Willow,Sports & Fitness,Delhi-WH4,110,50,In Stock,2026-07-02,2026-08-08
+INV00925,P0073,Badminton Racket Set,Sports & Fitness,Lucknow-WH1,83,50,In Stock,2026-01-11,2026-02-02
+INV00926,P0074,Football Size 5,Sports & Fitness,Chennai-WH7,340,75,In Stock,2026-02-23,2026-04-09
+INV00927,P0075,Treadmill Foldable,Sports & Fitness,Hyderabad-WH5,392,75,In Stock,2026-03-18,2026-04-28
+INV00928,P0076,Gym Gloves,Sports & Fitness,Hyderabad-WH5,136,30,In Stock,2026-06-26,2026-08-01
+INV00929,P0077,Protein Shaker Bottle,Sports & Fitness,Delhi-WH4,299,100,In Stock,2026-03-04,2026-03-31
+INV00930,P0078,Yoga Block Set,Sports & Fitness,Chennai-WH7,407,50,In Stock,2026-02-06,2026-02-28
+INV00931,P0079,Cycling Helmet,Sports & Fitness,Mumbai-WH2,283,100,In Stock,2026-04-20,2026-05-26
+INV00932,P0080,Fitness Tracker Band,Sports & Fitness,Chennai-WH7,85,30,In Stock,2026-05-05,2026-05-27
+INV00933,P0081,Camping Tent 4-Person,Sports & Fitness,Kolkata-WH6,498,30,In Stock,2026-03-05,2026-03-31
+INV00934,P0082,Vitamin C Face Serum,Beauty & Personal Care,Lucknow-WH1,480,75,In Stock,2026-06-14,2026-07-01
+INV00935,P0083,Sunscreen SPF 50,Beauty & Personal Care,Lucknow-WH1,436,20,In Stock,2026-04-19,2026-05-23
+INV00936,P0084,Hair Dryer 1800W,Beauty & Personal Care,Delhi-WH4,125,50,In Stock,2026-07-22,2026-08-01
+INV00937,P0085,Electric Trimmer,Beauty & Personal Care,Mumbai-WH2,134,30,In Stock,2026-01-27,2026-02-26
+INV00938,P0086,Face Wash Charcoal,Beauty & Personal Care,Chennai-WH7,353,30,In Stock,2026-03-10,2026-04-07
+INV00939,P0087,Lipstick Matte Finish,Beauty & Personal Care,Bengaluru-WH3,497,75,In Stock,2026-02-27,2026-03-31
+INV00940,P0088,Moisturizing Body Lotion,Beauty & Personal Care,Bengaluru-WH3,409,100,In Stock,2026-05-26,2026-06-28
+INV00941,P0089,Hair Straightener,Beauty & Personal Care,Bengaluru-WH3,454,30,In Stock,2026-02-22,2026-03-24
+INV00942,P0090,Perfume Eau de Parfum,Beauty & Personal Care,Pune-WH8,16,50,Low Stock,2026-03-15,2026-04-08
+INV00943,P0091,Anti-Dandruff Shampoo,Beauty & Personal Care,Kolkata-WH6,185,20,In Stock,2026-07-12,2026-08-07
+INV00944,P0092,Beard Oil,Beauty & Personal Care,Delhi-WH4,138,50,In Stock,2026-02-10,2026-02-22
+INV00945,P0093,Makeup Brush Set,Beauty & Personal Care,Mumbai-WH2,53,75,Low Stock,2026-03-31,2026-04-23
+INV00946,P0094,Nail Polish Set,Beauty & Personal Care,Hyderabad-WH5,150,100,In Stock,2026-03-30,2026-05-06
+INV00947,P0095,Face Mask Sheet Pack,Beauty & Personal Care,Hyderabad-WH5,85,20,In Stock,2026-06-14,2026-07-26
+INV00948,P0096,Building Blocks Set 500pc,Toys & Games,Hyderabad-WH5,91,50,In Stock,2026-04-10,2026-05-02
+INV00949,P0097,Remote Control Car,Toys & Games,Mumbai-WH2,460,50,In Stock,2026-01-23,2026-02-09
+INV00950,P0098,Board Game Monopoly,Toys & Games,Mumbai-WH2,62,75,Low Stock,2026-03-14,2026-04-21
+INV00951,P0099,Puzzle 1000 Pieces,Toys & Games,Bengaluru-WH3,461,50,In Stock,2026-06-22,2026-07-23
+INV00952,P0100,Soft Toy Teddy Bear,Toys & Games,Hyderabad-WH5,91,100,Low Stock,2026-06-05,2026-07-14
+INV00953,P0101,Action Figure Set,Toys & Games,Pune-WH8,88,50,In Stock,2026-04-26,2026-05-16
+INV00954,P0102,Rubik's Cube,Toys & Games,Kolkata-WH6,109,100,In Stock,2026-06-11,2026-07-21
+INV00955,P0103,Kids' Tricycle,Toys & Games,Pune-WH8,191,100,In Stock,2026-07-30,2026-08-13
+INV00956,P0104,Educational Learning Tablet,Toys & Games,Kolkata-WH6,122,20,In Stock,2026-01-19,2026-02-24
+INV00957,P0105,Card Game UNO,Toys & Games,Kolkata-WH6,414,20,In Stock,2026-03-11,2026-04-10
+INV00958,P0106,Drone for Kids,Toys & Games,Mumbai-WH2,408,100,In Stock,2026-03-01,2026-03-25
+INV00959,P0107,Art and Craft Kit,Toys & Games,Pune-WH8,452,100,In Stock,2026-02-18,2026-03-12
+INV00960,P0108,Basmati Rice 5kg,Grocery,Lucknow-WH1,173,75,In Stock,2026-05-26,2026-06-12
+INV00961,P0109,Cooking Oil 1L,Grocery,Hyderabad-WH5,166,30,In Stock,2026-01-23,2026-01-31
+INV00962,P0110,Whole Wheat Atta 5kg,Grocery,Mumbai-WH2,71,50,In Stock,2026-04-17,2026-05-13
+INV00963,P0111,Toor Dal 1kg,Grocery,Delhi-WH4,380,75,In Stock,2026-05-20,2026-06-20
+INV00964,P0112,Green Tea Bags 100pc,Grocery,Bengaluru-WH3,157,30,In Stock,2026-07-13,2026-07-23
+INV00965,P0113,Instant Coffee 200g,Grocery,Mumbai-WH2,471,50,In Stock,2026-06-14,2026-07-17
+INV00966,P0114,Almonds 500g,Grocery,Lucknow-WH1,217,75,In Stock,2026-07-11,2026-08-24
+INV00967,P0115,Honey 500g,Grocery,Chennai-WH7,58,20,In Stock,2026-04-10,2026-05-25
+INV00968,P0116,Masala Tea 250g,Grocery,Chennai-WH7,124,75,In Stock,2026-03-24,2026-05-08
+INV00969,P0117,Peanut Butter 1kg,Grocery,Mumbai-WH2,451,30,In Stock,2026-07-27,2026-08-07
+INV00970,P0118,Olive Oil 500ml,Grocery,Pune-WH8,306,20,In Stock,2026-04-12,2026-05-10
+INV00971,P0119,Breakfast Cereal 500g,Grocery,Lucknow-WH1,217,20,In Stock,2026-07-20,2026-08-13
+INV00972,P0120,Car Vacuum Cleaner,Automotive,Pune-WH8,42,50,Low Stock,2026-06-01,2026-06-08
+INV00973,P0121,Car Phone Holder,Automotive,Mumbai-WH2,55,30,In Stock,2026-03-26,2026-04-02
+INV00974,P0122,Engine Oil 1L,Automotive,Bengaluru-WH3,372,30,In Stock,2026-01-24,2026-02-26
+INV00975,P0123,Car Seat Cover Set,Automotive,Lucknow-WH1,0,50,Out of Stock,2026-07-17,2026-07-27
+INV00976,P0124,Tyre Inflator Portable,Automotive,Bengaluru-WH3,466,75,In Stock,2026-02-15,2026-03-29
+INV00977,P0125,Car Dashboard Camera,Automotive,Chennai-WH7,404,100,In Stock,2026-03-03,2026-03-18
+INV00978,P0126,Bike Helmet,Automotive,Mumbai-WH2,473,30,In Stock,2026-01-19,2026-03-02
+INV00979,P0127,Car Air Freshener,Automotive,Chennai-WH7,454,20,In Stock,2026-03-12,2026-04-23
+INV00980,P0128,Car Floor Mats,Automotive,Hyderabad-WH5,72,50,In Stock,2026-01-13,2026-02-18
+INV00981,P0129,Jumper Cables Heavy Duty,Automotive,Chennai-WH7,390,75,In Stock,2026-06-11,2026-07-26
+INV00982,P0130,Bike Cover Waterproof,Automotive,Pune-WH8,258,50,In Stock,2026-02-14,2026-02-23
+INV00983,P0131,Digital Blood Pressure Monitor,Health & Wellness,Lucknow-WH1,331,20,In Stock,2026-03-18,2026-03-30
+INV00984,P0132,Multivitamin Tablets 60ct,Health & Wellness,Hyderabad-WH5,429,50,In Stock,2026-02-07,2026-03-02
+INV00985,P0133,Whey Protein 1kg,Health & Wellness,Chennai-WH7,7,75,Low Stock,2026-03-02,2026-04-09
+INV00986,P0134,Digital Thermometer,Health & Wellness,Bengaluru-WH3,126,100,In Stock,2026-04-22,2026-05-03
+INV00987,P0135,Pulse Oximeter,Health & Wellness,Kolkata-WH6,296,50,In Stock,2026-02-16,2026-03-28
+INV00988,P0136,Omega-3 Fish Oil Capsules,Health & Wellness,Kolkata-WH6,378,100,In Stock,2026-07-04,2026-08-18
+INV00989,P0137,First Aid Kit,Health & Wellness,Hyderabad-WH5,233,50,In Stock,2026-06-21,2026-07-28
+INV00990,P0138,Weighing Scale Digital,Health & Wellness,Chennai-WH7,109,75,In Stock,2026-07-02,2026-08-16
+INV00991,P0139,Hand Sanitizer 500ml,Health & Wellness,Bengaluru-WH3,303,30,In Stock,2026-01-11,2026-02-08
+INV00992,P0140,N95 Face Masks Pack of 20,Health & Wellness,Kolkata-WH6,255,75,In Stock,2026-05-31,2026-07-07
+INV00993,P0141,Knee Support Brace,Health & Wellness,Delhi-WH4,199,75,In Stock,2026-04-25,2026-05-03
+INV00994,P0142,Immunity Booster Tablets,Health & Wellness,Pune-WH8,159,20,In Stock,2026-01-14,2026-02-13
+INV00995,P0001,Echo Dot (5th Gen),Electronics,Delhi-WH4,309,50,In Stock,2026-07-09,2026-08-19
+INV00996,P0002,Fire TV Stick 4K Max,Electronics,Mumbai-WH2,162,20,In Stock,2026-07-20,2026-08-13
+INV00997,P0003,Wireless Bluetooth Earbuds,Electronics,Delhi-WH4,291,20,In Stock,2026-03-05,2026-04-02
+INV00998,P0004,Noise Cancelling Headphones,Electronics,Chennai-WH7,379,20,In Stock,2026-02-07,2026-03-19
+INV00999,P0005,27-inch Full HD Monitor,Electronics,Kolkata-WH6,392,100,In Stock,2026-06-14,2026-07-17
+INV01000,P0006,Mechanical Gaming Keyboard,Electronics,Chennai-WH7,217,20,In Stock,2026-06-11,2026-07-14
+INV01001,P0007,Wireless Mouse,Electronics,Delhi-WH4,182,50,In Stock,2026-06-26,2026-08-01
+INV01002,P0008,Portable Power Bank 20000mAh,Electronics,Chennai-WH7,8,75,Low Stock,2026-03-28,2026-04-09
+INV01003,P0009,Smartwatch Series 5,Electronics,Bengaluru-WH3,44,20,In Stock,2026-01-26,2026-03-06
+INV01004,P0010,Bluetooth Speaker,Electronics,Hyderabad-WH5,66,75,Low Stock,2026-02-15,2026-03-02
+INV01005,P0011,65W Fast Charger,Electronics,Chennai-WH7,159,50,In Stock,2026-01-30,2026-03-11
+INV01006,P0012,USB-C Hub Adapter,Electronics,Lucknow-WH1,448,30,In Stock,2026-03-16,2026-04-14
+INV01007,P0013,Laptop Cooling Pad,Electronics,Hyderabad-WH5,31,100,Low Stock,2026-04-03,2026-05-18
+INV01008,P0014,Webcam 1080p,Electronics,Delhi-WH4,164,75,In Stock,2026-04-09,2026-05-01
+INV01009,P0015,Smart LED Bulb,Electronics,Kolkata-WH6,80,50,In Stock,2026-06-17,2026-07-09
+INV01010,P0016,Wireless Charging Pad,Electronics,Pune-WH8,395,75,In Stock,2026-07-18,2026-08-31
+INV01011,P0017,Action Camera 4K,Electronics,Kolkata-WH6,19,75,Low Stock,2026-07-08,2026-08-10
+INV01012,P0018,Gaming Mouse Pad XL,Electronics,Kolkata-WH6,396,50,In Stock,2026-05-01,2026-05-22
+INV01013,P0019,Portable SSD 1TB,Electronics,Pune-WH8,448,50,In Stock,2026-05-27,2026-06-25
+INV01014,P0020,HDMI Cable 2m,Electronics,Bengaluru-WH3,169,20,In Stock,2026-02-16,2026-03-05
+INV01015,P0021,Non-Stick Cookware Set,Home & Kitchen,Kolkata-WH6,480,100,In Stock,2026-03-19,2026-04-21
+INV01016,P0022,Electric Kettle 1.5L,Home & Kitchen,Pune-WH8,406,100,In Stock,2026-06-16,2026-06-26
+INV01017,P0023,Cotton Bedsheet Set,Home & Kitchen,Mumbai-WH2,337,75,In Stock,2026-07-29,2026-08-25
+INV01018,P0024,Stainless Steel Water Bottle,Home & Kitchen,Bengaluru-WH3,436,30,In Stock,2026-05-06,2026-06-19
+INV01019,P0025,Air Fryer 4L,Home & Kitchen,Bengaluru-WH3,318,50,In Stock,2026-05-28,2026-07-01
+INV01020,P0026,Vacuum Flask 1L,Home & Kitchen,Kolkata-WH6,449,30,In Stock,2026-02-26,2026-03-30
+INV01021,P0027,Ceramic Dinner Set 24pc,Home & Kitchen,Pune-WH8,130,100,In Stock,2026-05-28,2026-06-07
+INV01022,P0028,Memory Foam Pillow,Home & Kitchen,Bengaluru-WH3,30,30,In Stock,2026-06-23,2026-08-02
+INV01023,P0029,Mixer Grinder 750W,Home & Kitchen,Kolkata-WH6,137,20,In Stock,2026-04-26,2026-05-03
+INV01024,P0030,Induction Cooktop,Home & Kitchen,Lucknow-WH1,286,50,In Stock,2026-07-17,2026-07-29
+INV01025,P0031,Microfiber Bath Towel Set,Home & Kitchen,Kolkata-WH6,292,20,In Stock,2026-02-05,2026-03-02
+INV01026,P0032,LED Table Lamp,Home & Kitchen,Bengaluru-WH3,212,100,In Stock,2026-07-12,2026-08-08
+INV01027,P0033,Storage Containers Set,Home & Kitchen,Pune-WH8,455,50,In Stock,2026-03-01,2026-04-11
+INV01028,P0034,Pressure Cooker 5L,Home & Kitchen,Kolkata-WH6,35,30,In Stock,2026-06-25,2026-08-09
+INV01029,P0035,Curtain Set 2pc,Home & Kitchen,Pune-WH8,192,30,In Stock,2026-03-30,2026-04-16
+INV01030,P0036,Knife Set 6pc,Home & Kitchen,Hyderabad-WH5,213,20,In Stock,2026-03-24,2026-04-08
+INV01031,P0037,Door Mat Set,Home & Kitchen,Chennai-WH7,382,30,In Stock,2026-01-09,2026-02-02
+INV01032,P0038,Wall Clock,Home & Kitchen,Lucknow-WH1,261,50,In Stock,2026-02-09,2026-02-17
+INV01033,P0039,Atomic Habits,Books,Chennai-WH7,404,30,In Stock,2026-02-25,2026-03-20
+INV01034,P0040,The Alchemist,Books,Chennai-WH7,39,20,In Stock,2026-05-18,2026-07-02
+INV01035,P0041,Rich Dad Poor Dad,Books,Pune-WH8,269,75,In Stock,2026-02-21,2026-03-28
+INV01036,P0042,Sapiens,Books,Bengaluru-WH3,266,30,In Stock,2026-06-19,2026-07-20
+INV01037,P0043,Ikigai,Books,Kolkata-WH6,308,30,In Stock,2026-06-21,2026-07-11
+INV01038,P0044,Think and Grow Rich,Books,Lucknow-WH1,146,20,In Stock,2026-07-05,2026-07-16
+INV01039,P0045,Wings of Fire,Books,Pune-WH8,43,75,Low Stock,2026-01-16,2026-02-07
+INV01040,P0046,The Power of Habit,Books,Delhi-WH4,424,30,In Stock,2026-01-19,2026-02-27
+INV01041,P0047,Deep Work,Books,Kolkata-WH6,149,50,In Stock,2026-01-26,2026-03-07
+INV01042,P0048,Zero to One,Books,Hyderabad-WH5,127,75,In Stock,2026-06-20,2026-07-24
+INV01043,P0049,The Lean Startup,Books,Lucknow-WH1,340,30,In Stock,2026-06-26,2026-07-04
+INV01044,P0050,Educated: A Memoir,Books,Delhi-WH4,44,30,In Stock,2026-05-04,2026-06-15
+INV01045,P0051,Python Crash Course,Books,Lucknow-WH1,374,30,In Stock,2026-06-28,2026-07-09
+INV01046,P0052,Clean Code,Books,Lucknow-WH1,297,30,In Stock,2026-04-20,2026-05-28
+INV01047,P0053,NCERT Mathematics Class 10,Books,Chennai-WH7,255,75,In Stock,2026-07-23,2026-08-28
+INV01048,P0054,Men's Cotton T-Shirt,Clothing,Pune-WH8,122,75,In Stock,2026-04-01,2026-05-07
+INV01049,P0055,Women's Kurta Set,Clothing,Chennai-WH7,159,50,In Stock,2026-04-03,2026-04-29
+INV01050,P0056,Men's Slim Fit Jeans,Clothing,Kolkata-WH6,316,20,In Stock,2026-02-26,2026-03-21
+INV01051,P0057,Women's Yoga Leggings,Clothing,Mumbai-WH2,314,50,In Stock,2026-07-29,2026-08-21
+INV01052,P0058,Men's Formal Shirt,Clothing,Delhi-WH4,183,20,In Stock,2026-01-31,2026-02-10
+INV01053,P0059,Women's Casual Dress,Clothing,Bengaluru-WH3,195,100,In Stock,2026-02-25,2026-04-09
+INV01054,P0060,Men's Hoodie,Clothing,Kolkata-WH6,190,30,In Stock,2026-03-05,2026-03-15
+INV01055,P0061,Women's Denim Jacket,Clothing,Bengaluru-WH3,98,30,In Stock,2026-02-21,2026-03-05
+INV01056,P0062,Men's Track Pants,Clothing,Delhi-WH4,186,20,In Stock,2026-03-24,2026-05-03
+INV01057,P0063,Women's Saree,Clothing,Kolkata-WH6,172,20,In Stock,2026-05-02,2026-05-10
+INV01058,P0064,Kids' T-Shirt Pack of 3,Clothing,Bengaluru-WH3,192,50,In Stock,2026-01-08,2026-02-11
+INV01059,P0065,Men's Formal Trousers,Clothing,Bengaluru-WH3,409,75,In Stock,2026-01-07,2026-02-07
+INV01060,P0066,Women's Sports Bra,Clothing,Pune-WH8,144,20,In Stock,2026-03-26,2026-04-09
+INV01061,P0067,Men's Winter Jacket,Clothing,Hyderabad-WH5,156,100,In Stock,2026-05-06,2026-06-09
+INV01062,P0068,Yoga Mat 6mm,Sports & Fitness,Bengaluru-WH3,54,75,Low Stock,2026-03-18,2026-04-29
+INV01063,P0069,Adjustable Dumbbells Set,Sports & Fitness,Delhi-WH4,376,50,In Stock,2026-06-22,2026-07-07
+INV01064,P0070,Resistance Bands Set,Sports & Fitness,Pune-WH8,356,100,In Stock,2026-04-30,2026-05-22
+INV01065,P0071,Skipping Rope,Sports & Fitness,Lucknow-WH1,89,100,Low Stock,2026-03-17,2026-03-27
+INV01066,P0072,Cricket Bat Kashmir Willow,Sports & Fitness,Chennai-WH7,290,50,In Stock,2026-05-06,2026-05-23
+INV01067,P0073,Badminton Racket Set,Sports & Fitness,Kolkata-WH6,85,20,In Stock,2026-02-13,2026-03-06
+INV01068,P0074,Football Size 5,Sports & Fitness,Kolkata-WH6,259,100,In Stock,2026-02-25,2026-04-02
+INV01069,P0075,Treadmill Foldable,Sports & Fitness,Pune-WH8,393,20,In Stock,2026-02-14,2026-03-16
+INV01070,P0076,Gym Gloves,Sports & Fitness,Bengaluru-WH3,274,50,In Stock,2026-05-19,2026-06-30
+INV01071,P0077,Protein Shaker Bottle,Sports & Fitness,Mumbai-WH2,302,100,In Stock,2026-03-21,2026-05-05
+INV01072,P0078,Yoga Block Set,Sports & Fitness,Kolkata-WH6,487,20,In Stock,2026-04-12,2026-05-10
+INV01073,P0079,Cycling Helmet,Sports & Fitness,Mumbai-WH2,383,100,In Stock,2026-03-15,2026-04-11
+INV01074,P0080,Fitness Tracker Band,Sports & Fitness,Chennai-WH7,336,50,In Stock,2026-03-21,2026-04-24
+INV01075,P0081,Camping Tent 4-Person,Sports & Fitness,Hyderabad-WH5,392,50,In Stock,2026-02-09,2026-03-03
+INV01076,P0082,Vitamin C Face Serum,Beauty & Personal Care,Lucknow-WH1,15,50,Low Stock,2026-01-22,2026-02-21
+INV01077,P0083,Sunscreen SPF 50,Beauty & Personal Care,Bengaluru-WH3,155,30,In Stock,2026-07-11,2026-08-20
+INV01078,P0084,Hair Dryer 1800W,Beauty & Personal Care,Chennai-WH7,253,100,In Stock,2026-04-07,2026-05-05
+INV01079,P0085,Electric Trimmer,Beauty & Personal Care,Hyderabad-WH5,252,20,In Stock,2026-07-24,2026-08-04
+INV01080,P0086,Face Wash Charcoal,Beauty & Personal Care,Pune-WH8,390,75,In Stock,2026-06-06,2026-07-05
+INV01081,P0087,Lipstick Matte Finish,Beauty & Personal Care,Lucknow-WH1,63,50,In Stock,2026-04-10,2026-05-15
+INV01082,P0088,Moisturizing Body Lotion,Beauty & Personal Care,Lucknow-WH1,383,100,In Stock,2026-06-26,2026-07-17
+INV01083,P0089,Hair Straightener,Beauty & Personal Care,Chennai-WH7,250,30,In Stock,2026-07-17,2026-08-14
+INV01084,P0090,Perfume Eau de Parfum,Beauty & Personal Care,Lucknow-WH1,380,30,In Stock,2026-05-12,2026-05-20
+INV01085,P0091,Anti-Dandruff Shampoo,Beauty & Personal Care,Lucknow-WH1,408,50,In Stock,2026-06-23,2026-07-04
+INV01086,P0092,Beard Oil,Beauty & Personal Care,Pune-WH8,247,20,In Stock,2026-06-15,2026-07-23
+INV01087,P0093,Makeup Brush Set,Beauty & Personal Care,Delhi-WH4,138,75,In Stock,2026-01-14,2026-02-05
+INV01088,P0094,Nail Polish Set,Beauty & Personal Care,Mumbai-WH2,211,20,In Stock,2026-03-01,2026-03-27
+INV01089,P0095,Face Mask Sheet Pack,Beauty & Personal Care,Lucknow-WH1,382,75,In Stock,2026-06-03,2026-06-18
+INV01090,P0096,Building Blocks Set 500pc,Toys & Games,Mumbai-WH2,197,50,In Stock,2026-04-03,2026-05-10
+INV01091,P0097,Remote Control Car,Toys & Games,Kolkata-WH6,431,30,In Stock,2026-05-08,2026-06-06
+INV01092,P0098,Board Game Monopoly,Toys & Games,Hyderabad-WH5,331,30,In Stock,2026-07-06,2026-08-14
+INV01093,P0099,Puzzle 1000 Pieces,Toys & Games,Delhi-WH4,445,30,In Stock,2026-07-17,2026-08-28
+INV01094,P0100,Soft Toy Teddy Bear,Toys & Games,Chennai-WH7,250,100,In Stock,2026-03-31,2026-04-12
+INV01095,P0101,Action Figure Set,Toys & Games,Kolkata-WH6,348,20,In Stock,2026-04-22,2026-05-24
+INV01096,P0102,Rubik's Cube,Toys & Games,Mumbai-WH2,177,50,In Stock,2026-07-13,2026-08-18
+INV01097,P0103,Kids' Tricycle,Toys & Games,Mumbai-WH2,354,50,In Stock,2026-04-07,2026-05-10
+INV01098,P0104,Educational Learning Tablet,Toys & Games,Chennai-WH7,41,75,Low Stock,2026-04-20,2026-06-01
+INV01099,P0105,Card Game UNO,Toys & Games,Hyderabad-WH5,22,100,Low Stock,2026-03-06,2026-04-08
+INV01100,P0106,Drone for Kids,Toys & Games,Delhi-WH4,198,50,In Stock,2026-04-18,2026-04-25
+INV01101,P0107,Art and Craft Kit,Toys & Games,Kolkata-WH6,291,50,In Stock,2026-03-25,2026-04-08
+INV01102,P0108,Basmati Rice 5kg,Grocery,Chennai-WH7,59,20,In Stock,2026-03-01,2026-03-21
+INV01103,P0109,Cooking Oil 1L,Grocery,Kolkata-WH6,212,30,In Stock,2026-02-20,2026-03-07
+INV01104,P0110,Whole Wheat Atta 5kg,Grocery,Hyderabad-WH5,464,50,In Stock,2026-01-23,2026-03-03
+INV01105,P0111,Toor Dal 1kg,Grocery,Bengaluru-WH3,191,75,In Stock,2026-06-08,2026-07-10
+INV01106,P0112,Green Tea Bags 100pc,Grocery,Mumbai-WH2,303,30,In Stock,2026-01-24,2026-02-09
+INV01107,P0113,Instant Coffee 200g,Grocery,Chennai-WH7,462,100,In Stock,2026-04-29,2026-05-25
+INV01108,P0114,Almonds 500g,Grocery,Chennai-WH7,296,75,In Stock,2026-05-25,2026-06-20
+INV01109,P0115,Honey 500g,Grocery,Pune-WH8,292,100,In Stock,2026-06-13,2026-07-28
+INV01110,P0116,Masala Tea 250g,Grocery,Chennai-WH7,378,30,In Stock,2026-01-25,2026-03-09
+INV01111,P0117,Peanut Butter 1kg,Grocery,Chennai-WH7,476,30,In Stock,2026-01-18,2026-02-16
+INV01112,P0118,Olive Oil 500ml,Grocery,Bengaluru-WH3,253,20,In Stock,2026-03-11,2026-03-31
+INV01113,P0119,Breakfast Cereal 500g,Grocery,Chennai-WH7,292,30,In Stock,2026-02-19,2026-03-20
+INV01114,P0120,Car Vacuum Cleaner,Automotive,Mumbai-WH2,216,50,In Stock,2026-02-07,2026-03-01
+INV01115,P0121,Car Phone Holder,Automotive,Lucknow-WH1,481,20,In Stock,2026-02-07,2026-03-16
+INV01116,P0122,Engine Oil 1L,Automotive,Hyderabad-WH5,207,100,In Stock,2026-07-06,2026-07-13
+INV01117,P0123,Car Seat Cover Set,Automotive,Mumbai-WH2,249,75,In Stock,2026-02-25,2026-03-10
+INV01118,P0124,Tyre Inflator Portable,Automotive,Mumbai-WH2,292,100,In Stock,2026-04-22,2026-05-14
+INV01119,P0125,Car Dashboard Camera,Automotive,Pune-WH8,349,20,In Stock,2026-05-18,2026-06-17
+INV01120,P0126,Bike Helmet,Automotive,Kolkata-WH6,115,75,In Stock,2026-01-05,2026-02-07
+INV01121,P0127,Car Air Freshener,Automotive,Bengaluru-WH3,88,30,In Stock,2026-01-07,2026-02-09
+INV01122,P0128,Car Floor Mats,Automotive,Delhi-WH4,178,75,In Stock,2026-05-04,2026-05-24
+INV01123,P0129,Jumper Cables Heavy Duty,Automotive,Kolkata-WH6,251,75,In Stock,2026-04-09,2026-05-11
+INV01124,P0130,Bike Cover Waterproof,Automotive,Hyderabad-WH5,85,100,Low Stock,2026-05-17,2026-06-12
+INV01125,P0131,Digital Blood Pressure Monitor,Health & Wellness,Mumbai-WH2,0,50,Out of Stock,2026-01-06,2026-01-15
+INV01126,P0132,Multivitamin Tablets 60ct,Health & Wellness,Delhi-WH4,437,30,In Stock,2026-05-04,2026-05-24
+INV01127,P0133,Whey Protein 1kg,Health & Wellness,Lucknow-WH1,111,30,In Stock,2026-03-23,2026-05-02
+INV01128,P0134,Digital Thermometer,Health & Wellness,Bengaluru-WH3,363,75,In Stock,2026-03-22,2026-04-22
+INV01129,P0135,Pulse Oximeter,Health & Wellness,Delhi-WH4,383,50,In Stock,2026-02-05,2026-02-26
+INV01130,P0136,Omega-3 Fish Oil Capsules,Health & Wellness,Kolkata-WH6,429,75,In Stock,2026-01-24,2026-02-07
+INV01131,P0137,First Aid Kit,Health & Wellness,Bengaluru-WH3,6,30,Low Stock,2026-05-22,2026-05-29
+INV01132,P0138,Weighing Scale Digital,Health & Wellness,Chennai-WH7,438,100,In Stock,2026-03-29,2026-05-07
+INV01133,P0139,Hand Sanitizer 500ml,Health & Wellness,Chennai-WH7,494,30,In Stock,2026-06-22,2026-07-03
+INV01134,P0140,N95 Face Masks Pack of 20,Health & Wellness,Kolkata-WH6,102,20,In Stock,2026-07-04,2026-07-17
+INV01135,P0141,Knee Support Brace,Health & Wellness,Mumbai-WH2,335,30,In Stock,2026-05-12,2026-05-24
+INV01136,P0142,Immunity Booster Tablets,Health & Wellness,Pune-WH8,248,100,In Stock,2026-01-11,2026-01-31
+INV01137,P0001,Echo Dot (5th Gen),Electronics,Chennai-WH7,217,75,In Stock,2026-04-14,2026-05-05
+INV01138,P0002,Fire TV Stick 4K Max,Electronics,Chennai-WH7,333,100,In Stock,2026-03-22,2026-04-28
+INV01139,P0003,Wireless Bluetooth Earbuds,Electronics,Bengaluru-WH3,259,20,In Stock,2026-06-19,2026-07-11
+INV01140,P0004,Noise Cancelling Headphones,Electronics,Bengaluru-WH3,212,50,In Stock,2026-06-01,2026-07-10
+INV01141,P0005,27-inch Full HD Monitor,Electronics,Hyderabad-WH5,172,20,In Stock,2026-02-22,2026-03-13
+INV01142,P0006,Mechanical Gaming Keyboard,Electronics,Pune-WH8,312,20,In Stock,2026-07-06,2026-07-24
+INV01143,P0007,Wireless Mouse,Electronics,Hyderabad-WH5,15,30,Low Stock,2026-05-09,2026-06-08
+INV01144,P0008,Portable Power Bank 20000mAh,Electronics,Delhi-WH4,176,30,In Stock,2026-06-23,2026-07-06
+INV01145,P0009,Smartwatch Series 5,Electronics,Delhi-WH4,79,50,In Stock,2026-07-12,2026-08-09
+INV01146,P0010,Bluetooth Speaker,Electronics,Bengaluru-WH3,432,75,In Stock,2026-06-29,2026-07-27
+INV01147,P0011,65W Fast Charger,Electronics,Chennai-WH7,231,20,In Stock,2026-06-02,2026-06-30
+INV01148,P0012,USB-C Hub Adapter,Electronics,Lucknow-WH1,416,30,In Stock,2026-01-17,2026-02-16
+INV01149,P0013,Laptop Cooling Pad,Electronics,Chennai-WH7,256,75,In Stock,2026-05-26,2026-06-05
+INV01150,P0014,Webcam 1080p,Electronics,Pune-WH8,404,20,In Stock,2026-02-05,2026-03-09
+INV01151,P0015,Smart LED Bulb,Electronics,Kolkata-WH6,77,50,In Stock,2026-06-12,2026-07-07
+INV01152,P0016,Wireless Charging Pad,Electronics,Mumbai-WH2,256,50,In Stock,2026-02-13,2026-03-30
+INV01153,P0017,Action Camera 4K,Electronics,Delhi-WH4,259,100,In Stock,2026-02-16,2026-02-23
+INV01154,P0018,Gaming Mouse Pad XL,Electronics,Mumbai-WH2,167,20,In Stock,2026-03-15,2026-04-28
+INV01155,P0019,Portable SSD 1TB,Electronics,Pune-WH8,226,75,In Stock,2026-04-19,2026-05-13
+INV01156,P0020,HDMI Cable 2m,Electronics,Mumbai-WH2,125,75,In Stock,2026-07-08,2026-07-20
+INV01157,P0021,Non-Stick Cookware Set,Home & Kitchen,Chennai-WH7,438,50,In Stock,2026-04-26,2026-05-29
+INV01158,P0022,Electric Kettle 1.5L,Home & Kitchen,Kolkata-WH6,70,100,Low Stock,2026-02-15,2026-03-02
+INV01159,P0023,Cotton Bedsheet Set,Home & Kitchen,Chennai-WH7,55,100,Low Stock,2026-06-20,2026-07-17
+INV01160,P0024,Stainless Steel Water Bottle,Home & Kitchen,Hyderabad-WH5,362,100,In Stock,2026-06-23,2026-07-01
+INV01161,P0025,Air Fryer 4L,Home & Kitchen,Bengaluru-WH3,288,50,In Stock,2026-05-27,2026-06-19
+INV01162,P0026,Vacuum Flask 1L,Home & Kitchen,Hyderabad-WH5,97,50,In Stock,2026-07-12,2026-08-08
+INV01163,P0027,Ceramic Dinner Set 24pc,Home & Kitchen,Pune-WH8,245,75,In Stock,2026-04-15,2026-04-26
+INV01164,P0028,Memory Foam Pillow,Home & Kitchen,Delhi-WH4,470,100,In Stock,2026-05-21,2026-06-24
+INV01165,P0029,Mixer Grinder 750W,Home & Kitchen,Kolkata-WH6,320,50,In Stock,2026-01-08,2026-01-17
+INV01166,P0030,Induction Cooktop,Home & Kitchen,Mumbai-WH2,357,50,In Stock,2026-06-05,2026-07-04
+INV01167,P0031,Microfiber Bath Towel Set,Home & Kitchen,Chennai-WH7,381,75,In Stock,2026-05-15,2026-06-03
+INV01168,P0032,LED Table Lamp,Home & Kitchen,Bengaluru-WH3,484,30,In Stock,2026-05-28,2026-06-27
+INV01169,P0033,Storage Containers Set,Home & Kitchen,Delhi-WH4,196,20,In Stock,2026-02-02,2026-03-18
+INV01170,P0034,Pressure Cooker 5L,Home & Kitchen,Hyderabad-WH5,44,30,In Stock,2026-06-16,2026-07-22
+INV01171,P0035,Curtain Set 2pc,Home & Kitchen,Lucknow-WH1,212,75,In Stock,2026-01-31,2026-03-14
+INV01172,P0036,Knife Set 6pc,Home & Kitchen,Kolkata-WH6,343,30,In Stock,2026-04-18,2026-04-27
+INV01173,P0037,Door Mat Set,Home & Kitchen,Pune-WH8,273,20,In Stock,2026-04-26,2026-05-11
+INV01174,P0038,Wall Clock,Home & Kitchen,Lucknow-WH1,342,30,In Stock,2026-01-11,2026-02-01
+INV01175,P0039,Atomic Habits,Books,Delhi-WH4,281,100,In Stock,2026-01-29,2026-02-09
+INV01176,P0040,The Alchemist,Books,Bengaluru-WH3,5,100,Low Stock,2026-06-11,2026-07-15
+INV01177,P0041,Rich Dad Poor Dad,Books,Chennai-WH7,436,75,In Stock,2026-04-23,2026-05-14
+INV01178,P0042,Sapiens,Books,Pune-WH8,83,20,In Stock,2026-02-24,2026-03-31
+INV01179,P0043,Ikigai,Books,Delhi-WH4,151,50,In Stock,2026-05-12,2026-06-02
+INV01180,P0044,Think and Grow Rich,Books,Chennai-WH7,185,75,In Stock,2026-05-07,2026-05-14
+INV01181,P0045,Wings of Fire,Books,Pune-WH8,327,20,In Stock,2026-06-01,2026-06-08
+INV01182,P0046,The Power of Habit,Books,Kolkata-WH6,207,50,In Stock,2026-05-09,2026-06-03
+INV01183,P0047,Deep Work,Books,Delhi-WH4,301,75,In Stock,2026-05-09,2026-06-15
+INV01184,P0048,Zero to One,Books,Lucknow-WH1,162,50,In Stock,2026-04-14,2026-05-19
+INV01185,P0049,The Lean Startup,Books,Delhi-WH4,307,30,In Stock,2026-01-23,2026-02-24
+INV01186,P0050,Educated: A Memoir,Books,Hyderabad-WH5,371,100,In Stock,2026-01-05,2026-02-18
+INV01187,P0051,Python Crash Course,Books,Kolkata-WH6,138,75,In Stock,2026-05-24,2026-07-04
+INV01188,P0052,Clean Code,Books,Pune-WH8,382,30,In Stock,2026-07-06,2026-07-16
+INV01189,P0053,NCERT Mathematics Class 10,Books,Kolkata-WH6,264,100,In Stock,2026-04-23,2026-06-03
+INV01190,P0054,Men's Cotton T-Shirt,Clothing,Mumbai-WH2,29,30,Low Stock,2026-03-29,2026-04-18
+INV01191,P0055,Women's Kurta Set,Clothing,Mumbai-WH2,69,100,Low Stock,2026-07-28,2026-08-15
+INV01192,P0056,Men's Slim Fit Jeans,Clothing,Chennai-WH7,429,75,In Stock,2026-02-05,2026-03-04
+INV01193,P0057,Women's Yoga Leggings,Clothing,Hyderabad-WH5,253,100,In Stock,2026-01-16,2026-01-25
+INV01194,P0058,Men's Formal Shirt,Clothing,Kolkata-WH6,264,20,In Stock,2026-03-23,2026-03-30
+INV01195,P0059,Women's Casual Dress,Clothing,Mumbai-WH2,399,50,In Stock,2026-04-12,2026-04-26
+INV01196,P0060,Men's Hoodie,Clothing,Kolkata-WH6,311,75,In Stock,2026-07-19,2026-07-26
+INV01197,P0061,Women's Denim Jacket,Clothing,Lucknow-WH1,13,20,Low Stock,2026-06-01,2026-06-11
+INV01198,P0062,Men's Track Pants,Clothing,Lucknow-WH1,230,30,In Stock,2026-05-16,2026-06-24
+INV01199,P0063,Women's Saree,Clothing,Kolkata-WH6,131,75,In Stock,2026-04-26,2026-05-17
+INV01200,P0064,Kids' T-Shirt Pack of 3,Clothing,Hyderabad-WH5,372,75,In Stock,2026-03-17,2026-04-08
+INV01201,P0065,Men's Formal Trousers,Clothing,Chennai-WH7,385,100,In Stock,2026-03-04,2026-04-16
+INV01202,P0066,Women's Sports Bra,Clothing,Lucknow-WH1,283,100,In Stock,2026-03-15,2026-03-28
+INV01203,P0067,Men's Winter Jacket,Clothing,Delhi-WH4,54,100,Low Stock,2026-05-19,2026-06-15
+INV01204,P0068,Yoga Mat 6mm,Sports & Fitness,Chennai-WH7,254,20,In Stock,2026-05-18,2026-06-08
+INV01205,P0069,Adjustable Dumbbells Set,Sports & Fitness,Bengaluru-WH3,55,30,In Stock,2026-01-07,2026-02-05
+INV01206,P0070,Resistance Bands Set,Sports & Fitness,Hyderabad-WH5,64,100,Low Stock,2026-06-16,2026-07-09
+INV01207,P0071,Skipping Rope,Sports & Fitness,Bengaluru-WH3,183,20,In Stock,2026-01-30,2026-02-11
+INV01208,P0072,Cricket Bat Kashmir Willow,Sports & Fitness,Lucknow-WH1,100,50,In Stock,2026-06-06,2026-07-02
+INV01209,P0073,Badminton Racket Set,Sports & Fitness,Lucknow-WH1,295,50,In Stock,2026-02-15,2026-03-30
+INV01210,P0074,Football Size 5,Sports & Fitness,Hyderabad-WH5,32,30,In Stock,2026-03-25,2026-05-07
+INV01211,P0075,Treadmill Foldable,Sports & Fitness,Pune-WH8,318,100,In Stock,2026-07-12,2026-08-25
+INV01212,P0076,Gym Gloves,Sports & Fitness,Lucknow-WH1,373,30,In Stock,2026-07-17,2026-08-01
+INV01213,P0077,Protein Shaker Bottle,Sports & Fitness,Delhi-WH4,285,100,In Stock,2026-07-04,2026-08-08
+INV01214,P0078,Yoga Block Set,Sports & Fitness,Chennai-WH7,239,75,In Stock,2026-04-24,2026-05-03
+INV01215,P0079,Cycling Helmet,Sports & Fitness,Chennai-WH7,425,30,In Stock,2026-07-09,2026-08-18
+INV01216,P0080,Fitness Tracker Band,Sports & Fitness,Kolkata-WH6,458,20,In Stock,2026-02-24,2026-03-22
+INV01217,P0081,Camping Tent 4-Person,Sports & Fitness,Lucknow-WH1,331,30,In Stock,2026-05-28,2026-07-04
+INV01218,P0082,Vitamin C Face Serum,Beauty & Personal Care,Delhi-WH4,273,75,In Stock,2026-03-18,2026-04-12
+INV01219,P0083,Sunscreen SPF 50,Beauty & Personal Care,Delhi-WH4,10,100,Low Stock,2026-01-29,2026-03-09
+INV01220,P0084,Hair Dryer 1800W,Beauty & Personal Care,Delhi-WH4,208,30,In Stock,2026-02-14,2026-03-29
+INV01221,P0085,Electric Trimmer,Beauty & Personal Care,Delhi-WH4,324,100,In Stock,2026-06-28,2026-08-02
+INV01222,P0086,Face Wash Charcoal,Beauty & Personal Care,Lucknow-WH1,92,75,In Stock,2026-07-15,2026-08-15
+INV01223,P0087,Lipstick Matte Finish,Beauty & Personal Care,Delhi-WH4,261,30,In Stock,2026-01-05,2026-02-11
+INV01224,P0088,Moisturizing Body Lotion,Beauty & Personal Care,Mumbai-WH2,178,50,In Stock,2026-05-27,2026-06-08
+INV01225,P0089,Hair Straightener,Beauty & Personal Care,Kolkata-WH6,60,30,In Stock,2026-03-02,2026-03-15
+INV01226,P0090,Perfume Eau de Parfum,Beauty & Personal Care,Mumbai-WH2,416,75,In Stock,2026-05-14,2026-06-16
+INV01227,P0091,Anti-Dandruff Shampoo,Beauty & Personal Care,Lucknow-WH1,174,75,In Stock,2026-04-28,2026-05-30
+INV01228,P0092,Beard Oil,Beauty & Personal Care,Pune-WH8,252,20,In Stock,2026-06-04,2026-06-19
+INV01229,P0093,Makeup Brush Set,Beauty & Personal Care,Bengaluru-WH3,390,20,In Stock,2026-03-03,2026-03-13
+INV01230,P0094,Nail Polish Set,Beauty & Personal Care,Bengaluru-WH3,271,75,In Stock,2026-03-26,2026-04-30
+INV01231,P0095,Face Mask Sheet Pack,Beauty & Personal Care,Hyderabad-WH5,17,50,Low Stock,2026-05-12,2026-05-30
+INV01232,P0096,Building Blocks Set 500pc,Toys & Games,Delhi-WH4,347,20,In Stock,2026-02-26,2026-03-31
+INV01233,P0097,Remote Control Car,Toys & Games,Lucknow-WH1,193,75,In Stock,2026-05-09,2026-06-18
+INV01234,P0098,Board Game Monopoly,Toys & Games,Pune-WH8,56,100,Low Stock,2026-06-17,2026-07-04
+INV01235,P0099,Puzzle 1000 Pieces,Toys & Games,Hyderabad-WH5,388,100,In Stock,2026-05-04,2026-05-22
+INV01236,P0100,Soft Toy Teddy Bear,Toys & Games,Chennai-WH7,165,50,In Stock,2026-07-15,2026-08-20
+INV01237,P0101,Action Figure Set,Toys & Games,Mumbai-WH2,96,75,In Stock,2026-03-17,2026-04-29
+INV01238,P0102,Rubik's Cube,Toys & Games,Chennai-WH7,244,50,In Stock,2026-07-01,2026-07-31
+INV01239,P0103,Kids' Tricycle,Toys & Games,Mumbai-WH2,355,50,In Stock,2026-03-25,2026-04-15
+INV01240,P0104,Educational Learning Tablet,Toys & Games,Pune-WH8,182,30,In Stock,2026-04-04,2026-05-09
+INV01241,P0105,Card Game UNO,Toys & Games,Hyderabad-WH5,497,50,In Stock,2026-06-26,2026-08-05
+INV01242,P0106,Drone for Kids,Toys & Games,Bengaluru-WH3,438,50,In Stock,2026-02-08,2026-03-13
+INV01243,P0107,Art and Craft Kit,Toys & Games,Lucknow-WH1,362,20,In Stock,2026-05-17,2026-06-16
+INV01244,P0108,Basmati Rice 5kg,Grocery,Mumbai-WH2,390,20,In Stock,2026-02-01,2026-02-28
+INV01245,P0109,Cooking Oil 1L,Grocery,Chennai-WH7,243,30,In Stock,2026-07-24,2026-08-14
+INV01246,P0110,Whole Wheat Atta 5kg,Grocery,Kolkata-WH6,38,50,Low Stock,2026-05-01,2026-06-04
+INV01247,P0111,Toor Dal 1kg,Grocery,Hyderabad-WH5,376,75,In Stock,2026-05-10,2026-05-19
+INV01248,P0112,Green Tea Bags 100pc,Grocery,Kolkata-WH6,30,75,Low Stock,2026-07-15,2026-08-25
+INV01249,P0113,Instant Coffee 200g,Grocery,Lucknow-WH1,496,100,In Stock,2026-05-23,2026-06-11
+INV01250,P0114,Almonds 500g,Grocery,Delhi-WH4,34,100,Low Stock,2026-03-02,2026-03-25
+INV01251,P0115,Honey 500g,Grocery,Chennai-WH7,165,20,In Stock,2026-02-18,2026-03-28
+INV01252,P0116,Masala Tea 250g,Grocery,Kolkata-WH6,260,75,In Stock,2026-01-17,2026-02-08
+INV01253,P0117,Peanut Butter 1kg,Grocery,Hyderabad-WH5,382,50,In Stock,2026-04-10,2026-04-29
+INV01254,P0118,Olive Oil 500ml,Grocery,Delhi-WH4,437,30,In Stock,2026-07-22,2026-09-01
+INV01255,P0119,Breakfast Cereal 500g,Grocery,Bengaluru-WH3,125,50,In Stock,2026-06-12,2026-07-12
+INV01256,P0120,Car Vacuum Cleaner,Automotive,Bengaluru-WH3,142,50,In Stock,2026-04-29,2026-05-09
+INV01257,P0121,Car Phone Holder,Automotive,Kolkata-WH6,39,50,Low Stock,2026-03-31,2026-05-07
+INV01258,P0122,Engine Oil 1L,Automotive,Bengaluru-WH3,206,30,In Stock,2026-05-21,2026-07-01
+INV01259,P0123,Car Seat Cover Set,Automotive,Lucknow-WH1,421,30,In Stock,2026-07-28,2026-08-14
+INV01260,P0124,Tyre Inflator Portable,Automotive,Hyderabad-WH5,346,30,In Stock,2026-05-02,2026-05-14
+INV01261,P0125,Car Dashboard Camera,Automotive,Chennai-WH7,56,100,Low Stock,2026-07-14,2026-08-14
+INV01262,P0126,Bike Helmet,Automotive,Bengaluru-WH3,366,100,In Stock,2026-06-14,2026-07-15
+INV01263,P0127,Car Air Freshener,Automotive,Pune-WH8,490,50,In Stock,2026-05-07,2026-06-09
+INV01264,P0128,Car Floor Mats,Automotive,Bengaluru-WH3,487,30,In Stock,2026-06-14,2026-07-21
+INV01265,P0129,Jumper Cables Heavy Duty,Automotive,Lucknow-WH1,107,100,In Stock,2026-04-02,2026-04-26
+INV01266,P0130,Bike Cover Waterproof,Automotive,Pune-WH8,286,75,In Stock,2026-07-15,2026-08-02
+INV01267,P0131,Digital Blood Pressure Monitor,Health & Wellness,Chennai-WH7,269,20,In Stock,2026-05-30,2026-06-18
+INV01268,P0132,Multivitamin Tablets 60ct,Health & Wellness,Mumbai-WH2,407,100,In Stock,2026-02-12,2026-03-02
+INV01269,P0133,Whey Protein 1kg,Health & Wellness,Hyderabad-WH5,46,30,In Stock,2026-07-02,2026-07-23
+INV01270,P0134,Digital Thermometer,Health & Wellness,Bengaluru-WH3,261,20,In Stock,2026-07-18,2026-08-19
+INV01271,P0135,Pulse Oximeter,Health & Wellness,Bengaluru-WH3,178,30,In Stock,2026-06-28,2026-08-11
+INV01272,P0136,Omega-3 Fish Oil Capsules,Health & Wellness,Hyderabad-WH5,444,20,In Stock,2026-05-12,2026-06-11
+INV01273,P0137,First Aid Kit,Health & Wellness,Hyderabad-WH5,174,50,In Stock,2026-03-16,2026-03-27
+INV01274,P0138,Weighing Scale Digital,Health & Wellness,Bengaluru-WH3,162,100,In Stock,2026-05-19,2026-06-10
+INV01275,P0139,Hand Sanitizer 500ml,Health & Wellness,Mumbai-WH2,133,20,In Stock,2026-01-17,2026-02-07
+INV01276,P0140,N95 Face Masks Pack of 20,Health & Wellness,Kolkata-WH6,205,30,In Stock,2026-01-11,2026-01-30
+INV01277,P0141,Knee Support Brace,Health & Wellness,Bengaluru-WH3,258,30,In Stock,2026-04-24,2026-05-31
+INV01278,P0142,Immunity Booster Tablets,Health & Wellness,Delhi-WH4,167,50,In Stock,2026-06-09,2026-06-16
+INV01279,P0001,Echo Dot (5th Gen),Electronics,Hyderabad-WH5,228,100,In Stock,2026-07-16,2026-08-26
+INV01280,P0002,Fire TV Stick 4K Max,Electronics,Chennai-WH7,184,75,In Stock,2026-01-29,2026-03-04
+INV01281,P0003,Wireless Bluetooth Earbuds,Electronics,Chennai-WH7,334,30,In Stock,2026-01-27,2026-02-15
+INV01282,P0004,Noise Cancelling Headphones,Electronics,Bengaluru-WH3,399,50,In Stock,2026-01-19,2026-02-28
+INV01283,P0005,27-inch Full HD Monitor,Electronics,Chennai-WH7,88,100,Low Stock,2026-04-18,2026-05-29
+INV01284,P0006,Mechanical Gaming Keyboard,Electronics,Kolkata-WH6,197,50,In Stock,2026-06-13,2026-07-03
+INV01285,P0007,Wireless Mouse,Electronics,Hyderabad-WH5,224,75,In Stock,2026-01-16,2026-02-25
+INV01286,P0008,Portable Power Bank 20000mAh,Electronics,Bengaluru-WH3,107,20,In Stock,2026-05-31,2026-06-17
+INV01287,P0009,Smartwatch Series 5,Electronics,Kolkata-WH6,278,75,In Stock,2026-02-18,2026-03-30
+INV01288,P0010,Bluetooth Speaker,Electronics,Hyderabad-WH5,202,75,In Stock,2026-06-23,2026-07-13
+INV01289,P0011,65W Fast Charger,Electronics,Chennai-WH7,107,20,In Stock,2026-04-15,2026-05-04
+INV01290,P0012,USB-C Hub Adapter,Electronics,Delhi-WH4,8,100,Low Stock,2026-03-20,2026-04-20
+INV01291,P0013,Laptop Cooling Pad,Electronics,Lucknow-WH1,52,75,Low Stock,2026-02-13,2026-03-17
+INV01292,P0014,Webcam 1080p,Electronics,Bengaluru-WH3,263,20,In Stock,2026-03-05,2026-03-25
+INV01293,P0015,Smart LED Bulb,Electronics,Chennai-WH7,159,100,In Stock,2026-01-16,2026-02-24
+INV01294,P0016,Wireless Charging Pad,Electronics,Hyderabad-WH5,400,75,In Stock,2026-03-17,2026-04-29
+INV01295,P0017,Action Camera 4K,Electronics,Mumbai-WH2,323,20,In Stock,2026-04-24,2026-05-16
+INV01296,P0018,Gaming Mouse Pad XL,Electronics,Hyderabad-WH5,436,30,In Stock,2026-06-27,2026-07-06
+INV01297,P0019,Portable SSD 1TB,Electronics,Delhi-WH4,482,20,In Stock,2026-01-19,2026-02-01
+INV01298,P0020,HDMI Cable 2m,Electronics,Chennai-WH7,210,30,In Stock,2026-07-19,2026-08-19
+INV01299,P0021,Non-Stick Cookware Set,Home & Kitchen,Chennai-WH7,91,30,In Stock,2026-05-18,2026-06-11
+INV01300,P0022,Electric Kettle 1.5L,Home & Kitchen,Kolkata-WH6,428,50,In Stock,2026-03-23,2026-04-03
+INV01301,P0023,Cotton Bedsheet Set,Home & Kitchen,Hyderabad-WH5,384,20,In Stock,2026-05-20,2026-06-17
+INV01302,P0024,Stainless Steel Water Bottle,Home & Kitchen,Pune-WH8,315,75,In Stock,2026-02-11,2026-02-28
+INV01303,P0025,Air Fryer 4L,Home & Kitchen,Kolkata-WH6,38,20,In Stock,2026-06-15,2026-06-22
+INV01304,P0026,Vacuum Flask 1L,Home & Kitchen,Hyderabad-WH5,269,75,In Stock,2026-01-24,2026-02-02
+INV01305,P0027,Ceramic Dinner Set 24pc,Home & Kitchen,Chennai-WH7,374,75,In Stock,2026-07-14,2026-07-23
+INV01306,P0028,Memory Foam Pillow,Home & Kitchen,Lucknow-WH1,93,75,In Stock,2026-01-05,2026-01-30
+INV01307,P0029,Mixer Grinder 750W,Home & Kitchen,Chennai-WH7,302,20,In Stock,2026-06-16,2026-06-29
+INV01308,P0030,Induction Cooktop,Home & Kitchen,Pune-WH8,134,100,In Stock,2026-06-21,2026-07-19
+INV01309,P0031,Microfiber Bath Towel Set,Home & Kitchen,Delhi-WH4,261,100,In Stock,2026-01-31,2026-03-03
+INV01310,P0032,LED Table Lamp,Home & Kitchen,Bengaluru-WH3,461,50,In Stock,2026-03-16,2026-03-27
+INV01311,P0033,Storage Containers Set,Home & Kitchen,Lucknow-WH1,213,75,In Stock,2026-06-13,2026-07-21
+INV01312,P0034,Pressure Cooker 5L,Home & Kitchen,Hyderabad-WH5,163,75,In Stock,2026-03-01,2026-03-17
+INV01313,P0035,Curtain Set 2pc,Home & Kitchen,Mumbai-WH2,220,50,In Stock,2026-01-18,2026-02-05
+INV01314,P0036,Knife Set 6pc,Home & Kitchen,Hyderabad-WH5,78,30,In Stock,2026-07-21,2026-08-30
+INV01315,P0037,Door Mat Set,Home & Kitchen,Delhi-WH4,177,50,In Stock,2026-07-13,2026-08-05
+INV01316,P0038,Wall Clock,Home & Kitchen,Lucknow-WH1,235,20,In Stock,2026-07-27,2026-08-07
+INV01317,P0039,Atomic Habits,Books,Lucknow-WH1,351,75,In Stock,2026-07-16,2026-08-02
+INV01318,P0040,The Alchemist,Books,Kolkata-WH6,12,30,Low Stock,2026-03-07,2026-03-15
+INV01319,P0041,Rich Dad Poor Dad,Books,Kolkata-WH6,327,20,In Stock,2026-04-22,2026-05-26
+INV01320,P0042,Sapiens,Books,Pune-WH8,48,50,Low Stock,2026-05-22,2026-06-19
+INV01321,P0043,Ikigai,Books,Delhi-WH4,476,30,In Stock,2026-06-21,2026-07-10
+INV01322,P0044,Think and Grow Rich,Books,Mumbai-WH2,255,20,In Stock,2026-03-10,2026-04-15
+INV01323,P0045,Wings of Fire,Books,Kolkata-WH6,182,50,In Stock,2026-07-11,2026-07-22
+INV01324,P0046,The Power of Habit,Books,Bengaluru-WH3,288,100,In Stock,2026-06-30,2026-07-17
+INV01325,P0047,Deep Work,Books,Hyderabad-WH5,385,100,In Stock,2026-02-18,2026-03-07
+INV01326,P0048,Zero to One,Books,Lucknow-WH1,420,30,In Stock,2026-05-13,2026-06-24
+INV01327,P0049,The Lean Startup,Books,Mumbai-WH2,182,30,In Stock,2026-01-16,2026-02-24
+INV01328,P0050,Educated: A Memoir,Books,Kolkata-WH6,71,20,In Stock,2026-04-26,2026-05-28
+INV01329,P0051,Python Crash Course,Books,Lucknow-WH1,61,30,In Stock,2026-04-20,2026-06-04
+INV01330,P0052,Clean Code,Books,Chennai-WH7,85,50,In Stock,2026-01-15,2026-02-11
+INV01331,P0053,NCERT Mathematics Class 10,Books,Lucknow-WH1,244,30,In Stock,2026-07-05,2026-07-20
+INV01332,P0054,Men's Cotton T-Shirt,Clothing,Hyderabad-WH5,383,100,In Stock,2026-01-20,2026-02-10
+INV01333,P0055,Women's Kurta Set,Clothing,Hyderabad-WH5,122,20,In Stock,2026-03-08,2026-03-25
+INV01334,P0056,Men's Slim Fit Jeans,Clothing,Kolkata-WH6,23,30,Low Stock,2026-05-08,2026-05-31
+INV01335,P0057,Women's Yoga Leggings,Clothing,Chennai-WH7,416,30,In Stock,2026-07-24,2026-08-15
+INV01336,P0058,Men's Formal Shirt,Clothing,Delhi-WH4,258,50,In Stock,2026-03-20,2026-03-30
+INV01337,P0059,Women's Casual Dress,Clothing,Delhi-WH4,246,75,In Stock,2026-04-04,2026-04-27
+INV01338,P0060,Men's Hoodie,Clothing,Delhi-WH4,305,100,In Stock,2026-06-04,2026-06-28
+INV01339,P0061,Women's Denim Jacket,Clothing,Bengaluru-WH3,431,100,In Stock,2026-07-16,2026-08-14
+INV01340,P0062,Men's Track Pants,Clothing,Lucknow-WH1,97,30,In Stock,2026-01-10,2026-02-19
+INV01341,P0063,Women's Saree,Clothing,Chennai-WH7,327,50,In Stock,2026-01-28,2026-02-22
+INV01342,P0064,Kids' T-Shirt Pack of 3,Clothing,Chennai-WH7,335,30,In Stock,2026-02-05,2026-03-21
+INV01343,P0065,Men's Formal Trousers,Clothing,Lucknow-WH1,263,50,In Stock,2026-07-30,2026-08-07
+INV01344,P0066,Women's Sports Bra,Clothing,Kolkata-WH6,498,20,In Stock,2026-07-16,2026-08-09
+INV01345,P0067,Men's Winter Jacket,Clothing,Pune-WH8,338,20,In Stock,2026-03-30,2026-05-13
+INV01346,P0068,Yoga Mat 6mm,Sports & Fitness,Lucknow-WH1,428,50,In Stock,2026-02-03,2026-03-17
+INV01347,P0069,Adjustable Dumbbells Set,Sports & Fitness,Bengaluru-WH3,466,30,In Stock,2026-05-03,2026-06-10
+INV01348,P0070,Resistance Bands Set,Sports & Fitness,Bengaluru-WH3,53,20,In Stock,2026-06-10,2026-06-20
+INV01349,P0071,Skipping Rope,Sports & Fitness,Pune-WH8,129,50,In Stock,2026-03-10,2026-04-16
+INV01350,P0072,Cricket Bat Kashmir Willow,Sports & Fitness,Delhi-WH4,290,20,In Stock,2026-06-30,2026-07-11
+INV01351,P0073,Badminton Racket Set,Sports & Fitness,Pune-WH8,63,75,Low Stock,2026-03-09,2026-03-16
+INV01352,P0074,Football Size 5,Sports & Fitness,Lucknow-WH1,102,50,In Stock,2026-04-05,2026-05-07
+INV01353,P0075,Treadmill Foldable,Sports & Fitness,Hyderabad-WH5,468,100,In Stock,2026-04-15,2026-05-13
+INV01354,P0076,Gym Gloves,Sports & Fitness,Pune-WH8,386,30,In Stock,2026-05-06,2026-05-31
+INV01355,P0077,Protein Shaker Bottle,Sports & Fitness,Hyderabad-WH5,306,75,In Stock,2026-04-17,2026-05-18
+INV01356,P0078,Yoga Block Set,Sports & Fitness,Lucknow-WH1,226,30,In Stock,2026-03-01,2026-04-02
+INV01357,P0079,Cycling Helmet,Sports & Fitness,Chennai-WH7,373,20,In Stock,2026-07-19,2026-08-13
+INV01358,P0080,Fitness Tracker Band,Sports & Fitness,Pune-WH8,134,20,In Stock,2026-02-10,2026-02-17
+INV01359,P0081,Camping Tent 4-Person,Sports & Fitness,Mumbai-WH2,278,20,In Stock,2026-02-22,2026-03-28
+INV01360,P0082,Vitamin C Face Serum,Beauty & Personal Care,Delhi-WH4,256,30,In Stock,2026-04-05,2026-04-20
+INV01361,P0083,Sunscreen SPF 50,Beauty & Personal Care,Hyderabad-WH5,2,50,Low Stock,2026-02-28,2026-04-13
+INV01362,P0084,Hair Dryer 1800W,Beauty & Personal Care,Delhi-WH4,396,50,In Stock,2026-02-02,2026-03-06
+INV01363,P0085,Electric Trimmer,Beauty & Personal Care,Lucknow-WH1,70,75,Low Stock,2026-06-08,2026-07-06
+INV01364,P0086,Face Wash Charcoal,Beauty & Personal Care,Pune-WH8,498,75,In Stock,2026-04-09,2026-04-24
+INV01365,P0087,Lipstick Matte Finish,Beauty & Personal Care,Chennai-WH7,214,100,In Stock,2026-03-19,2026-04-30
+INV01366,P0088,Moisturizing Body Lotion,Beauty & Personal Care,Lucknow-WH1,111,20,In Stock,2026-04-23,2026-05-12
+INV01367,P0089,Hair Straightener,Beauty & Personal Care,Chennai-WH7,240,100,In Stock,2026-01-21,2026-02-26
+INV01368,P0090,Perfume Eau de Parfum,Beauty & Personal Care,Kolkata-WH6,76,50,In Stock,2026-06-18,2026-07-30
+INV01369,P0091,Anti-Dandruff Shampoo,Beauty & Personal Care,Mumbai-WH2,127,50,In Stock,2026-03-07,2026-04-14
+INV01370,P0092,Beard Oil,Beauty & Personal Care,Chennai-WH7,453,50,In Stock,2026-02-13,2026-03-24
+INV01371,P0093,Makeup Brush Set,Beauty & Personal Care,Delhi-WH4,387,100,In Stock,2026-03-01,2026-03-08
+INV01372,P0094,Nail Polish Set,Beauty & Personal Care,Delhi-WH4,489,100,In Stock,2026-07-18,2026-08-16
+INV01373,P0095,Face Mask Sheet Pack,Beauty & Personal Care,Delhi-WH4,306,50,In Stock,2026-02-07,2026-03-11
+INV01374,P0096,Building Blocks Set 500pc,Toys & Games,Lucknow-WH1,267,100,In Stock,2026-04-02,2026-04-21
+INV01375,P0097,Remote Control Car,Toys & Games,Bengaluru-WH3,307,100,In Stock,2026-05-03,2026-05-25
+INV01376,P0098,Board Game Monopoly,Toys & Games,Hyderabad-WH5,360,20,In Stock,2026-01-27,2026-02-08
+INV01377,P0099,Puzzle 1000 Pieces,Toys & Games,Hyderabad-WH5,317,100,In Stock,2026-05-09,2026-06-04
+INV01378,P0100,Soft Toy Teddy Bear,Toys & Games,Pune-WH8,500,50,In Stock,2026-03-14,2026-04-21
+INV01379,P0101,Action Figure Set,Toys & Games,Delhi-WH4,344,75,In Stock,2026-05-02,2026-05-11
+INV01380,P0102,Rubik's Cube,Toys & Games,Hyderabad-WH5,389,100,In Stock,2026-06-10,2026-06-19
+INV01381,P0103,Kids' Tricycle,Toys & Games,Chennai-WH7,234,100,In Stock,2026-01-21,2026-03-07
+INV01382,P0104,Educational Learning Tablet,Toys & Games,Hyderabad-WH5,186,75,In Stock,2026-03-31,2026-05-13
+INV01383,P0105,Card Game UNO,Toys & Games,Pune-WH8,484,75,In Stock,2026-03-04,2026-04-04
+INV01384,P0106,Drone for Kids,Toys & Games,Mumbai-WH2,399,20,In Stock,2026-06-22,2026-07-11
+INV01385,P0107,Art and Craft Kit,Toys & Games,Hyderabad-WH5,10,50,Low Stock,2026-05-04,2026-05-24
+INV01386,P0108,Basmati Rice 5kg,Grocery,Chennai-WH7,277,100,In Stock,2026-01-28,2026-02-07
+INV01387,P0109,Cooking Oil 1L,Grocery,Lucknow-WH1,150,20,In Stock,2026-07-03,2026-08-10
+INV01388,P0110,Whole Wheat Atta 5kg,Grocery,Kolkata-WH6,219,100,In Stock,2026-06-16,2026-07-10
+INV01389,P0111,Toor Dal 1kg,Grocery,Delhi-WH4,16,75,Low Stock,2026-07-05,2026-07-22
+INV01390,P0112,Green Tea Bags 100pc,Grocery,Mumbai-WH2,459,100,In Stock,2026-06-22,2026-07-31
+INV01391,P0113,Instant Coffee 200g,Grocery,Pune-WH8,338,75,In Stock,2026-07-28,2026-08-08
+INV01392,P0114,Almonds 500g,Grocery,Chennai-WH7,487,100,In Stock,2026-06-03,2026-06-16
+INV01393,P0115,Honey 500g,Grocery,Chennai-WH7,163,100,In Stock,2026-05-02,2026-05-20
+INV01394,P0116,Masala Tea 250g,Grocery,Delhi-WH4,210,30,In Stock,2026-03-23,2026-04-03
+INV01395,P0117,Peanut Butter 1kg,Grocery,Mumbai-WH2,16,50,Low Stock,2026-05-21,2026-06-18
+INV01396,P0118,Olive Oil 500ml,Grocery,Pune-WH8,284,75,In Stock,2026-04-29,2026-05-13
+INV01397,P0119,Breakfast Cereal 500g,Grocery,Bengaluru-WH3,197,50,In Stock,2026-07-30,2026-09-05
+INV01398,P0120,Car Vacuum Cleaner,Automotive,Bengaluru-WH3,281,20,In Stock,2026-05-25,2026-06-10
+INV01399,P0121,Car Phone Holder,Automotive,Mumbai-WH2,85,75,In Stock,2026-07-17,2026-08-28
+INV01400,P0122,Engine Oil 1L,Automotive,Kolkata-WH6,466,30,In Stock,2026-03-11,2026-04-23
+INV01401,P0123,Car Seat Cover Set,Automotive,Mumbai-WH2,319,75,In Stock,2026-01-10,2026-02-19
+INV01402,P0124,Tyre Inflator Portable,Automotive,Hyderabad-WH5,51,50,In Stock,2026-06-26,2026-08-07
+INV01403,P0125,Car Dashboard Camera,Automotive,Kolkata-WH6,448,50,In Stock,2026-02-22,2026-03-30
+INV01404,P0126,Bike Helmet,Automotive,Delhi-WH4,31,50,Low Stock,2026-02-27,2026-04-04
+INV01405,P0127,Car Air Freshener,Automotive,Chennai-WH7,104,20,In Stock,2026-05-19,2026-06-15
+INV01406,P0128,Car Floor Mats,Automotive,Kolkata-WH6,289,75,In Stock,2026-05-10,2026-05-18
+INV01407,P0129,Jumper Cables Heavy Duty,Automotive,Pune-WH8,420,20,In Stock,2026-04-25,2026-05-18
+INV01408,P0130,Bike Cover Waterproof,Automotive,Hyderabad-WH5,280,20,In Stock,2026-03-14,2026-04-09
+INV01409,P0131,Digital Blood Pressure Monitor,Health & Wellness,Lucknow-WH1,2,20,Low Stock,2026-07-14,2026-08-07
+INV01410,P0132,Multivitamin Tablets 60ct,Health & Wellness,Lucknow-WH1,401,75,In Stock,2026-04-08,2026-05-11
+INV01411,P0133,Whey Protein 1kg,Health & Wellness,Lucknow-WH1,76,30,In Stock,2026-07-21,2026-08-04
+INV01412,P0134,Digital Thermometer,Health & Wellness,Lucknow-WH1,372,75,In Stock,2026-03-24,2026-04-02
+INV01413,P0135,Pulse Oximeter,Health & Wellness,Pune-WH8,393,100,In Stock,2026-05-08,2026-05-25
+INV01414,P0136,Omega-3 Fish Oil Capsules,Health & Wellness,Chennai-WH7,268,30,In Stock,2026-02-18,2026-04-01
+INV01415,P0137,First Aid Kit,Health & Wellness,Kolkata-WH6,383,50,In Stock,2026-02-12,2026-03-20
+INV01416,P0138,Weighing Scale Digital,Health & Wellness,Delhi-WH4,380,50,In Stock,2026-03-11,2026-04-24
+INV01417,P0139,Hand Sanitizer 500ml,Health & Wellness,Pune-WH8,294,100,In Stock,2026-02-11,2026-03-13
+INV01418,P0140,N95 Face Masks Pack of 20,Health & Wellness,Mumbai-WH2,408,100,In Stock,2026-05-06,2026-05-25
+INV01419,P0141,Knee Support Brace,Health & Wellness,Chennai-WH7,208,50,In Stock,2026-03-15,2026-04-19
+INV01420,P0142,Immunity Booster Tablets,Health & Wellness,Kolkata-WH6,260,75,In Stock,2026-05-27,2026-06-18
+INV01421,P0001,Echo Dot (5th Gen),Electronics,Pune-WH8,465,20,In Stock,2026-01-19,2026-02-15
+INV01422,P0002,Fire TV Stick 4K Max,Electronics,Delhi-WH4,498,100,In Stock,2026-07-13,2026-07-29
+INV01423,P0003,Wireless Bluetooth Earbuds,Electronics,Kolkata-WH6,331,100,In Stock,2026-01-18,2026-02-21
+INV01424,P0004,Noise Cancelling Headphones,Electronics,Pune-WH8,235,20,In Stock,2026-05-26,2026-06-22
+INV01425,P0005,27-inch Full HD Monitor,Electronics,Delhi-WH4,365,75,In Stock,2026-01-04,2026-01-17
+INV01426,P0006,Mechanical Gaming Keyboard,Electronics,Pune-WH8,148,30,In Stock,2026-07-02,2026-07-10
+INV01427,P0007,Wireless Mouse,Electronics,Hyderabad-WH5,31,30,In Stock,2026-04-03,2026-05-04
+INV01428,P0008,Portable Power Bank 20000mAh,Electronics,Lucknow-WH1,23,50,Low Stock,2026-02-03,2026-02-22
+INV01429,P0009,Smartwatch Series 5,Electronics,Mumbai-WH2,209,75,In Stock,2026-05-10,2026-06-15
+INV01430,P0010,Bluetooth Speaker,Electronics,Kolkata-WH6,75,75,In Stock,2026-07-21,2026-07-28
+INV01431,P0011,65W Fast Charger,Electronics,Pune-WH8,56,30,In Stock,2026-04-28,2026-06-10
+INV01432,P0012,USB-C Hub Adapter,Electronics,Pune-WH8,52,75,Low Stock,2026-04-24,2026-05-14
+INV01433,P0013,Laptop Cooling Pad,Electronics,Kolkata-WH6,4,75,Low Stock,2026-07-26,2026-08-20
+INV01434,P0014,Webcam 1080p,Electronics,Bengaluru-WH3,356,75,In Stock,2026-02-13,2026-03-28
+INV01435,P0015,Smart LED Bulb,Electronics,Lucknow-WH1,352,50,In Stock,2026-02-26,2026-04-06
+INV01436,P0016,Wireless Charging Pad,Electronics,Mumbai-WH2,249,75,In Stock,2026-05-02,2026-06-03
+INV01437,P0017,Action Camera 4K,Electronics,Bengaluru-WH3,477,30,In Stock,2026-04-26,2026-05-05
+INV01438,P0018,Gaming Mouse Pad XL,Electronics,Bengaluru-WH3,377,50,In Stock,2026-03-24,2026-04-15
+INV01439,P0019,Portable SSD 1TB,Electronics,Mumbai-WH2,202,30,In Stock,2026-05-31,2026-06-11
+INV01440,P0020,HDMI Cable 2m,Electronics,Kolkata-WH6,261,50,In Stock,2026-04-21,2026-05-15
+INV01441,P0021,Non-Stick Cookware Set,Home & Kitchen,Pune-WH8,64,50,In Stock,2026-04-21,2026-05-01
+INV01442,P0022,Electric Kettle 1.5L,Home & Kitchen,Hyderabad-WH5,196,75,In Stock,2026-05-15,2026-06-01
+INV01443,P0023,Cotton Bedsheet Set,Home & Kitchen,Lucknow-WH1,349,30,In Stock,2026-04-25,2026-05-03
+INV01444,P0024,Stainless Steel Water Bottle,Home & Kitchen,Chennai-WH7,355,20,In Stock,2026-03-26,2026-04-24
+INV01445,P0025,Air Fryer 4L,Home & Kitchen,Lucknow-WH1,339,30,In Stock,2026-04-14,2026-04-25
+INV01446,P0026,Vacuum Flask 1L,Home & Kitchen,Delhi-WH4,131,20,In Stock,2026-07-02,2026-08-08
+INV01447,P0027,Ceramic Dinner Set 24pc,Home & Kitchen,Delhi-WH4,47,30,In Stock,2026-02-12,2026-02-22
+INV01448,P0028,Memory Foam Pillow,Home & Kitchen,Chennai-WH7,196,75,In Stock,2026-04-25,2026-05-27
+INV01449,P0029,Mixer Grinder 750W,Home & Kitchen,Kolkata-WH6,146,20,In Stock,2026-03-28,2026-04-18
+INV01450,P0030,Induction Cooktop,Home & Kitchen,Bengaluru-WH3,142,30,In Stock,2026-06-13,2026-06-27
+INV01451,P0031,Microfiber Bath Towel Set,Home & Kitchen,Chennai-WH7,500,100,In Stock,2026-03-16,2026-04-06
+INV01452,P0032,LED Table Lamp,Home & Kitchen,Kolkata-WH6,114,30,In Stock,2026-05-12,2026-06-15
+INV01453,P0033,Storage Containers Set,Home & Kitchen,Mumbai-WH2,238,100,In Stock,2026-06-23,2026-06-30
+INV01454,P0034,Pressure Cooker 5L,Home & Kitchen,Kolkata-WH6,283,20,In Stock,2026-03-06,2026-04-15
+INV01455,P0035,Curtain Set 2pc,Home & Kitchen,Lucknow-WH1,488,50,In Stock,2026-04-29,2026-05-20
+INV01456,P0036,Knife Set 6pc,Home & Kitchen,Bengaluru-WH3,59,30,In Stock,2026-04-10,2026-05-15
+INV01457,P0037,Door Mat Set,Home & Kitchen,Chennai-WH7,151,50,In Stock,2026-03-30,2026-04-29
+INV01458,P0038,Wall Clock,Home & Kitchen,Bengaluru-WH3,209,20,In Stock,2026-03-25,2026-04-08
+INV01459,P0039,Atomic Habits,Books,Lucknow-WH1,225,20,In Stock,2026-07-11,2026-08-09
+INV01460,P0040,The Alchemist,Books,Kolkata-WH6,254,20,In Stock,2026-04-07,2026-04-24
+INV01461,P0041,Rich Dad Poor Dad,Books,Kolkata-WH6,18,100,Low Stock,2026-04-16,2026-05-27
+INV01462,P0042,Sapiens,Books,Pune-WH8,455,50,In Stock,2026-03-19,2026-03-31
+INV01463,P0043,Ikigai,Books,Bengaluru-WH3,395,30,In Stock,2026-04-01,2026-05-15
+INV01464,P0044,Think and Grow Rich,Books,Chennai-WH7,335,30,In Stock,2026-03-26,2026-05-07
+INV01465,P0045,Wings of Fire,Books,Chennai-WH7,305,30,In Stock,2026-04-16,2026-05-08
+INV01466,P0046,The Power of Habit,Books,Kolkata-WH6,220,20,In Stock,2026-01-12,2026-02-12
+INV01467,P0047,Deep Work,Books,Bengaluru-WH3,171,50,In Stock,2026-01-20,2026-02-19
+INV01468,P0048,Zero to One,Books,Mumbai-WH2,247,100,In Stock,2026-07-16,2026-08-20
+INV01469,P0049,The Lean Startup,Books,Kolkata-WH6,38,100,Low Stock,2026-02-24,2026-04-02
+INV01470,P0050,Educated: A Memoir,Books,Hyderabad-WH5,301,50,In Stock,2026-02-28,2026-03-11
+INV01471,P0051,Python Crash Course,Books,Bengaluru-WH3,232,30,In Stock,2026-03-13,2026-04-05
+INV01472,P0052,Clean Code,Books,Kolkata-WH6,271,20,In Stock,2026-06-24,2026-07-05
+INV01473,P0053,NCERT Mathematics Class 10,Books,Pune-WH8,216,30,In Stock,2026-02-01,2026-02-20
+INV01474,P0054,Men's Cotton T-Shirt,Clothing,Hyderabad-WH5,213,20,In Stock,2026-04-15,2026-05-09
+INV01475,P0055,Women's Kurta Set,Clothing,Chennai-WH7,39,50,Low Stock,2026-02-11,2026-03-17
+INV01476,P0056,Men's Slim Fit Jeans,Clothing,Kolkata-WH6,127,30,In Stock,2026-07-30,2026-08-15
+INV01477,P0057,Women's Yoga Leggings,Clothing,Bengaluru-WH3,433,50,In Stock,2026-07-21,2026-08-25
+INV01478,P0058,Men's Formal Shirt,Clothing,Lucknow-WH1,379,100,In Stock,2026-01-28,2026-02-04
+INV01479,P0059,Women's Casual Dress,Clothing,Mumbai-WH2,138,100,In Stock,2026-06-29,2026-07-12
+INV01480,P0060,Men's Hoodie,Clothing,Bengaluru-WH3,298,75,In Stock,2026-01-22,2026-03-05
+INV01481,P0061,Women's Denim Jacket,Clothing,Hyderabad-WH5,22,100,Low Stock,2026-06-06,2026-06-29
+INV01482,P0062,Men's Track Pants,Clothing,Delhi-WH4,229,50,In Stock,2026-05-25,2026-06-08
+INV01483,P0063,Women's Saree,Clothing,Bengaluru-WH3,457,75,In Stock,2026-05-15,2026-05-29
+INV01484,P0064,Kids' T-Shirt Pack of 3,Clothing,Pune-WH8,386,100,In Stock,2026-03-08,2026-03-15
+INV01485,P0065,Men's Formal Trousers,Clothing,Lucknow-WH1,266,20,In Stock,2026-03-27,2026-05-05
+INV01486,P0066,Women's Sports Bra,Clothing,Lucknow-WH1,168,100,In Stock,2026-01-14,2026-02-24
+INV01487,P0067,Men's Winter Jacket,Clothing,Mumbai-WH2,137,20,In Stock,2026-02-22,2026-03-14
+INV01488,P0068,Yoga Mat 6mm,Sports & Fitness,Hyderabad-WH5,364,20,In Stock,2026-04-01,2026-04-10
+INV01489,P0069,Adjustable Dumbbells Set,Sports & Fitness,Mumbai-WH2,355,20,In Stock,2026-03-31,2026-05-01
+INV01490,P0070,Resistance Bands Set,Sports & Fitness,Delhi-WH4,174,100,In Stock,2026-07-07,2026-08-10
+INV01491,P0071,Skipping Rope,Sports & Fitness,Lucknow-WH1,324,30,In Stock,2026-01-31,2026-02-22
+INV01492,P0072,Cricket Bat Kashmir Willow,Sports & Fitness,Mumbai-WH2,49,75,Low Stock,2026-07-02,2026-08-04
+INV01493,P0073,Badminton Racket Set,Sports & Fitness,Hyderabad-WH5,214,20,In Stock,2026-02-08,2026-02-19
+INV01494,P0074,Football Size 5,Sports & Fitness,Bengaluru-WH3,467,50,In Stock,2026-04-24,2026-05-29
+INV01495,P0075,Treadmill Foldable,Sports & Fitness,Chennai-WH7,397,50,In Stock,2026-02-09,2026-03-20
+INV01496,P0076,Gym Gloves,Sports & Fitness,Mumbai-WH2,76,50,In Stock,2026-05-28,2026-07-07
+INV01497,P0077,Protein Shaker Bottle,Sports & Fitness,Delhi-WH4,203,30,In Stock,2026-01-17,2026-02-22
+INV01498,P0078,Yoga Block Set,Sports & Fitness,Hyderabad-WH5,318,100,In Stock,2026-05-27,2026-06-19
+INV01499,P0079,Cycling Helmet,Sports & Fitness,Kolkata-WH6,306,20,In Stock,2026-02-17,2026-03-20
+INV01500,P0080,Fitness Tracker Band,Sports & Fitness,Lucknow-WH1,441,100,In Stock,2026-02-11,2026-02-18
+INV01501,P0081,Camping Tent 4-Person,Sports & Fitness,Delhi-WH4,114,20,In Stock,2026-07-08,2026-07-31
+INV01502,P0082,Vitamin C Face Serum,Beauty & Personal Care,Chennai-WH7,189,75,In Stock,2026-06-28,2026-07-27
+INV01503,P0083,Sunscreen SPF 50,Beauty & Personal Care,Pune-WH8,366,20,In Stock,2026-07-17,2026-08-19
+INV01504,P0084,Hair Dryer 1800W,Beauty & Personal Care,Chennai-WH7,181,75,In Stock,2026-05-15,2026-05-28
+INV01505,P0085,Electric Trimmer,Beauty & Personal Care,Delhi-WH4,11,50,Low Stock,2026-05-31,2026-06-29
+INV01506,P0086,Face Wash Charcoal,Beauty & Personal Care,Lucknow-WH1,155,30,In Stock,2026-05-12,2026-06-24
+INV01507,P0087,Lipstick Matte Finish,Beauty & Personal Care,Chennai-WH7,148,20,In Stock,2026-04-15,2026-05-09
+INV01508,P0088,Moisturizing Body Lotion,Beauty & Personal Care,Kolkata-WH6,20,100,Low Stock,2026-04-12,2026-04-28
+INV01509,P0089,Hair Straightener,Beauty & Personal Care,Kolkata-WH6,97,30,In Stock,2026-07-19,2026-08-03
+INV01510,P0090,Perfume Eau de Parfum,Beauty & Personal Care,Delhi-WH4,11,75,Low Stock,2026-02-10,2026-03-06
+INV01511,P0091,Anti-Dandruff Shampoo,Beauty & Personal Care,Pune-WH8,197,50,In Stock,2026-01-28,2026-02-15
+INV01512,P0092,Beard Oil,Beauty & Personal Care,Chennai-WH7,50,30,In Stock,2026-06-24,2026-08-06
+INV01513,P0093,Makeup Brush Set,Beauty & Personal Care,Kolkata-WH6,417,50,In Stock,2026-05-09,2026-06-01
+INV01514,P0094,Nail Polish Set,Beauty & Personal Care,Kolkata-WH6,278,75,In Stock,2026-02-03,2026-03-14
+INV01515,P0095,Face Mask Sheet Pack,Beauty & Personal Care,Lucknow-WH1,352,50,In Stock,2026-05-13,2026-06-01
+INV01516,P0096,Building Blocks Set 500pc,Toys & Games,Delhi-WH4,159,20,In Stock,2026-05-16,2026-06-06
+INV01517,P0097,Remote Control Car,Toys & Games,Kolkata-WH6,138,50,In Stock,2026-02-09,2026-03-18
+INV01518,P0098,Board Game Monopoly,Toys & Games,Kolkata-WH6,289,100,In Stock,2026-05-14,2026-05-28
+INV01519,P0099,Puzzle 1000 Pieces,Toys & Games,Bengaluru-WH3,7,75,Low Stock,2026-06-09,2026-07-10
+INV01520,P0100,Soft Toy Teddy Bear,Toys & Games,Kolkata-WH6,195,100,In Stock,2026-02-23,2026-03-13
+INV01521,P0101,Action Figure Set,Toys & Games,Kolkata-WH6,340,100,In Stock,2026-04-20,2026-05-06
+INV01522,P0102,Rubik's Cube,Toys & Games,Pune-WH8,223,30,In Stock,2026-02-08,2026-03-02
+INV01523,P0103,Kids' Tricycle,Toys & Games,Chennai-WH7,275,30,In Stock,2026-01-25,2026-02-12
+INV01524,P0104,Educational Learning Tablet,Toys & Games,Pune-WH8,174,30,In Stock,2026-03-10,2026-03-24
+INV01525,P0105,Card Game UNO,Toys & Games,Delhi-WH4,313,100,In Stock,2026-07-03,2026-08-01
+INV01526,P0106,Drone for Kids,Toys & Games,Kolkata-WH6,325,75,In Stock,2026-05-27,2026-06-05
+INV01527,P0107,Art and Craft Kit,Toys & Games,Bengaluru-WH3,463,30,In Stock,2026-05-15,2026-05-23
+INV01528,P0108,Basmati Rice 5kg,Grocery,Mumbai-WH2,440,75,In Stock,2026-05-11,2026-05-23
+INV01529,P0109,Cooking Oil 1L,Grocery,Lucknow-WH1,215,30,In Stock,2026-05-28,2026-06-22
+INV01530,P0110,Whole Wheat Atta 5kg,Grocery,Kolkata-WH6,444,20,In Stock,2026-02-07,2026-03-10
+INV01531,P0111,Toor Dal 1kg,Grocery,Hyderabad-WH5,136,75,In Stock,2026-03-02,2026-04-01
+INV01532,P0112,Green Tea Bags 100pc,Grocery,Delhi-WH4,142,20,In Stock,2026-06-17,2026-07-12
+INV01533,P0113,Instant Coffee 200g,Grocery,Delhi-WH4,318,20,In Stock,2026-01-11,2026-01-31
+INV01534,P0114,Almonds 500g,Grocery,Bengaluru-WH3,486,30,In Stock,2026-07-11,2026-07-25
+INV01535,P0115,Honey 500g,Grocery,Chennai-WH7,429,75,In Stock,2026-05-03,2026-06-15
+INV01536,P0116,Masala Tea 250g,Grocery,Lucknow-WH1,454,75,In Stock,2026-04-22,2026-05-30
+INV01537,P0117,Peanut Butter 1kg,Grocery,Hyderabad-WH5,240,75,In Stock,2026-06-18,2026-07-03
+INV01538,P0118,Olive Oil 500ml,Grocery,Lucknow-WH1,364,20,In Stock,2026-01-24,2026-02-03
+INV01539,P0119,Breakfast Cereal 500g,Grocery,Hyderabad-WH5,0,100,Out of Stock,2026-03-03,2026-04-11
+INV01540,P0120,Car Vacuum Cleaner,Automotive,Hyderabad-WH5,126,75,In Stock,2026-05-26,2026-06-13
+INV01541,P0121,Car Phone Holder,Automotive,Chennai-WH7,9,20,Low Stock,2026-06-17,2026-07-28
+INV01542,P0122,Engine Oil 1L,Automotive,Pune-WH8,240,75,In Stock,2026-07-24,2026-08-22
+INV01543,P0123,Car Seat Cover Set,Automotive,Delhi-WH4,96,50,In Stock,2026-02-09,2026-02-24
+INV01544,P0124,Tyre Inflator Portable,Automotive,Kolkata-WH6,108,100,In Stock,2026-03-02,2026-03-17
+INV01545,P0125,Car Dashboard Camera,Automotive,Bengaluru-WH3,135,30,In Stock,2026-04-06,2026-05-14
+INV01546,P0126,Bike Helmet,Automotive,Pune-WH8,230,30,In Stock,2026-04-30,2026-06-05
+INV01547,P0127,Car Air Freshener,Automotive,Hyderabad-WH5,185,75,In Stock,2026-06-25,2026-07-23
+INV01548,P0128,Car Floor Mats,Automotive,Lucknow-WH1,84,20,In Stock,2026-06-21,2026-07-31
+INV01549,P0129,Jumper Cables Heavy Duty,Automotive,Kolkata-WH6,95,20,In Stock,2026-01-29,2026-02-23
+INV01550,P0130,Bike Cover Waterproof,Automotive,Hyderabad-WH5,221,20,In Stock,2026-03-03,2026-04-03
+INV01551,P0131,Digital Blood Pressure Monitor,Health & Wellness,Delhi-WH4,271,30,In Stock,2026-06-02,2026-07-04
+INV01552,P0132,Multivitamin Tablets 60ct,Health & Wellness,Pune-WH8,277,100,In Stock,2026-03-21,2026-04-08
+INV01553,P0133,Whey Protein 1kg,Health & Wellness,Lucknow-WH1,388,50,In Stock,2026-05-02,2026-05-30
+INV01554,P0134,Digital Thermometer,Health & Wellness,Delhi-WH4,188,100,In Stock,2026-07-25,2026-09-08
+INV01555,P0135,Pulse Oximeter,Health & Wellness,Hyderabad-WH5,228,75,In Stock,2026-01-18,2026-02-18
+INV01556,P0136,Omega-3 Fish Oil Capsules,Health & Wellness,Delhi-WH4,349,100,In Stock,2026-02-18,2026-03-30
+INV01557,P0137,First Aid Kit,Health & Wellness,Kolkata-WH6,123,30,In Stock,2026-06-18,2026-06-28
+INV01558,P0138,Weighing Scale Digital,Health & Wellness,Bengaluru-WH3,498,50,In Stock,2026-03-24,2026-04-26
+INV01559,P0139,Hand Sanitizer 500ml,Health & Wellness,Mumbai-WH2,436,75,In Stock,2026-07-05,2026-08-11
+INV01560,P0140,N95 Face Masks Pack of 20,Health & Wellness,Hyderabad-WH5,210,75,In Stock,2026-06-18,2026-07-23
+INV01561,P0141,Knee Support Brace,Health & Wellness,Mumbai-WH2,266,100,In Stock,2026-05-16,2026-06-19
+INV01562,P0142,Immunity Booster Tablets,Health & Wellness,Delhi-WH4,367,75,In Stock,2026-07-14,2026-07-26
+INV01563,P0001,Echo Dot (5th Gen),Electronics,Delhi-WH4,445,100,In Stock,2026-03-28,2026-04-22
+INV01564,P0002,Fire TV Stick 4K Max,Electronics,Kolkata-WH6,500,100,In Stock,2026-02-07,2026-02-18
+INV01565,P0003,Wireless Bluetooth Earbuds,Electronics,Mumbai-WH2,364,100,In Stock,2026-03-30,2026-05-04
+INV01566,P0004,Noise Cancelling Headphones,Electronics,Bengaluru-WH3,117,50,In Stock,2026-06-14,2026-06-24
+INV01567,P0005,27-inch Full HD Monitor,Electronics,Mumbai-WH2,316,50,In Stock,2026-05-01,2026-05-21
+INV01568,P0006,Mechanical Gaming Keyboard,Electronics,Pune-WH8,249,100,In Stock,2026-04-22,2026-05-07
+INV01569,P0007,Wireless Mouse,Electronics,Chennai-WH7,345,30,In Stock,2026-05-13,2026-06-26
+INV01570,P0008,Portable Power Bank 20000mAh,Electronics,Chennai-WH7,452,50,In Stock,2026-03-19,2026-05-01
+INV01571,P0009,Smartwatch Series 5,Electronics,Pune-WH8,347,75,In Stock,2026-05-29,2026-06-10
+INV01572,P0010,Bluetooth Speaker,Electronics,Pune-WH8,283,30,In Stock,2026-07-30,2026-08-14
+INV01573,P0011,65W Fast Charger,Electronics,Lucknow-WH1,22,100,Low Stock,2026-07-06,2026-07-20
+INV01574,P0012,USB-C Hub Adapter,Electronics,Lucknow-WH1,403,20,In Stock,2026-01-28,2026-02-20
+INV01575,P0013,Laptop Cooling Pad,Electronics,Bengaluru-WH3,258,75,In Stock,2026-06-23,2026-07-26
+INV01576,P0014,Webcam 1080p,Electronics,Lucknow-WH1,202,30,In Stock,2026-03-26,2026-04-07
+INV01577,P0015,Smart LED Bulb,Electronics,Kolkata-WH6,250,50,In Stock,2026-06-03,2026-07-01
+INV01578,P0016,Wireless Charging Pad,Electronics,Mumbai-WH2,129,100,In Stock,2026-07-19,2026-07-28
+INV01579,P0017,Action Camera 4K,Electronics,Chennai-WH7,227,20,In Stock,2026-06-14,2026-06-21
+INV01580,P0018,Gaming Mouse Pad XL,Electronics,Lucknow-WH1,0,50,Out of Stock,2026-06-14,2026-07-13
+INV01581,P0019,Portable SSD 1TB,Electronics,Pune-WH8,460,30,In Stock,2026-03-14,2026-03-31
+INV01582,P0020,HDMI Cable 2m,Electronics,Bengaluru-WH3,247,50,In Stock,2026-07-07,2026-08-20
+INV01583,P0021,Non-Stick Cookware Set,Home & Kitchen,Chennai-WH7,216,50,In Stock,2026-07-03,2026-07-18
+INV01584,P0022,Electric Kettle 1.5L,Home & Kitchen,Hyderabad-WH5,417,100,In Stock,2026-02-23,2026-03-04
+INV01585,P0023,Cotton Bedsheet Set,Home & Kitchen,Kolkata-WH6,58,75,Low Stock,2026-02-04,2026-03-20
+INV01586,P0024,Stainless Steel Water Bottle,Home & Kitchen,Pune-WH8,79,50,In Stock,2026-01-20,2026-02-07
+INV01587,P0025,Air Fryer 4L,Home & Kitchen,Delhi-WH4,442,50,In Stock,2026-02-25,2026-03-19
+INV01588,P0026,Vacuum Flask 1L,Home & Kitchen,Kolkata-WH6,118,75,In Stock,2026-05-02,2026-06-01
+INV01589,P0027,Ceramic Dinner Set 24pc,Home & Kitchen,Pune-WH8,348,75,In Stock,2026-05-11,2026-06-15
+INV01590,P0028,Memory Foam Pillow,Home & Kitchen,Delhi-WH4,128,30,In Stock,2026-04-13,2026-05-11
+INV01591,P0029,Mixer Grinder 750W,Home & Kitchen,Pune-WH8,165,20,In Stock,2026-02-25,2026-03-08
+INV01592,P0030,Induction Cooktop,Home & Kitchen,Lucknow-WH1,153,100,In Stock,2026-04-26,2026-06-10
+INV01593,P0031,Microfiber Bath Towel Set,Home & Kitchen,Mumbai-WH2,131,20,In Stock,2026-05-04,2026-06-10
+INV01594,P0032,LED Table Lamp,Home & Kitchen,Mumbai-WH2,322,30,In Stock,2026-05-14,2026-05-22
+INV01595,P0033,Storage Containers Set,Home & Kitchen,Chennai-WH7,43,100,Low Stock,2026-06-05,2026-06-14
+INV01596,P0034,Pressure Cooker 5L,Home & Kitchen,Pune-WH8,431,50,In Stock,2026-04-14,2026-05-16
+INV01597,P0035,Curtain Set 2pc,Home & Kitchen,Chennai-WH7,309,75,In Stock,2026-06-24,2026-07-18
+INV01598,P0036,Knife Set 6pc,Home & Kitchen,Pune-WH8,77,20,In Stock,2026-05-01,2026-05-15
+INV01599,P0037,Door Mat Set,Home & Kitchen,Bengaluru-WH3,148,30,In Stock,2026-04-08,2026-05-09
+INV01600,P0038,Wall Clock,Home & Kitchen,Chennai-WH7,256,30,In Stock,2026-07-23,2026-08-02
+INV01601,P0039,Atomic Habits,Books,Delhi-WH4,78,50,In Stock,2026-07-16,2026-08-04
+INV01602,P0040,The Alchemist,Books,Chennai-WH7,476,100,In Stock,2026-04-09,2026-04-25
+INV01603,P0041,Rich Dad Poor Dad,Books,Kolkata-WH6,166,100,In Stock,2026-04-28,2026-05-29
+INV01604,P0042,Sapiens,Books,Pune-WH8,105,50,In Stock,2026-07-09,2026-07-16
+INV01605,P0043,Ikigai,Books,Pune-WH8,496,100,In Stock,2026-07-17,2026-07-29
+INV01606,P0044,Think and Grow Rich,Books,Lucknow-WH1,338,75,In Stock,2026-02-18,2026-03-30
+INV01607,P0045,Wings of Fire,Books,Delhi-WH4,334,100,In Stock,2026-03-21,2026-04-26
+INV01608,P0046,The Power of Habit,Books,Chennai-WH7,137,75,In Stock,2026-07-14,2026-07-25
+INV01609,P0047,Deep Work,Books,Bengaluru-WH3,348,75,In Stock,2026-01-26,2026-02-18
+INV01610,P0048,Zero to One,Books,Delhi-WH4,336,75,In Stock,2026-06-24,2026-07-16
+INV01611,P0049,The Lean Startup,Books,Mumbai-WH2,394,100,In Stock,2026-04-15,2026-05-03
+INV01612,P0050,Educated: A Memoir,Books,Pune-WH8,170,75,In Stock,2026-07-01,2026-07-27
+INV01613,P0051,Python Crash Course,Books,Hyderabad-WH5,114,100,In Stock,2026-07-18,2026-07-27
+INV01614,P0052,Clean Code,Books,Kolkata-WH6,32,100,Low Stock,2026-03-31,2026-05-02
+INV01615,P0053,NCERT Mathematics Class 10,Books,Chennai-WH7,111,20,In Stock,2026-01-19,2026-02-20
+INV01616,P0054,Men's Cotton T-Shirt,Clothing,Delhi-WH4,199,30,In Stock,2026-07-05,2026-07-19
+INV01617,P0055,Women's Kurta Set,Clothing,Lucknow-WH1,183,20,In Stock,2026-04-13,2026-05-06
+INV01618,P0056,Men's Slim Fit Jeans,Clothing,Lucknow-WH1,228,100,In Stock,2026-05-02,2026-05-12
+INV01619,P0057,Women's Yoga Leggings,Clothing,Hyderabad-WH5,429,100,In Stock,2026-01-31,2026-02-12
+INV01620,P0058,Men's Formal Shirt,Clothing,Delhi-WH4,379,50,In Stock,2026-07-18,2026-08-06
+INV01621,P0059,Women's Casual Dress,Clothing,Pune-WH8,383,30,In Stock,2026-06-07,2026-07-10
+INV01622,P0060,Men's Hoodie,Clothing,Kolkata-WH6,476,30,In Stock,2026-05-07,2026-05-24
+INV01623,P0061,Women's Denim Jacket,Clothing,Kolkata-WH6,297,100,In Stock,2026-04-14,2026-05-19
+INV01624,P0062,Men's Track Pants,Clothing,Pune-WH8,240,20,In Stock,2026-03-30,2026-04-29
+INV01625,P0063,Women's Saree,Clothing,Hyderabad-WH5,264,100,In Stock,2026-06-02,2026-06-11
+INV01626,P0064,Kids' T-Shirt Pack of 3,Clothing,Pune-WH8,45,30,In Stock,2026-06-30,2026-08-13
+INV01627,P0065,Men's Formal Trousers,Clothing,Chennai-WH7,311,100,In Stock,2026-01-28,2026-02-24
+INV01628,P0066,Women's Sports Bra,Clothing,Hyderabad-WH5,360,100,In Stock,2026-02-19,2026-03-28
+INV01629,P0067,Men's Winter Jacket,Clothing,Lucknow-WH1,25,30,Low Stock,2026-05-30,2026-06-21
+INV01630,P0068,Yoga Mat 6mm,Sports & Fitness,Delhi-WH4,397,20,In Stock,2026-02-27,2026-03-14
+INV01631,P0069,Adjustable Dumbbells Set,Sports & Fitness,Chennai-WH7,260,100,In Stock,2026-02-22,2026-03-31
+INV01632,P0070,Resistance Bands Set,Sports & Fitness,Hyderabad-WH5,215,20,In Stock,2026-02-13,2026-02-24
+INV01633,P0071,Skipping Rope,Sports & Fitness,Delhi-WH4,222,100,In Stock,2026-05-21,2026-06-15
+INV01634,P0072,Cricket Bat Kashmir Willow,Sports & Fitness,Mumbai-WH2,184,75,In Stock,2026-05-07,2026-05-19
+INV01635,P0073,Badminton Racket Set,Sports & Fitness,Bengaluru-WH3,379,100,In Stock,2026-01-21,2026-03-02
+INV01636,P0074,Football Size 5,Sports & Fitness,Hyderabad-WH5,88,50,In Stock,2026-01-20,2026-03-05
+INV01637,P0075,Treadmill Foldable,Sports & Fitness,Kolkata-WH6,407,75,In Stock,2026-07-15,2026-07-27
+INV01638,P0076,Gym Gloves,Sports & Fitness,Pune-WH8,223,50,In Stock,2026-03-31,2026-05-12
+INV01639,P0077,Protein Shaker Bottle,Sports & Fitness,Bengaluru-WH3,79,30,In Stock,2026-06-30,2026-07-30
+INV01640,P0078,Yoga Block Set,Sports & Fitness,Kolkata-WH6,452,30,In Stock,2026-06-29,2026-08-09
+INV01641,P0079,Cycling Helmet,Sports & Fitness,Kolkata-WH6,284,75,In Stock,2026-06-24,2026-07-02
+INV01642,P0080,Fitness Tracker Band,Sports & Fitness,Chennai-WH7,99,20,In Stock,2026-07-23,2026-08-08
+INV01643,P0081,Camping Tent 4-Person,Sports & Fitness,Bengaluru-WH3,280,30,In Stock,2026-06-08,2026-06-29
+INV01644,P0082,Vitamin C Face Serum,Beauty & Personal Care,Delhi-WH4,182,30,In Stock,2026-05-23,2026-06-27
+INV01645,P0083,Sunscreen SPF 50,Beauty & Personal Care,Pune-WH8,53,50,In Stock,2026-07-08,2026-07-27
+INV01646,P0084,Hair Dryer 1800W,Beauty & Personal Care,Kolkata-WH6,411,100,In Stock,2026-06-19,2026-07-22
+INV01647,P0085,Electric Trimmer,Beauty & Personal Care,Hyderabad-WH5,248,30,In Stock,2026-04-19,2026-05-29
+INV01648,P0086,Face Wash Charcoal,Beauty & Personal Care,Hyderabad-WH5,435,75,In Stock,2026-03-13,2026-04-15
+INV01649,P0087,Lipstick Matte Finish,Beauty & Personal Care,Hyderabad-WH5,346,50,In Stock,2026-03-27,2026-04-05
+INV01650,P0088,Moisturizing Body Lotion,Beauty & Personal Care,Pune-WH8,350,30,In Stock,2026-05-17,2026-06-08
+INV01651,P0089,Hair Straightener,Beauty & Personal Care,Mumbai-WH2,388,20,In Stock,2026-02-04,2026-03-18
+INV01652,P0090,Perfume Eau de Parfum,Beauty & Personal Care,Kolkata-WH6,371,20,In Stock,2026-05-18,2026-06-28
+INV01653,P0091,Anti-Dandruff Shampoo,Beauty & Personal Care,Lucknow-WH1,478,100,In Stock,2026-05-06,2026-06-02
+INV01654,P0092,Beard Oil,Beauty & Personal Care,Chennai-WH7,378,50,In Stock,2026-04-03,2026-04-11
+INV01655,P0093,Makeup Brush Set,Beauty & Personal Care,Kolkata-WH6,277,20,In Stock,2026-06-19,2026-06-26
+INV01656,P0094,Nail Polish Set,Beauty & Personal Care,Kolkata-WH6,271,20,In Stock,2026-01-31,2026-02-07
+INV01657,P0095,Face Mask Sheet Pack,Beauty & Personal Care,Chennai-WH7,249,100,In Stock,2026-05-09,2026-06-01
+INV01658,P0096,Building Blocks Set 500pc,Toys & Games,Hyderabad-WH5,255,75,In Stock,2026-01-24,2026-03-09
+INV01659,P0097,Remote Control Car,Toys & Games,Delhi-WH4,228,100,In Stock,2026-07-30,2026-09-10
+INV01660,P0098,Board Game Monopoly,Toys & Games,Chennai-WH7,192,30,In Stock,2026-04-12,2026-05-07
+INV01661,P0099,Puzzle 1000 Pieces,Toys & Games,Chennai-WH7,390,50,In Stock,2026-03-07,2026-03-28
+INV01662,P0100,Soft Toy Teddy Bear,Toys & Games,Delhi-WH4,153,75,In Stock,2026-04-27,2026-05-21
+INV01663,P0101,Action Figure Set,Toys & Games,Chennai-WH7,498,30,In Stock,2026-02-23,2026-04-01
+INV01664,P0102,Rubik's Cube,Toys & Games,Bengaluru-WH3,79,75,In Stock,2026-02-16,2026-03-27
+INV01665,P0103,Kids' Tricycle,Toys & Games,Mumbai-WH2,315,20,In Stock,2026-04-02,2026-04-09
+INV01666,P0104,Educational Learning Tablet,Toys & Games,Bengaluru-WH3,111,75,In Stock,2026-03-19,2026-04-08
+INV01667,P0105,Card Game UNO,Toys & Games,Pune-WH8,125,50,In Stock,2026-03-25,2026-04-04
+INV01668,P0106,Drone for Kids,Toys & Games,Kolkata-WH6,493,30,In Stock,2026-02-02,2026-03-19
+INV01669,P0107,Art and Craft Kit,Toys & Games,Hyderabad-WH5,4,50,Low Stock,2026-06-15,2026-06-22
+INV01670,P0108,Basmati Rice 5kg,Grocery,Hyderabad-WH5,242,30,In Stock,2026-07-15,2026-08-17
+INV01671,P0109,Cooking Oil 1L,Grocery,Lucknow-WH1,319,75,In Stock,2026-06-17,2026-07-30
+INV01672,P0110,Whole Wheat Atta 5kg,Grocery,Chennai-WH7,83,100,Low Stock,2026-01-23,2026-02-16
+INV01673,P0111,Toor Dal 1kg,Grocery,Kolkata-WH6,486,100,In Stock,2026-05-08,2026-06-12
+INV01674,P0112,Green Tea Bags 100pc,Grocery,Delhi-WH4,499,75,In Stock,2026-04-10,2026-04-18
+INV01675,P0113,Instant Coffee 200g,Grocery,Kolkata-WH6,297,20,In Stock,2026-06-08,2026-07-20
+INV01676,P0114,Almonds 500g,Grocery,Mumbai-WH2,224,50,In Stock,2026-05-08,2026-05-29
+INV01677,P0115,Honey 500g,Grocery,Chennai-WH7,223,50,In Stock,2026-02-25,2026-04-01
+INV01678,P0116,Masala Tea 250g,Grocery,Kolkata-WH6,268,75,In Stock,2026-07-29,2026-08-24
+INV01679,P0117,Peanut Butter 1kg,Grocery,Kolkata-WH6,462,50,In Stock,2026-04-29,2026-05-13
+INV01680,P0118,Olive Oil 500ml,Grocery,Delhi-WH4,57,100,Low Stock,2026-05-21,2026-06-13
+INV01681,P0119,Breakfast Cereal 500g,Grocery,Hyderabad-WH5,135,100,In Stock,2026-04-13,2026-04-24
+INV01682,P0120,Car Vacuum Cleaner,Automotive,Chennai-WH7,124,100,In Stock,2026-03-26,2026-04-13
+INV01683,P0121,Car Phone Holder,Automotive,Kolkata-WH6,245,50,In Stock,2026-05-06,2026-06-12
+INV01684,P0122,Engine Oil 1L,Automotive,Pune-WH8,142,30,In Stock,2026-04-26,2026-05-13
+INV01685,P0123,Car Seat Cover Set,Automotive,Mumbai-WH2,72,30,In Stock,2026-05-13,2026-06-06
+INV01686,P0124,Tyre Inflator Portable,Automotive,Pune-WH8,227,50,In Stock,2026-04-12,2026-04-23
+INV01687,P0125,Car Dashboard Camera,Automotive,Mumbai-WH2,475,100,In Stock,2026-07-16,2026-08-28
+INV01688,P0126,Bike Helmet,Automotive,Pune-WH8,170,50,In Stock,2026-05-10,2026-06-23
+INV01689,P0127,Car Air Freshener,Automotive,Delhi-WH4,64,30,In Stock,2026-06-05,2026-06-14
+INV01690,P0128,Car Floor Mats,Automotive,Lucknow-WH1,470,20,In Stock,2026-03-27,2026-05-10
+INV01691,P0129,Jumper Cables Heavy Duty,Automotive,Lucknow-WH1,163,50,In Stock,2026-04-03,2026-04-17
+INV01692,P0130,Bike Cover Waterproof,Automotive,Pune-WH8,117,75,In Stock,2026-03-27,2026-05-08
+INV01693,P0131,Digital Blood Pressure Monitor,Health & Wellness,Kolkata-WH6,145,20,In Stock,2026-03-27,2026-05-09
+INV01694,P0132,Multivitamin Tablets 60ct,Health & Wellness,Mumbai-WH2,292,30,In Stock,2026-03-15,2026-04-10
+INV01695,P0133,Whey Protein 1kg,Health & Wellness,Bengaluru-WH3,148,75,In Stock,2026-02-05,2026-03-14
+INV01696,P0134,Digital Thermometer,Health & Wellness,Mumbai-WH2,68,30,In Stock,2026-06-09,2026-06-30
+INV01697,P0135,Pulse Oximeter,Health & Wellness,Delhi-WH4,480,20,In Stock,2026-07-21,2026-08-23
+INV01698,P0136,Omega-3 Fish Oil Capsules,Health & Wellness,Kolkata-WH6,121,30,In Stock,2026-04-09,2026-04-28
+INV01699,P0137,First Aid Kit,Health & Wellness,Kolkata-WH6,313,75,In Stock,2026-03-25,2026-05-08
+INV01700,P0138,Weighing Scale Digital,Health & Wellness,Lucknow-WH1,292,75,In Stock,2026-07-30,2026-08-16
+INV01701,P0139,Hand Sanitizer 500ml,Health & Wellness,Bengaluru-WH3,373,20,In Stock,2026-06-05,2026-07-07
+INV01702,P0140,N95 Face Masks Pack of 20,Health & Wellness,Lucknow-WH1,268,75,In Stock,2026-05-27,2026-07-04
+INV01703,P0141,Knee Support Brace,Health & Wellness,Kolkata-WH6,324,75,In Stock,2026-05-13,2026-06-24
+INV01704,P0142,Immunity Booster Tablets,Health & Wellness,Bengaluru-WH3,398,75,In Stock,2026-02-21,2026-03-29
+INV01705,P0001,Echo Dot (5th Gen),Electronics,Chennai-WH7,126,20,In Stock,2026-06-03,2026-07-10
+INV01706,P0002,Fire TV Stick 4K Max,Electronics,Pune-WH8,112,100,In Stock,2026-06-17,2026-07-26
+INV01707,P0003,Wireless Bluetooth Earbuds,Electronics,Delhi-WH4,444,75,In Stock,2026-04-12,2026-05-15
+INV01708,P0004,Noise Cancelling Headphones,Electronics,Lucknow-WH1,291,75,In Stock,2026-06-21,2026-08-03
+INV01709,P0005,27-inch Full HD Monitor,Electronics,Pune-WH8,257,50,In Stock,2026-03-30,2026-04-06
+INV01710,P0006,Mechanical Gaming Keyboard,Electronics,Lucknow-WH1,351,50,In Stock,2026-03-16,2026-04-15
+INV01711,P0007,Wireless Mouse,Electronics,Lucknow-WH1,227,30,In Stock,2026-06-06,2026-07-08
+INV01712,P0008,Portable Power Bank 20000mAh,Electronics,Bengaluru-WH3,483,100,In Stock,2026-07-09,2026-07-17
+INV01713,P0009,Smartwatch Series 5,Electronics,Mumbai-WH2,8,75,Low Stock,2026-06-09,2026-06-30
+INV01714,P0010,Bluetooth Speaker,Electronics,Bengaluru-WH3,353,30,In Stock,2026-04-17,2026-05-16
+INV01715,P0011,65W Fast Charger,Electronics,Bengaluru-WH3,229,100,In Stock,2026-02-13,2026-03-14
+INV01716,P0012,USB-C Hub Adapter,Electronics,Hyderabad-WH5,197,30,In Stock,2026-01-08,2026-02-05
+INV01717,P0013,Laptop Cooling Pad,Electronics,Hyderabad-WH5,343,20,In Stock,2026-07-11,2026-08-09
+INV01718,P0014,Webcam 1080p,Electronics,Chennai-WH7,255,20,In Stock,2026-01-21,2026-02-26
+INV01719,P0015,Smart LED Bulb,Electronics,Pune-WH8,163,30,In Stock,2026-06-02,2026-07-14
+INV01720,P0016,Wireless Charging Pad,Electronics,Pune-WH8,84,50,In Stock,2026-07-28,2026-08-24
+INV01721,P0017,Action Camera 4K,Electronics,Mumbai-WH2,366,100,In Stock,2026-07-24,2026-09-04
+INV01722,P0018,Gaming Mouse Pad XL,Electronics,Pune-WH8,343,20,In Stock,2026-05-13,2026-06-21
+INV01723,P0019,Portable SSD 1TB,Electronics,Hyderabad-WH5,3,75,Low Stock,2026-03-29,2026-04-25
+INV01724,P0020,HDMI Cable 2m,Electronics,Delhi-WH4,353,100,In Stock,2026-07-29,2026-08-05
+INV01725,P0021,Non-Stick Cookware Set,Home & Kitchen,Kolkata-WH6,100,75,In Stock,2026-03-31,2026-05-07
+INV01726,P0022,Electric Kettle 1.5L,Home & Kitchen,Bengaluru-WH3,223,100,In Stock,2026-02-28,2026-03-30
+INV01727,P0023,Cotton Bedsheet Set,Home & Kitchen,Lucknow-WH1,393,75,In Stock,2026-07-12,2026-07-20
+INV01728,P0024,Stainless Steel Water Bottle,Home & Kitchen,Kolkata-WH6,42,30,In Stock,2026-01-15,2026-02-17
+INV01729,P0025,Air Fryer 4L,Home & Kitchen,Chennai-WH7,229,30,In Stock,2026-01-20,2026-02-04
+INV01730,P0026,Vacuum Flask 1L,Home & Kitchen,Mumbai-WH2,162,75,In Stock,2026-05-24,2026-06-15
+INV01731,P0027,Ceramic Dinner Set 24pc,Home & Kitchen,Pune-WH8,400,20,In Stock,2026-02-19,2026-03-28
+INV01732,P0028,Memory Foam Pillow,Home & Kitchen,Kolkata-WH6,114,75,In Stock,2026-05-29,2026-07-10
+INV01733,P0029,Mixer Grinder 750W,Home & Kitchen,Bengaluru-WH3,57,50,In Stock,2026-07-08,2026-08-20
+INV01734,P0030,Induction Cooktop,Home & Kitchen,Bengaluru-WH3,158,20,In Stock,2026-03-02,2026-04-08
+INV01735,P0031,Microfiber Bath Towel Set,Home & Kitchen,Mumbai-WH2,245,30,In Stock,2026-01-04,2026-02-07
+INV01736,P0032,LED Table Lamp,Home & Kitchen,Delhi-WH4,289,20,In Stock,2026-05-19,2026-06-18
+INV01737,P0033,Storage Containers Set,Home & Kitchen,Delhi-WH4,17,75,Low Stock,2026-05-27,2026-06-19
+INV01738,P0034,Pressure Cooker 5L,Home & Kitchen,Delhi-WH4,500,75,In Stock,2026-07-22,2026-08-31
+INV01739,P0035,Curtain Set 2pc,Home & Kitchen,Mumbai-WH2,216,75,In Stock,2026-02-14,2026-03-05
+INV01740,P0036,Knife Set 6pc,Home & Kitchen,Chennai-WH7,217,50,In Stock,2026-06-23,2026-07-26
+INV01741,P0037,Door Mat Set,Home & Kitchen,Lucknow-WH1,478,75,In Stock,2026-05-05,2026-06-11
+INV01742,P0038,Wall Clock,Home & Kitchen,Kolkata-WH6,478,50,In Stock,2026-05-28,2026-06-26
+INV01743,P0039,Atomic Habits,Books,Pune-WH8,401,30,In Stock,2026-07-11,2026-08-07
+INV01744,P0040,The Alchemist,Books,Hyderabad-WH5,51,20,In Stock,2026-03-26,2026-04-30
+INV01745,P0041,Rich Dad Poor Dad,Books,Pune-WH8,460,30,In Stock,2026-04-04,2026-04-11
+INV01746,P0042,Sapiens,Books,Hyderabad-WH5,20,30,Low Stock,2026-03-29,2026-05-09
+INV01747,P0043,Ikigai,Books,Mumbai-WH2,13,100,Low Stock,2026-03-26,2026-04-22
+INV01748,P0044,Think and Grow Rich,Books,Pune-WH8,77,30,In Stock,2026-04-01,2026-05-09
+INV01749,P0045,Wings of Fire,Books,Hyderabad-WH5,387,50,In Stock,2026-07-23,2026-08-29
+INV01750,P0046,The Power of Habit,Books,Bengaluru-WH3,23,100,Low Stock,2026-01-09,2026-01-25
+INV01751,P0047,Deep Work,Books,Hyderabad-WH5,481,20,In Stock,2026-01-08,2026-02-02
+INV01752,P0048,Zero to One,Books,Mumbai-WH2,189,20,In Stock,2026-07-25,2026-08-30
+INV01753,P0049,The Lean Startup,Books,Hyderabad-WH5,296,30,In Stock,2026-02-02,2026-03-06
+INV01754,P0050,Educated: A Memoir,Books,Chennai-WH7,7,100,Low Stock,2026-06-24,2026-07-08
+INV01755,P0051,Python Crash Course,Books,Chennai-WH7,392,20,In Stock,2026-01-26,2026-02-23
+INV01756,P0052,Clean Code,Books,Kolkata-WH6,322,75,In Stock,2026-04-25,2026-05-07
+INV01757,P0053,NCERT Mathematics Class 10,Books,Delhi-WH4,331,50,In Stock,2026-01-08,2026-02-01
+INV01758,P0054,Men's Cotton T-Shirt,Clothing,Pune-WH8,339,50,In Stock,2026-01-15,2026-01-24
+INV01759,P0055,Women's Kurta Set,Clothing,Lucknow-WH1,446,50,In Stock,2026-03-30,2026-05-11
+INV01760,P0056,Men's Slim Fit Jeans,Clothing,Hyderabad-WH5,17,100,Low Stock,2026-06-03,2026-06-18
+INV01761,P0057,Women's Yoga Leggings,Clothing,Bengaluru-WH3,320,75,In Stock,2026-01-09,2026-02-10
+INV01762,P0058,Men's Formal Shirt,Clothing,Lucknow-WH1,474,75,In Stock,2026-03-24,2026-05-08
+INV01763,P0059,Women's Casual Dress,Clothing,Hyderabad-WH5,319,30,In Stock,2026-03-30,2026-05-03
+INV01764,P0060,Men's Hoodie,Clothing,Kolkata-WH6,378,100,In Stock,2026-01-14,2026-02-04
+INV01765,P0061,Women's Denim Jacket,Clothing,Chennai-WH7,108,100,In Stock,2026-02-28,2026-04-01
+INV01766,P0062,Men's Track Pants,Clothing,Hyderabad-WH5,249,30,In Stock,2026-02-15,2026-03-13
+INV01767,P0063,Women's Saree,Clothing,Kolkata-WH6,166,100,In Stock,2026-07-13,2026-07-26
+INV01768,P0064,Kids' T-Shirt Pack of 3,Clothing,Pune-WH8,19,100,Low Stock,2026-07-09,2026-07-30
+INV01769,P0065,Men's Formal Trousers,Clothing,Delhi-WH4,178,20,In Stock,2026-07-23,2026-08-17
+INV01770,P0066,Women's Sports Bra,Clothing,Bengaluru-WH3,133,50,In Stock,2026-06-18,2026-07-21
+INV01771,P0067,Men's Winter Jacket,Clothing,Chennai-WH7,359,30,In Stock,2026-06-24,2026-08-08
+INV01772,P0068,Yoga Mat 6mm,Sports & Fitness,Lucknow-WH1,394,20,In Stock,2026-07-09,2026-07-18
+INV01773,P0069,Adjustable Dumbbells Set,Sports & Fitness,Hyderabad-WH5,182,30,In Stock,2026-06-04,2026-07-16
+INV01774,P0070,Resistance Bands Set,Sports & Fitness,Lucknow-WH1,139,100,In Stock,2026-07-17,2026-08-27
+INV01775,P0071,Skipping Rope,Sports & Fitness,Chennai-WH7,253,30,In Stock,2026-03-25,2026-04-07
+INV01776,P0072,Cricket Bat Kashmir Willow,Sports & Fitness,Hyderabad-WH5,5,100,Low Stock,2026-04-10,2026-04-24
+INV01777,P0073,Badminton Racket Set,Sports & Fitness,Pune-WH8,26,100,Low Stock,2026-06-01,2026-07-10
+INV01778,P0074,Football Size 5,Sports & Fitness,Pune-WH8,107,20,In Stock,2026-05-11,2026-05-18
+INV01779,P0075,Treadmill Foldable,Sports & Fitness,Mumbai-WH2,454,75,In Stock,2026-04-18,2026-05-29
+INV01780,P0076,Gym Gloves,Sports & Fitness,Mumbai-WH2,114,20,In Stock,2026-03-03,2026-04-13
+INV01781,P0077,Protein Shaker Bottle,Sports & Fitness,Hyderabad-WH5,194,100,In Stock,2026-01-31,2026-02-18
+INV01782,P0078,Yoga Block Set,Sports & Fitness,Mumbai-WH2,186,20,In Stock,2026-01-29,2026-03-01
+INV01783,P0079,Cycling Helmet,Sports & Fitness,Hyderabad-WH5,166,50,In Stock,2026-04-18,2026-05-19
+INV01784,P0080,Fitness Tracker Band,Sports & Fitness,Bengaluru-WH3,189,75,In Stock,2026-03-04,2026-03-18
+INV01785,P0081,Camping Tent 4-Person,Sports & Fitness,Bengaluru-WH3,443,50,In Stock,2026-03-01,2026-04-03
+INV01786,P0082,Vitamin C Face Serum,Beauty & Personal Care,Mumbai-WH2,65,75,Low Stock,2026-04-17,2026-05-31
+INV01787,P0083,Sunscreen SPF 50,Beauty & Personal Care,Pune-WH8,202,30,In Stock,2026-07-20,2026-08-06
+INV01788,P0084,Hair Dryer 1800W,Beauty & Personal Care,Kolkata-WH6,475,75,In Stock,2026-07-25,2026-09-07
+INV01789,P0085,Electric Trimmer,Beauty & Personal Care,Hyderabad-WH5,250,50,In Stock,2026-04-07,2026-04-16
+INV01790,P0086,Face Wash Charcoal,Beauty & Personal Care,Lucknow-WH1,323,100,In Stock,2026-06-18,2026-07-27
+INV01791,P0087,Lipstick Matte Finish,Beauty & Personal Care,Pune-WH8,61,75,Low Stock,2026-03-04,2026-03-25
+INV01792,P0088,Moisturizing Body Lotion,Beauty & Personal Care,Mumbai-WH2,388,50,In Stock,2026-07-21,2026-08-28
+INV01793,P0089,Hair Straightener,Beauty & Personal Care,Mumbai-WH2,477,75,In Stock,2026-01-13,2026-02-06
+INV01794,P0090,Perfume Eau de Parfum,Beauty & Personal Care,Bengaluru-WH3,195,20,In Stock,2026-03-12,2026-04-04
+INV01795,P0091,Anti-Dandruff Shampoo,Beauty & Personal Care,Pune-WH8,44,75,Low Stock,2026-03-30,2026-04-08
+INV01796,P0092,Beard Oil,Beauty & Personal Care,Hyderabad-WH5,134,20,In Stock,2026-04-08,2026-04-26
+INV01797,P0093,Makeup Brush Set,Beauty & Personal Care,Chennai-WH7,133,50,In Stock,2026-04-02,2026-05-11
+INV01798,P0094,Nail Polish Set,Beauty & Personal Care,Bengaluru-WH3,306,75,In Stock,2026-07-12,2026-08-26
+INV01799,P0095,Face Mask Sheet Pack,Beauty & Personal Care,Hyderabad-WH5,372,50,In Stock,2026-03-10,2026-03-22
+INV01800,P0096,Building Blocks Set 500pc,Toys & Games,Mumbai-WH2,427,30,In Stock,2026-07-09,2026-08-14
+INV01801,P0097,Remote Control Car,Toys & Games,Lucknow-WH1,130,100,In Stock,2026-05-13,2026-06-20
+INV01802,P0098,Board Game Monopoly,Toys & Games,Chennai-WH7,69,20,In Stock,2026-06-07,2026-06-26
+INV01803,P0099,Puzzle 1000 Pieces,Toys & Games,Delhi-WH4,227,30,In Stock,2026-06-05,2026-07-07
+INV01804,P0100,Soft Toy Teddy Bear,Toys & Games,Kolkata-WH6,376,30,In Stock,2026-03-24,2026-04-11
+INV01805,P0101,Action Figure Set,Toys & Games,Pune-WH8,343,75,In Stock,2026-01-04,2026-02-11
+INV01806,P0102,Rubik's Cube,Toys & Games,Hyderabad-WH5,337,20,In Stock,2026-03-24,2026-04-27
+INV01807,P0103,Kids' Tricycle,Toys & Games,Hyderabad-WH5,432,50,In Stock,2026-01-04,2026-01-21
+INV01808,P0104,Educational Learning Tablet,Toys & Games,Chennai-WH7,355,20,In Stock,2026-02-21,2026-03-22
+INV01809,P0105,Card Game UNO,Toys & Games,Delhi-WH4,144,30,In Stock,2026-03-28,2026-04-26
+INV01810,P0106,Drone for Kids,Toys & Games,Kolkata-WH6,197,20,In Stock,2026-05-26,2026-06-14
+INV01811,P0107,Art and Craft Kit,Toys & Games,Bengaluru-WH3,418,75,In Stock,2026-07-07,2026-07-23
+INV01812,P0108,Basmati Rice 5kg,Grocery,Mumbai-WH2,106,100,In Stock,2026-03-10,2026-03-24
+INV01813,P0109,Cooking Oil 1L,Grocery,Kolkata-WH6,176,20,In Stock,2026-01-06,2026-02-18
+INV01814,P0110,Whole Wheat Atta 5kg,Grocery,Kolkata-WH6,139,30,In Stock,2026-06-13,2026-07-13
+INV01815,P0111,Toor Dal 1kg,Grocery,Bengaluru-WH3,443,75,In Stock,2026-03-31,2026-04-07
+INV01816,P0112,Green Tea Bags 100pc,Grocery,Kolkata-WH6,205,100,In Stock,2026-05-12,2026-05-22
+INV01817,P0113,Instant Coffee 200g,Grocery,Hyderabad-WH5,331,100,In Stock,2026-02-17,2026-02-24
+INV01818,P0114,Almonds 500g,Grocery,Pune-WH8,80,75,In Stock,2026-01-22,2026-02-07
+INV01819,P0115,Honey 500g,Grocery,Chennai-WH7,96,30,In Stock,2026-03-23,2026-04-01
+INV01820,P0116,Masala Tea 250g,Grocery,Bengaluru-WH3,336,100,In Stock,2026-02-27,2026-04-06
+INV01821,P0117,Peanut Butter 1kg,Grocery,Mumbai-WH2,375,30,In Stock,2026-02-11,2026-03-16
+INV01822,P0118,Olive Oil 500ml,Grocery,Pune-WH8,81,75,In Stock,2026-03-08,2026-03-30
+INV01823,P0119,Breakfast Cereal 500g,Grocery,Bengaluru-WH3,449,75,In Stock,2026-02-05,2026-03-12
+INV01824,P0120,Car Vacuum Cleaner,Automotive,Pune-WH8,468,75,In Stock,2026-04-26,2026-05-21
+INV01825,P0121,Car Phone Holder,Automotive,Chennai-WH7,451,100,In Stock,2026-03-30,2026-05-08
+INV01826,P0122,Engine Oil 1L,Automotive,Mumbai-WH2,297,50,In Stock,2026-07-18,2026-08-18
+INV01827,P0123,Car Seat Cover Set,Automotive,Pune-WH8,327,75,In Stock,2026-07-15,2026-08-09
+INV01828,P0124,Tyre Inflator Portable,Automotive,Bengaluru-WH3,499,100,In Stock,2026-03-19,2026-04-12
+INV01829,P0125,Car Dashboard Camera,Automotive,Delhi-WH4,403,20,In Stock,2026-02-24,2026-03-29
+INV01830,P0126,Bike Helmet,Automotive,Pune-WH8,177,75,In Stock,2026-02-13,2026-03-17
+INV01831,P0127,Car Air Freshener,Automotive,Chennai-WH7,258,50,In Stock,2026-07-04,2026-08-18
+INV01832,P0128,Car Floor Mats,Automotive,Lucknow-WH1,465,50,In Stock,2026-03-03,2026-04-04
+INV01833,P0129,Jumper Cables Heavy Duty,Automotive,Chennai-WH7,459,75,In Stock,2026-06-18,2026-07-27
+INV01834,P0130,Bike Cover Waterproof,Automotive,Delhi-WH4,390,30,In Stock,2026-01-12,2026-01-31
+INV01835,P0131,Digital Blood Pressure Monitor,Health & Wellness,Mumbai-WH2,203,20,In Stock,2026-07-05,2026-07-25
+INV01836,P0132,Multivitamin Tablets 60ct,Health & Wellness,Mumbai-WH2,247,75,In Stock,2026-06-05,2026-06-12
+INV01837,P0133,Whey Protein 1kg,Health & Wellness,Kolkata-WH6,124,50,In Stock,2026-01-14,2026-02-03
+INV01838,P0134,Digital Thermometer,Health & Wellness,Delhi-WH4,96,30,In Stock,2026-01-30,2026-02-26
+INV01839,P0135,Pulse Oximeter,Health & Wellness,Mumbai-WH2,262,20,In Stock,2026-01-30,2026-03-03
+INV01840,P0136,Omega-3 Fish Oil Capsules,Health & Wellness,Chennai-WH7,143,100,In Stock,2026-01-06,2026-01-23
+INV01841,P0137,First Aid Kit,Health & Wellness,Delhi-WH4,216,30,In Stock,2026-05-21,2026-05-31
+INV01842,P0138,Weighing Scale Digital,Health & Wellness,Mumbai-WH2,446,100,In Stock,2026-03-01,2026-04-09
+INV01843,P0139,Hand Sanitizer 500ml,Health & Wellness,Kolkata-WH6,488,30,In Stock,2026-01-22,2026-02-05
+INV01844,P0140,N95 Face Masks Pack of 20,Health & Wellness,Kolkata-WH6,141,30,In Stock,2026-05-28,2026-07-04
+INV01845,P0141,Knee Support Brace,Health & Wellness,Mumbai-WH2,184,75,In Stock,2026-03-07,2026-03-30
+INV01846,P0142,Immunity Booster Tablets,Health & Wellness,Mumbai-WH2,440,50,In Stock,2026-06-01,2026-06-13
+INV01847,P0001,Echo Dot (5th Gen),Electronics,Lucknow-WH1,344,75,In Stock,2026-07-21,2026-08-24
+INV01848,P0002,Fire TV Stick 4K Max,Electronics,Lucknow-WH1,256,75,In Stock,2026-02-19,2026-03-13
+INV01849,P0003,Wireless Bluetooth Earbuds,Electronics,Chennai-WH7,180,20,In Stock,2026-03-19,2026-04-20
+INV01850,P0004,Noise Cancelling Headphones,Electronics,Lucknow-WH1,486,30,In Stock,2026-04-19,2026-05-07
+INV01851,P0005,27-inch Full HD Monitor,Electronics,Bengaluru-WH3,159,75,In Stock,2026-05-25,2026-07-09
+INV01852,P0006,Mechanical Gaming Keyboard,Electronics,Bengaluru-WH3,74,50,In Stock,2026-01-30,2026-03-13
+INV01853,P0007,Wireless Mouse,Electronics,Bengaluru-WH3,444,75,In Stock,2026-06-17,2026-06-30
+INV01854,P0008,Portable Power Bank 20000mAh,Electronics,Delhi-WH4,172,20,In Stock,2026-04-20,2026-05-05
+INV01855,P0009,Smartwatch Series 5,Electronics,Mumbai-WH2,30,100,Low Stock,2026-03-19,2026-03-28
+INV01856,P0010,Bluetooth Speaker,Electronics,Mumbai-WH2,165,75,In Stock,2026-06-10,2026-07-24
+INV01857,P0011,65W Fast Charger,Electronics,Pune-WH8,472,20,In Stock,2026-04-15,2026-04-30
+INV01858,P0012,USB-C Hub Adapter,Electronics,Mumbai-WH2,19,100,Low Stock,2026-06-09,2026-07-16
+INV01859,P0013,Laptop Cooling Pad,Electronics,Kolkata-WH6,94,75,In Stock,2026-05-19,2026-06-20
+INV01860,P0014,Webcam 1080p,Electronics,Chennai-WH7,477,50,In Stock,2026-01-16,2026-02-26
+INV01861,P0015,Smart LED Bulb,Electronics,Delhi-WH4,214,100,In Stock,2026-01-27,2026-02-28
+INV01862,P0016,Wireless Charging Pad,Electronics,Bengaluru-WH3,58,50,In Stock,2026-01-14,2026-02-18
+INV01863,P0017,Action Camera 4K,Electronics,Delhi-WH4,241,30,In Stock,2026-01-17,2026-02-26
+INV01864,P0018,Gaming Mouse Pad XL,Electronics,Pune-WH8,42,50,Low Stock,2026-07-16,2026-08-04
+INV01865,P0019,Portable SSD 1TB,Electronics,Lucknow-WH1,99,100,Low Stock,2026-01-06,2026-02-20
+INV01866,P0020,HDMI Cable 2m,Electronics,Bengaluru-WH3,13,20,Low Stock,2026-04-01,2026-05-03
+INV01867,P0021,Non-Stick Cookware Set,Home & Kitchen,Bengaluru-WH3,203,20,In Stock,2026-05-07,2026-05-14
+INV01868,P0022,Electric Kettle 1.5L,Home & Kitchen,Bengaluru-WH3,333,50,In Stock,2026-05-10,2026-06-04
+INV01869,P0023,Cotton Bedsheet Set,Home & Kitchen,Kolkata-WH6,457,75,In Stock,2026-06-12,2026-07-22
+INV01870,P0024,Stainless Steel Water Bottle,Home & Kitchen,Bengaluru-WH3,32,30,In Stock,2026-02-16,2026-03-24
+INV01871,P0025,Air Fryer 4L,Home & Kitchen,Delhi-WH4,272,20,In Stock,2026-03-29,2026-04-16
+INV01872,P0026,Vacuum Flask 1L,Home & Kitchen,Bengaluru-WH3,305,30,In Stock,2026-02-17,2026-03-04
+INV01873,P0027,Ceramic Dinner Set 24pc,Home & Kitchen,Pune-WH8,343,30,In Stock,2026-07-20,2026-08-16
+INV01874,P0028,Memory Foam Pillow,Home & Kitchen,Hyderabad-WH5,19,20,Low Stock,2026-03-20,2026-05-03
+INV01875,P0029,Mixer Grinder 750W,Home & Kitchen,Delhi-WH4,281,50,In Stock,2026-05-09,2026-06-08
+INV01876,P0030,Induction Cooktop,Home & Kitchen,Hyderabad-WH5,120,20,In Stock,2026-05-13,2026-06-23
+INV01877,P0031,Microfiber Bath Towel Set,Home & Kitchen,Chennai-WH7,403,50,In Stock,2026-04-06,2026-05-21
+INV01878,P0032,LED Table Lamp,Home & Kitchen,Hyderabad-WH5,232,100,In Stock,2026-01-17,2026-01-27
+INV01879,P0033,Storage Containers Set,Home & Kitchen,Pune-WH8,416,100,In Stock,2026-02-17,2026-03-13
+INV01880,P0034,Pressure Cooker 5L,Home & Kitchen,Chennai-WH7,110,75,In Stock,2026-04-19,2026-06-03
+INV01881,P0035,Curtain Set 2pc,Home & Kitchen,Delhi-WH4,244,50,In Stock,2026-04-06,2026-05-06
+INV01882,P0036,Knife Set 6pc,Home & Kitchen,Lucknow-WH1,143,50,In Stock,2026-05-23,2026-06-14
+INV01883,P0037,Door Mat Set,Home & Kitchen,Pune-WH8,184,20,In Stock,2026-01-07,2026-02-14
+INV01884,P0038,Wall Clock,Home & Kitchen,Pune-WH8,496,20,In Stock,2026-06-10,2026-07-24
+INV01885,P0039,Atomic Habits,Books,Lucknow-WH1,374,30,In Stock,2026-02-02,2026-03-09
+INV01886,P0040,The Alchemist,Books,Bengaluru-WH3,48,20,In Stock,2026-07-26,2026-08-16
+INV01887,P0041,Rich Dad Poor Dad,Books,Kolkata-WH6,300,100,In Stock,2026-01-04,2026-01-29
+INV01888,P0042,Sapiens,Books,Delhi-WH4,107,30,In Stock,2026-02-01,2026-03-03
+INV01889,P0043,Ikigai,Books,Chennai-WH7,297,75,In Stock,2026-03-12,2026-03-20
+INV01890,P0044,Think and Grow Rich,Books,Mumbai-WH2,24,20,In Stock,2026-03-24,2026-04-25
+INV01891,P0045,Wings of Fire,Books,Lucknow-WH1,46,100,Low Stock,2026-06-26,2026-07-15
+INV01892,P0046,The Power of Habit,Books,Delhi-WH4,167,30,In Stock,2026-01-05,2026-02-08
+INV01893,P0047,Deep Work,Books,Bengaluru-WH3,89,75,In Stock,2026-01-17,2026-03-01
+INV01894,P0048,Zero to One,Books,Delhi-WH4,39,75,Low Stock,2026-07-13,2026-08-06
+INV01895,P0049,The Lean Startup,Books,Bengaluru-WH3,389,75,In Stock,2026-04-16,2026-05-07
+INV01896,P0050,Educated: A Memoir,Books,Delhi-WH4,59,75,Low Stock,2026-01-28,2026-02-22
+INV01897,P0051,Python Crash Course,Books,Lucknow-WH1,462,100,In Stock,2026-02-12,2026-03-03
+INV01898,P0052,Clean Code,Books,Mumbai-WH2,3,20,Low Stock,2026-05-05,2026-05-17
+INV01899,P0053,NCERT Mathematics Class 10,Books,Pune-WH8,61,100,Low Stock,2026-07-26,2026-09-08
+INV01900,P0054,Men's Cotton T-Shirt,Clothing,Hyderabad-WH5,162,75,In Stock,2026-07-12,2026-08-04
+INV01901,P0055,Women's Kurta Set,Clothing,Lucknow-WH1,171,20,In Stock,2026-06-07,2026-07-20
+INV01902,P0056,Men's Slim Fit Jeans,Clothing,Kolkata-WH6,14,100,Low Stock,2026-01-22,2026-03-08
+INV01903,P0057,Women's Yoga Leggings,Clothing,Lucknow-WH1,2,50,Low Stock,2026-04-19,2026-05-24
+INV01904,P0058,Men's Formal Shirt,Clothing,Delhi-WH4,326,50,In Stock,2026-02-13,2026-03-18
+INV01905,P0059,Women's Casual Dress,Clothing,Delhi-WH4,186,100,In Stock,2026-04-08,2026-04-20
+INV01906,P0060,Men's Hoodie,Clothing,Pune-WH8,409,75,In Stock,2026-03-06,2026-04-05
+INV01907,P0061,Women's Denim Jacket,Clothing,Bengaluru-WH3,135,20,In Stock,2026-03-06,2026-03-14
+INV01908,P0062,Men's Track Pants,Clothing,Bengaluru-WH3,360,30,In Stock,2026-07-29,2026-09-07
+INV01909,P0063,Women's Saree,Clothing,Chennai-WH7,245,20,In Stock,2026-01-17,2026-02-18
+INV01910,P0064,Kids' T-Shirt Pack of 3,Clothing,Chennai-WH7,167,75,In Stock,2026-01-09,2026-01-26
+INV01911,P0065,Men's Formal Trousers,Clothing,Hyderabad-WH5,297,30,In Stock,2026-02-22,2026-03-24
+INV01912,P0066,Women's Sports Bra,Clothing,Pune-WH8,225,75,In Stock,2026-03-18,2026-03-30
+INV01913,P0067,Men's Winter Jacket,Clothing,Hyderabad-WH5,296,20,In Stock,2026-04-08,2026-05-15
+INV01914,P0068,Yoga Mat 6mm,Sports & Fitness,Mumbai-WH2,255,50,In Stock,2026-02-22,2026-03-10
+INV01915,P0069,Adjustable Dumbbells Set,Sports & Fitness,Bengaluru-WH3,365,75,In Stock,2026-06-27,2026-08-04
+INV01916,P0070,Resistance Bands Set,Sports & Fitness,Kolkata-WH6,83,75,In Stock,2026-02-04,2026-03-03
+INV01917,P0071,Skipping Rope,Sports & Fitness,Pune-WH8,483,100,In Stock,2026-06-12,2026-07-22
+INV01918,P0072,Cricket Bat Kashmir Willow,Sports & Fitness,Mumbai-WH2,205,100,In Stock,2026-03-08,2026-03-21
+INV01919,P0073,Badminton Racket Set,Sports & Fitness,Pune-WH8,497,20,In Stock,2026-03-26,2026-04-09
+INV01920,P0074,Football Size 5,Sports & Fitness,Mumbai-WH2,34,50,Low Stock,2026-02-14,2026-03-09
+INV01921,P0075,Treadmill Foldable,Sports & Fitness,Mumbai-WH2,80,50,In Stock,2026-07-02,2026-08-10
+INV01922,P0076,Gym Gloves,Sports & Fitness,Hyderabad-WH5,186,50,In Stock,2026-04-20,2026-05-25
+INV01923,P0077,Protein Shaker Bottle,Sports & Fitness,Delhi-WH4,38,30,In Stock,2026-04-27,2026-05-08
+INV01924,P0078,Yoga Block Set,Sports & Fitness,Pune-WH8,458,50,In Stock,2026-01-27,2026-03-11
+INV01925,P0079,Cycling Helmet,Sports & Fitness,Lucknow-WH1,349,75,In Stock,2026-04-16,2026-05-31
+INV01926,P0080,Fitness Tracker Band,Sports & Fitness,Kolkata-WH6,158,50,In Stock,2026-06-20,2026-06-30
+INV01927,P0081,Camping Tent 4-Person,Sports & Fitness,Kolkata-WH6,243,20,In Stock,2026-02-22,2026-03-17
+INV01928,P0082,Vitamin C Face Serum,Beauty & Personal Care,Lucknow-WH1,457,20,In Stock,2026-06-19,2026-07-01
+INV01929,P0083,Sunscreen SPF 50,Beauty & Personal Care,Pune-WH8,206,20,In Stock,2026-05-02,2026-05-10
+INV01930,P0084,Hair Dryer 1800W,Beauty & Personal Care,Chennai-WH7,53,30,In Stock,2026-06-19,2026-06-28
+INV01931,P0085,Electric Trimmer,Beauty & Personal Care,Mumbai-WH2,53,30,In Stock,2026-04-29,2026-05-19
+INV01932,P0086,Face Wash Charcoal,Beauty & Personal Care,Delhi-WH4,438,20,In Stock,2026-06-23,2026-08-02
+INV01933,P0087,Lipstick Matte Finish,Beauty & Personal Care,Mumbai-WH2,232,30,In Stock,2026-01-11,2026-02-02
+INV01934,P0088,Moisturizing Body Lotion,Beauty & Personal Care,Kolkata-WH6,240,100,In Stock,2026-04-11,2026-05-10
+INV01935,P0089,Hair Straightener,Beauty & Personal Care,Chennai-WH7,132,20,In Stock,2026-01-11,2026-01-22
+INV01936,P0090,Perfume Eau de Parfum,Beauty & Personal Care,Mumbai-WH2,340,50,In Stock,2026-03-19,2026-04-03
+INV01937,P0091,Anti-Dandruff Shampoo,Beauty & Personal Care,Chennai-WH7,370,20,In Stock,2026-07-04,2026-08-08
+INV01938,P0092,Beard Oil,Beauty & Personal Care,Bengaluru-WH3,436,50,In Stock,2026-01-23,2026-02-06
+INV01939,P0093,Makeup Brush Set,Beauty & Personal Care,Chennai-WH7,445,50,In Stock,2026-02-25,2026-03-21
+INV01940,P0094,Nail Polish Set,Beauty & Personal Care,Bengaluru-WH3,155,20,In Stock,2026-02-04,2026-02-27
+INV01941,P0095,Face Mask Sheet Pack,Beauty & Personal Care,Pune-WH8,162,50,In Stock,2026-06-21,2026-07-23
+INV01942,P0096,Building Blocks Set 500pc,Toys & Games,Chennai-WH7,73,50,In Stock,2026-07-15,2026-08-24
+INV01943,P0097,Remote Control Car,Toys & Games,Bengaluru-WH3,64,30,In Stock,2026-01-19,2026-02-22
+INV01944,P0098,Board Game Monopoly,Toys & Games,Hyderabad-WH5,64,20,In Stock,2026-07-26,2026-08-07
+INV01945,P0099,Puzzle 1000 Pieces,Toys & Games,Chennai-WH7,471,100,In Stock,2026-03-11,2026-04-12
+INV01946,P0100,Soft Toy Teddy Bear,Toys & Games,Lucknow-WH1,114,100,In Stock,2026-07-29,2026-09-12
+INV01947,P0101,Action Figure Set,Toys & Games,Kolkata-WH6,50,50,In Stock,2026-06-10,2026-06-26
+INV01948,P0102,Rubik's Cube,Toys & Games,Delhi-WH4,142,75,In Stock,2026-04-14,2026-05-11
+INV01949,P0103,Kids' Tricycle,Toys & Games,Bengaluru-WH3,33,75,Low Stock,2026-03-18,2026-04-21
+INV01950,P0104,Educational Learning Tablet,Toys & Games,Hyderabad-WH5,166,30,In Stock,2026-07-17,2026-08-07
+INV01951,P0105,Card Game UNO,Toys & Games,Mumbai-WH2,484,75,In Stock,2026-07-15,2026-08-08
+INV01952,P0106,Drone for Kids,Toys & Games,Kolkata-WH6,4,75,Low Stock,2026-01-12,2026-02-08
+INV01953,P0107,Art and Craft Kit,Toys & Games,Hyderabad-WH5,52,20,In Stock,2026-06-29,2026-07-19
+INV01954,P0108,Basmati Rice 5kg,Grocery,Pune-WH8,475,20,In Stock,2026-03-02,2026-03-27
+INV01955,P0109,Cooking Oil 1L,Grocery,Chennai-WH7,380,30,In Stock,2026-06-14,2026-06-27
+INV01956,P0110,Whole Wheat Atta 5kg,Grocery,Lucknow-WH1,484,75,In Stock,2026-05-23,2026-07-07
+INV01957,P0111,Toor Dal 1kg,Grocery,Lucknow-WH1,327,75,In Stock,2026-05-21,2026-06-24
+INV01958,P0112,Green Tea Bags 100pc,Grocery,Kolkata-WH6,231,75,In Stock,2026-01-17,2026-01-31
+INV01959,P0113,Instant Coffee 200g,Grocery,Delhi-WH4,7,50,Low Stock,2026-01-31,2026-02-27
+INV01960,P0114,Almonds 500g,Grocery,Hyderabad-WH5,327,50,In Stock,2026-05-09,2026-06-04
+INV01961,P0115,Honey 500g,Grocery,Pune-WH8,123,30,In Stock,2026-03-13,2026-04-03
+INV01962,P0116,Masala Tea 250g,Grocery,Kolkata-WH6,335,100,In Stock,2026-05-04,2026-05-26
+INV01963,P0117,Peanut Butter 1kg,Grocery,Chennai-WH7,388,100,In Stock,2026-05-06,2026-05-15
+INV01964,P0118,Olive Oil 500ml,Grocery,Mumbai-WH2,340,75,In Stock,2026-05-12,2026-06-11
+INV01965,P0119,Breakfast Cereal 500g,Grocery,Bengaluru-WH3,428,50,In Stock,2026-03-06,2026-03-17
+INV01966,P0120,Car Vacuum Cleaner,Automotive,Pune-WH8,408,50,In Stock,2026-01-16,2026-02-08
+INV01967,P0121,Car Phone Holder,Automotive,Lucknow-WH1,407,100,In Stock,2026-02-27,2026-04-05
+INV01968,P0122,Engine Oil 1L,Automotive,Lucknow-WH1,42,20,In Stock,2026-05-16,2026-06-12
+INV01969,P0123,Car Seat Cover Set,Automotive,Chennai-WH7,285,100,In Stock,2026-07-01,2026-08-05
+INV01970,P0124,Tyre Inflator Portable,Automotive,Hyderabad-WH5,329,20,In Stock,2026-07-11,2026-08-09
+INV01971,P0125,Car Dashboard Camera,Automotive,Bengaluru-WH3,289,20,In Stock,2026-03-28,2026-04-26
+INV01972,P0126,Bike Helmet,Automotive,Lucknow-WH1,306,50,In Stock,2026-05-07,2026-06-19
+INV01973,P0127,Car Air Freshener,Automotive,Bengaluru-WH3,257,20,In Stock,2026-05-19,2026-06-12
+INV01974,P0128,Car Floor Mats,Automotive,Pune-WH8,373,30,In Stock,2026-04-13,2026-05-15
+INV01975,P0129,Jumper Cables Heavy Duty,Automotive,Lucknow-WH1,203,30,In Stock,2026-07-12,2026-08-26
+INV01976,P0130,Bike Cover Waterproof,Automotive,Bengaluru-WH3,147,20,In Stock,2026-04-23,2026-05-06
+INV01977,P0131,Digital Blood Pressure Monitor,Health & Wellness,Mumbai-WH2,305,50,In Stock,2026-03-13,2026-03-22
+INV01978,P0132,Multivitamin Tablets 60ct,Health & Wellness,Chennai-WH7,90,75,In Stock,2026-05-15,2026-05-23
+INV01979,P0133,Whey Protein 1kg,Health & Wellness,Lucknow-WH1,201,100,In Stock,2026-07-27,2026-08-15
+INV01980,P0134,Digital Thermometer,Health & Wellness,Mumbai-WH2,390,20,In Stock,2026-02-11,2026-02-25
+INV01981,P0135,Pulse Oximeter,Health & Wellness,Pune-WH8,479,100,In Stock,2026-03-30,2026-05-14
+INV01982,P0136,Omega-3 Fish Oil Capsules,Health & Wellness,Bengaluru-WH3,449,100,In Stock,2026-02-11,2026-02-28
+INV01983,P0137,First Aid Kit,Health & Wellness,Delhi-WH4,123,20,In Stock,2026-02-20,2026-03-20
+INV01984,P0138,Weighing Scale Digital,Health & Wellness,Chennai-WH7,248,75,In Stock,2026-02-08,2026-03-09
+INV01985,P0139,Hand Sanitizer 500ml,Health & Wellness,Lucknow-WH1,422,30,In Stock,2026-05-16,2026-06-14
+INV01986,P0140,N95 Face Masks Pack of 20,Health & Wellness,Chennai-WH7,63,75,Low Stock,2026-02-17,2026-03-25
+INV01987,P0141,Knee Support Brace,Health & Wellness,Mumbai-WH2,490,50,In Stock,2026-01-27,2026-02-15
+INV01988,P0142,Immunity Booster Tablets,Health & Wellness,Hyderabad-WH5,405,30,In Stock,2026-05-11,2026-06-18
+INV01989,P0001,Echo Dot (5th Gen),Electronics,Delhi-WH4,73,30,In Stock,2026-03-25,2026-05-02
+INV01990,P0002,Fire TV Stick 4K Max,Electronics,Delhi-WH4,358,75,In Stock,2026-03-10,2026-03-28
+INV01991,P0003,Wireless Bluetooth Earbuds,Electronics,Mumbai-WH2,346,50,In Stock,2026-07-07,2026-07-23
+INV01992,P0004,Noise Cancelling Headphones,Electronics,Lucknow-WH1,311,50,In Stock,2026-02-20,2026-03-01
+INV01993,P0005,27-inch Full HD Monitor,Electronics,Pune-WH8,304,30,In Stock,2026-05-07,2026-05-30
+INV01994,P0006,Mechanical Gaming Keyboard,Electronics,Mumbai-WH2,189,100,In Stock,2026-04-30,2026-05-11
+INV01995,P0007,Wireless Mouse,Electronics,Hyderabad-WH5,73,50,In Stock,2026-01-16,2026-02-13
+INV01996,P0008,Portable Power Bank 20000mAh,Electronics,Bengaluru-WH3,339,50,In Stock,2026-03-02,2026-03-09
+INV01997,P0009,Smartwatch Series 5,Electronics,Kolkata-WH6,183,100,In Stock,2026-05-09,2026-06-16
+INV01998,P0010,Bluetooth Speaker,Electronics,Delhi-WH4,202,50,In Stock,2026-06-24,2026-07-12
+INV01999,P0011,65W Fast Charger,Electronics,Pune-WH8,107,75,In Stock,2026-06-02,2026-07-01
+INV02000,P0012,USB-C Hub Adapter,Electronics,Pune-WH8,76,30,In Stock,2026-05-17,2026-05-30

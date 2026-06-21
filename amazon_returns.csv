@@ -1,0 +1,2001 @@
+order_id,user_id,return_request_date,reason,refund_amount,refund_status
+ORD385853,U1588,2026-02-19,Late delivery - no longer needed,12585.88,Refunded
+ORD766959,U1708,2026-02-11,Size/fit issue,804.62,Refunded
+ORD708325,U1431,2026-05-25,Wrong item delivered,1720.91,Refunded
+ORD866667,U1385,2026-06-01,Better price found elsewhere,1296.0,Processing
+ORD965464,U1291,2026-02-04,Product damaged on arrival,645.73,Refunded
+ORD659877,U1663,2026-05-09,Changed my mind,56756.19,Refunded
+ORD414367,U1106,2026-01-18,Quality not as expected,10479.57,Processing
+ORD216890,U1420,2026-07-01,Size/fit issue,16894.95,Pending Pickup
+ORD513734,U1479,2026-08-08,Product damaged on arrival,6343.32,Processing
+ORD438270,U1420,2026-01-25,Missing parts/accessories,477.73,Pending Pickup
+ORD454907,U1472,2026-02-13,Quality not as expected,878.56,Processing
+ORD897143,U1778,2026-05-22,Missing parts/accessories,4396.85,Refunded
+ORD698338,U1755,2026-04-06,Item defective/not working,2074.41,Refunded
+ORD233350,U1237,2026-05-09,Size/fit issue,434.74,Processing
+ORD845702,U1255,2026-04-04,Changed my mind,1478.38,Processing
+ORD627953,U1589,2026-02-15,Wrong item delivered,10055.74,Refunded
+ORD578938,U1304,2026-02-26,Did not match product description,4539.21,Refunded
+ORD409329,U1783,2026-02-17,Size/fit issue,2215.24,Refunded
+ORD156413,U1089,2026-06-11,Late delivery - no longer needed,5834.0,Refunded
+ORD586950,U1464,2026-05-02,Item defective/not working,960.63,Refunded
+ORD571359,U1414,2026-08-10,Missing parts/accessories,5167.4,Refunded
+ORD685073,U1652,2026-04-18,Item defective/not working,578.61,Refunded
+ORD132826,U1555,2026-07-23,Size/fit issue,10221.97,Processing
+ORD642807,U1344,2026-06-18,Item defective/not working,7014.05,Processing
+ORD672549,U1206,2026-03-24,Item defective/not working,769.94,Refunded
+ORD984325,U1746,2026-06-17,Late delivery - no longer needed,2819.17,Refunded
+ORD830779,U1002,2026-07-07,Better price found elsewhere,2734.44,Refunded
+ORD551393,U1278,2026-02-09,Product damaged on arrival,10599.07,Refunded
+ORD437406,U1229,2026-03-19,Late delivery - no longer needed,3657.36,Processing
+ORD110025,U1365,2026-08-04,Missing parts/accessories,4909.75,Processing
+ORD199096,U1572,2026-06-29,Changed my mind,4595.88,Processing
+ORD982706,U1646,2026-05-26,Wrong item delivered,14217.56,Pending Pickup
+ORD399230,U1400,2026-03-31,Missing parts/accessories,51250.47,Pending Pickup
+ORD640483,U1498,2026-04-16,Better price found elsewhere,922.48,Pending Pickup
+ORD418972,U1632,2026-07-07,Size/fit issue,6875.9,Processing
+ORD735401,U1404,2026-06-13,Wrong item delivered,10307.91,Refunded
+ORD249652,U1784,2026-03-24,Did not match product description,3814.5,Refunded
+ORD766791,U1282,2026-04-16,Did not match product description,608.9,Processing
+ORD305829,U1094,2026-08-03,Changed my mind,653.41,Refunded
+ORD794371,U1325,2026-04-04,Missing parts/accessories,2784.82,Refunded
+ORD173697,U1462,2026-06-23,Better price found elsewhere,3273.76,Refunded
+ORD612036,U1189,2026-05-26,Changed my mind,53517.64,Refunded
+ORD984826,U1570,2026-04-22,Changed my mind,4730.52,Refunded
+ORD884742,U1405,2026-01-17,Better price found elsewhere,68701.77,Refunded
+ORD390718,U1717,2026-05-28,Wrong item delivered,2730.82,Refunded
+ORD951424,U1122,2026-05-15,Item defective/not working,884.99,Refunded
+ORD542521,U1384,2026-01-16,Wrong item delivered,6138.9,Refunded
+ORD416378,U1742,2026-02-26,Missing parts/accessories,1763.55,Processing
+ORD609881,U1797,2026-07-16,Missing parts/accessories,2581.55,Pending Pickup
+ORD604223,U1101,2026-03-10,Late delivery - no longer needed,814.4,Pending Pickup
+ORD772675,U1034,2026-01-24,Better price found elsewhere,1286.36,Refunded
+ORD349017,U1378,2026-06-24,Wrong item delivered,163987.63,Processing
+ORD135867,U1637,2026-06-17,Wrong item delivered,5856.85,Refunded
+ORD119024,U1063,2026-02-11,Item defective/not working,1949.58,Processing
+ORD138611,U1285,2026-01-27,Changed my mind,4242.97,Refunded
+ORD426684,U1672,2026-06-03,Wrong item delivered,2655.15,Refunded
+ORD222976,U1319,2026-02-09,Changed my mind,4290.18,Pending Pickup
+ORD912790,U1081,2026-04-25,Quality not as expected,54221.57,Refunded
+ORD346310,U1396,2026-05-07,Quality not as expected,2262.89,Processing
+ORD964036,U1330,2026-05-20,Size/fit issue,17667.57,Refunded
+ORD438586,U1736,2026-08-02,Did not match product description,3548.56,Processing
+ORD666413,U1340,2026-01-24,Changed my mind,2484.81,Refunded
+ORD771626,U1665,2026-05-09,Item defective/not working,25813.95,Refunded
+ORD452517,U1611,2026-06-22,Did not match product description,6364.97,Refunded
+ORD171163,U1167,2026-05-26,Product damaged on arrival,4336.44,Refunded
+ORD201972,U1394,2026-01-13,Changed my mind,14264.9,Pending Pickup
+ORD804233,U1489,2026-05-04,Item defective/not working,6617.28,Pending Pickup
+ORD967365,U1133,2026-06-25,Missing parts/accessories,734.78,Pending Pickup
+ORD428459,U1025,2026-07-08,Better price found elsewhere,1480.83,Refunded
+ORD791715,U1504,2026-05-21,Missing parts/accessories,8561.08,Processing
+ORD893547,U1043,2026-02-04,Size/fit issue,6451.06,Processing
+ORD422181,U1276,2026-03-05,Did not match product description,558.36,Refunded
+ORD948947,U1142,2026-02-20,Better price found elsewhere,421.45,Refunded
+ORD802935,U1100,2026-03-20,Late delivery - no longer needed,7891.9,Refunded
+ORD295413,U1345,2026-03-20,Better price found elsewhere,12510.4,Processing
+ORD315624,U1246,2026-02-25,Size/fit issue,9418.68,Pending Pickup
+ORD315150,U1625,2026-04-05,Better price found elsewhere,5470.2,Pending Pickup
+ORD559518,U1283,2026-07-25,Product damaged on arrival,12559.85,Refunded
+ORD794686,U1460,2026-06-30,Quality not as expected,46568.09,Processing
+ORD168540,U1487,2026-02-26,Did not match product description,4057.41,Refunded
+ORD961784,U1594,2026-07-20,Quality not as expected,38773.18,Refunded
+ORD398889,U1436,2026-02-11,Size/fit issue,2538.81,Processing
+ORD164714,U1270,2026-07-10,Quality not as expected,388.77,Processing
+ORD715354,U1740,2026-04-28,Better price found elsewhere,7536.8,Refunded
+ORD114159,U1519,2026-06-14,Better price found elsewhere,26302.92,Pending Pickup
+ORD450311,U1773,2026-05-09,Quality not as expected,13138.08,Processing
+ORD187785,U1649,2026-02-25,Changed my mind,1774.45,Processing
+ORD576342,U1379,2026-01-11,Size/fit issue,10600.31,Processing
+ORD810694,U1574,2026-05-16,Better price found elsewhere,7302.91,Processing
+ORD925455,U1234,2026-04-30,Wrong item delivered,2123.15,Processing
+ORD633757,U1279,2026-02-26,Item defective/not working,218866.11,Processing
+ORD506284,U1105,2026-07-09,Did not match product description,2978.77,Refunded
+ORD975355,U1288,2026-03-16,Late delivery - no longer needed,3494.04,Refunded
+ORD207377,U1771,2026-08-06,Item defective/not working,13163.77,Refunded
+ORD590230,U1116,2026-07-30,Size/fit issue,4546.05,Pending Pickup
+ORD837600,U1009,2026-02-26,Wrong item delivered,16140.53,Refunded
+ORD574489,U1032,2026-07-30,Item defective/not working,938.84,Pending Pickup
+ORD240013,U1286,2026-07-27,Size/fit issue,6351.88,Processing
+ORD453545,U1296,2026-04-23,Quality not as expected,33405.13,Refunded
+ORD818102,U1470,2026-05-07,Quality not as expected,10973.55,Refunded
+ORD446782,U1112,2026-07-07,Product damaged on arrival,2502.42,Refunded
+ORD863783,U1378,2026-06-10,Quality not as expected,2004.78,Pending Pickup
+ORD445356,U1656,2026-03-23,Size/fit issue,4803.81,Processing
+ORD309594,U1278,2026-07-01,Did not match product description,2431.36,Refunded
+ORD420013,U1252,2026-04-10,Size/fit issue,39779.56,Refunded
+ORD357667,U1278,2026-03-04,Wrong item delivered,5212.67,Refunded
+ORD729294,U1460,2026-07-26,Item defective/not working,480.72,Pending Pickup
+ORD877447,U1173,2026-03-05,Wrong item delivered,4722.96,Processing
+ORD297791,U1148,2026-07-08,Late delivery - no longer needed,1993.68,Refunded
+ORD830779,U1002,2026-07-11,Late delivery - no longer needed,2721.92,Refunded
+ORD204415,U1728,2026-08-01,Product damaged on arrival,2879.51,Refunded
+ORD127669,U1481,2026-07-06,Product damaged on arrival,3342.68,Refunded
+ORD605339,U1437,2026-02-18,Late delivery - no longer needed,16821.92,Processing
+ORD219593,U1185,2026-05-08,Wrong item delivered,2371.73,Refunded
+ORD338079,U1340,2026-06-23,Did not match product description,11545.62,Refunded
+ORD169917,U1073,2026-07-22,Item defective/not working,18275.57,Refunded
+ORD674105,U1249,2026-02-23,Missing parts/accessories,6768.03,Refunded
+ORD876629,U1278,2026-04-26,Wrong item delivered,2721.99,Processing
+ORD480181,U1602,2026-03-18,Quality not as expected,216.15,Refunded
+ORD346437,U1549,2026-02-24,Missing parts/accessories,4831.1,Refunded
+ORD748541,U1775,2026-03-14,Changed my mind,476.15,Pending Pickup
+ORD293674,U1527,2026-05-05,Size/fit issue,52034.6,Refunded
+ORD104115,U1135,2026-01-28,Quality not as expected,3646.88,Refunded
+ORD165204,U1128,2026-04-26,Changed my mind,3398.21,Refunded
+ORD287615,U1157,2026-01-19,Changed my mind,12227.91,Processing
+ORD210906,U1109,2026-06-03,Changed my mind,3086.24,Refunded
+ORD868089,U1622,2026-06-08,Size/fit issue,12906.96,Refunded
+ORD471528,U1127,2026-01-19,Item defective/not working,10782.75,Refunded
+ORD576592,U1485,2026-06-12,Quality not as expected,6012.82,Pending Pickup
+ORD177227,U1091,2026-03-05,Product damaged on arrival,153792.76,Refunded
+ORD618972,U1195,2026-06-21,Late delivery - no longer needed,882.44,Processing
+ORD248549,U1020,2026-03-17,Size/fit issue,12050.37,Refunded
+ORD182289,U1799,2026-05-07,Late delivery - no longer needed,72482.69,Refunded
+ORD852459,U1283,2026-07-06,Missing parts/accessories,4071.67,Refunded
+ORD161705,U1183,2026-06-01,Size/fit issue,12180.2,Processing
+ORD276135,U1360,2026-06-27,Wrong item delivered,232.97,Refunded
+ORD873876,U1647,2026-06-22,Quality not as expected,7270.67,Refunded
+ORD491344,U1616,2026-01-20,Wrong item delivered,1864.68,Refunded
+ORD149517,U1433,2026-03-27,Did not match product description,786.2,Refunded
+ORD238353,U1526,2026-05-17,Late delivery - no longer needed,3592.72,Refunded
+ORD729286,U1080,2026-06-11,Product damaged on arrival,35494.45,Processing
+ORD750160,U1724,2026-04-07,Better price found elsewhere,10100.07,Pending Pickup
+ORD537582,U1060,2026-01-07,Late delivery - no longer needed,19913.61,Pending Pickup
+ORD414367,U1106,2026-01-30,Product damaged on arrival,10291.26,Processing
+ORD215339,U1012,2026-05-11,Quality not as expected,4417.87,Refunded
+ORD579710,U1414,2026-07-16,Quality not as expected,5748.03,Refunded
+ORD160584,U1725,2026-05-07,Size/fit issue,5542.36,Refunded
+ORD537734,U1375,2026-06-26,Changed my mind,3472.0,Refunded
+ORD422439,U1275,2026-01-22,Wrong item delivered,21735.52,Refunded
+ORD246318,U1318,2026-03-30,Quality not as expected,5784.6,Refunded
+ORD779587,U1693,2026-04-06,Did not match product description,58453.14,Processing
+ORD143267,U1384,2026-05-04,Product damaged on arrival,1940.61,Refunded
+ORD855649,U1139,2026-02-16,Quality not as expected,36666.91,Processing
+ORD229592,U1466,2026-06-05,Missing parts/accessories,4990.14,Refunded
+ORD528620,U1007,2026-07-26,Quality not as expected,762.19,Pending Pickup
+ORD517082,U1164,2026-07-17,Product damaged on arrival,6804.36,Pending Pickup
+ORD258197,U1203,2026-05-17,Wrong item delivered,192.25,Processing
+ORD243970,U1008,2026-05-29,Did not match product description,27795.88,Pending Pickup
+ORD161705,U1183,2026-05-31,Product damaged on arrival,12044.51,Refunded
+ORD506988,U1716,2026-03-18,Changed my mind,7636.14,Processing
+ORD649217,U1458,2026-08-10,Late delivery - no longer needed,5603.28,Processing
+ORD283095,U1606,2026-02-27,Changed my mind,1794.54,Refunded
+ORD451678,U1255,2026-07-10,Better price found elsewhere,2282.71,Refunded
+ORD345265,U1772,2026-08-03,Changed my mind,2761.69,Processing
+ORD888643,U1502,2026-04-29,Size/fit issue,427.09,Processing
+ORD151685,U1764,2026-01-11,Late delivery - no longer needed,6208.98,Processing
+ORD469922,U1503,2026-03-28,Wrong item delivered,1687.03,Processing
+ORD507539,U1410,2026-03-03,Missing parts/accessories,2758.48,Refunded
+ORD953087,U1178,2026-02-19,Size/fit issue,11582.71,Refunded
+ORD399421,U1379,2026-06-13,Quality not as expected,125611.35,Refunded
+ORD453553,U1230,2026-04-26,Better price found elsewhere,40146.81,Pending Pickup
+ORD942956,U1203,2026-02-20,Changed my mind,908.7,Pending Pickup
+ORD243954,U1736,2026-06-20,Size/fit issue,18375.63,Refunded
+ORD627899,U1017,2026-07-28,Item defective/not working,8493.14,Refunded
+ORD476170,U1547,2026-05-19,Size/fit issue,528.58,Refunded
+ORD903578,U1329,2026-04-27,Did not match product description,1488.38,Processing
+ORD768938,U1648,2026-04-26,Quality not as expected,3818.81,Refunded
+ORD556064,U1590,2026-03-25,Changed my mind,14996.19,Refunded
+ORD205389,U1455,2026-01-19,Better price found elsewhere,5675.57,Refunded
+ORD500141,U1444,2026-06-15,Did not match product description,15022.28,Processing
+ORD861938,U1254,2026-06-29,Item defective/not working,813.24,Refunded
+ORD481770,U1032,2026-04-14,Size/fit issue,2916.93,Processing
+ORD609916,U1127,2026-02-22,Quality not as expected,4869.04,Refunded
+ORD434029,U1714,2026-06-25,Changed my mind,748.78,Refunded
+ORD211136,U1047,2026-06-25,Item defective/not working,174.12,Refunded
+ORD809724,U1611,2026-05-17,Quality not as expected,2992.84,Refunded
+ORD793304,U1512,2026-06-16,Changed my mind,1494.14,Refunded
+ORD103703,U1507,2026-06-29,Better price found elsewhere,2943.44,Processing
+ORD793304,U1512,2026-06-18,Product damaged on arrival,1515.94,Processing
+ORD531414,U1700,2026-06-12,Missing parts/accessories,2924.56,Refunded
+ORD861512,U1414,2026-05-23,Did not match product description,14182.1,Processing
+ORD465994,U1622,2026-04-02,Better price found elsewhere,1786.3,Refunded
+ORD604752,U1271,2026-04-29,Changed my mind,5856.85,Refunded
+ORD238599,U1255,2026-06-15,Wrong item delivered,12489.65,Refunded
+ORD808915,U1539,2026-04-22,Size/fit issue,56122.75,Refunded
+ORD182268,U1275,2026-01-24,Quality not as expected,7135.14,Pending Pickup
+ORD842216,U1623,2026-04-03,Better price found elsewhere,2216.86,Pending Pickup
+ORD143247,U1097,2026-01-21,Changed my mind,19593.93,Pending Pickup
+ORD186226,U1114,2026-07-29,Product damaged on arrival,1600.6,Refunded
+ORD859581,U1585,2026-01-20,Better price found elsewhere,10515.24,Refunded
+ORD278612,U1142,2026-02-24,Quality not as expected,2160.53,Refunded
+ORD914027,U1191,2026-03-29,Missing parts/accessories,713.6,Refunded
+ORD760173,U1733,2026-07-01,Changed my mind,4985.09,Refunded
+ORD130956,U1755,2026-05-25,Product damaged on arrival,3576.46,Refunded
+ORD265494,U1747,2026-06-28,Item defective/not working,4123.7,Processing
+ORD344146,U1054,2026-02-12,Product damaged on arrival,10078.51,Pending Pickup
+ORD609774,U1187,2026-06-07,Late delivery - no longer needed,116.48,Refunded
+ORD326231,U1035,2026-05-14,Product damaged on arrival,8487.1,Pending Pickup
+ORD725991,U1228,2026-06-25,Late delivery - no longer needed,15556.38,Processing
+ORD646172,U1694,2026-07-02,Wrong item delivered,5285.94,Refunded
+ORD167648,U1063,2026-04-25,Late delivery - no longer needed,27878.77,Refunded
+ORD104487,U1010,2026-07-13,Late delivery - no longer needed,3400.14,Refunded
+ORD203245,U1350,2026-06-27,Did not match product description,1098.51,Refunded
+ORD120480,U1784,2026-04-18,Item defective/not working,1689.96,Refunded
+ORD702673,U1622,2026-07-12,Size/fit issue,2433.5,Refunded
+ORD182071,U1343,2026-03-14,Did not match product description,12756.46,Refunded
+ORD191565,U1570,2026-04-02,Item defective/not working,4558.06,Refunded
+ORD638167,U1641,2026-05-24,Product damaged on arrival,12100.17,Pending Pickup
+ORD835069,U1690,2026-07-04,Product damaged on arrival,11111.71,Refunded
+ORD900122,U1099,2026-02-14,Changed my mind,2116.52,Refunded
+ORD565497,U1648,2026-07-08,Better price found elsewhere,1688.12,Pending Pickup
+ORD671286,U1300,2026-03-16,Quality not as expected,1384.98,Pending Pickup
+ORD677079,U1390,2026-06-04,Did not match product description,204310.88,Refunded
+ORD371442,U1119,2026-05-06,Quality not as expected,20028.38,Refunded
+ORD850435,U1377,2026-06-12,Late delivery - no longer needed,1572.71,Pending Pickup
+ORD155130,U1262,2026-08-09,Size/fit issue,126.02,Pending Pickup
+ORD676546,U1030,2026-02-09,Better price found elsewhere,9317.9,Refunded
+ORD870269,U1787,2026-04-21,Quality not as expected,3080.85,Refunded
+ORD406822,U1586,2026-05-03,Changed my mind,16105.14,Refunded
+ORD500913,U1401,2026-06-15,Product damaged on arrival,3488.48,Refunded
+ORD148675,U1665,2026-02-22,Item defective/not working,30087.91,Refunded
+ORD739548,U1565,2026-02-22,Quality not as expected,16597.5,Processing
+ORD110644,U1530,2026-05-11,Item defective/not working,1275.69,Refunded
+ORD973038,U1299,2026-06-21,Did not match product description,8338.68,Refunded
+ORD449103,U1464,2026-07-24,Late delivery - no longer needed,1276.47,Pending Pickup
+ORD782132,U1155,2026-07-05,Size/fit issue,5612.47,Refunded
+ORD799305,U1738,2026-04-23,Did not match product description,2229.12,Refunded
+ORD674338,U1734,2026-06-02,Item defective/not working,329719.53,Refunded
+ORD513160,U1607,2026-04-28,Late delivery - no longer needed,3340.24,Refunded
+ORD261564,U1072,2026-06-05,Wrong item delivered,1166.97,Processing
+ORD195808,U1401,2026-06-09,Item defective/not working,4314.92,Processing
+ORD695994,U1796,2026-01-27,Better price found elsewhere,59828.45,Refunded
+ORD457705,U1633,2026-05-16,Changed my mind,3708.69,Refunded
+ORD808915,U1539,2026-04-21,Item defective/not working,50439.56,Processing
+ORD748419,U1118,2026-01-15,Changed my mind,11850.93,Refunded
+ORD120158,U1284,2026-06-26,Quality not as expected,5972.89,Refunded
+ORD231465,U1549,2026-03-17,Late delivery - no longer needed,4111.59,Refunded
+ORD358505,U1609,2026-03-28,Product damaged on arrival,14231.12,Refunded
+ORD771126,U1551,2026-03-27,Changed my mind,1574.45,Refunded
+ORD314081,U1376,2026-07-10,Size/fit issue,7651.6,Processing
+ORD804233,U1489,2026-04-23,Late delivery - no longer needed,6308.4,Refunded
+ORD433713,U1698,2026-07-10,Size/fit issue,405.45,Refunded
+ORD409477,U1209,2026-02-02,Product damaged on arrival,1966.35,Processing
+ORD248549,U1020,2026-03-13,Better price found elsewhere,11451.42,Refunded
+ORD286967,U1293,2026-04-26,Product damaged on arrival,3324.42,Refunded
+ORD521943,U1292,2026-04-26,Product damaged on arrival,441.27,Refunded
+ORD697712,U1627,2026-08-05,Item defective/not working,1323.12,Pending Pickup
+ORD684900,U1786,2026-04-11,Size/fit issue,4646.39,Refunded
+ORD740349,U1491,2026-07-27,Quality not as expected,43732.76,Refunded
+ORD141156,U1021,2026-04-24,Wrong item delivered,10771.13,Processing
+ORD227153,U1250,2026-05-28,Late delivery - no longer needed,479.56,Processing
+ORD553214,U1391,2026-02-15,Product damaged on arrival,4089.86,Refunded
+ORD327315,U1278,2026-05-10,Changed my mind,215.68,Refunded
+ORD419439,U1097,2026-02-26,Better price found elsewhere,1684.38,Pending Pickup
+ORD802387,U1226,2026-05-13,Missing parts/accessories,2356.3,Processing
+ORD740479,U1059,2026-01-17,Did not match product description,10245.66,Refunded
+ORD741684,U1490,2026-03-11,Size/fit issue,20627.15,Refunded
+ORD559518,U1283,2026-07-22,Wrong item delivered,13063.35,Processing
+ORD981549,U1661,2026-05-15,Wrong item delivered,3130.76,Refunded
+ORD974994,U1738,2026-06-20,Changed my mind,665.5,Refunded
+ORD637087,U1383,2026-04-02,Did not match product description,5676.48,Pending Pickup
+ORD302333,U1447,2026-02-22,Changed my mind,8422.94,Refunded
+ORD818730,U1690,2026-04-12,Size/fit issue,68706.43,Pending Pickup
+ORD981979,U1259,2026-07-04,Product damaged on arrival,1597.7,Processing
+ORD748758,U1555,2026-05-29,Quality not as expected,13068.26,Refunded
+ORD940231,U1022,2026-04-21,Product damaged on arrival,1032.11,Refunded
+ORD501344,U1510,2026-03-04,Product damaged on arrival,3349.04,Pending Pickup
+ORD946214,U1016,2026-02-24,Better price found elsewhere,25716.67,Refunded
+ORD536218,U1090,2026-02-17,Did not match product description,1500.4,Processing
+ORD953154,U1389,2026-01-27,Missing parts/accessories,7008.19,Pending Pickup
+ORD642807,U1344,2026-06-20,Wrong item delivered,7321.54,Refunded
+ORD126702,U1644,2026-04-09,Better price found elsewhere,5041.33,Refunded
+ORD708352,U1512,2026-04-09,Missing parts/accessories,1495.25,Pending Pickup
+ORD744252,U1344,2026-06-10,Better price found elsewhere,34018.29,Pending Pickup
+ORD611725,U1424,2026-05-15,Better price found elsewhere,484.84,Processing
+ORD806733,U1535,2026-03-24,Late delivery - no longer needed,2700.39,Refunded
+ORD461120,U1459,2026-03-13,Missing parts/accessories,25019.92,Refunded
+ORD911288,U1693,2026-06-01,Changed my mind,6029.15,Refunded
+ORD734519,U1135,2026-02-14,Missing parts/accessories,10122.02,Processing
+ORD638176,U1491,2026-05-20,Wrong item delivered,1419.47,Pending Pickup
+ORD476354,U1364,2026-02-17,Late delivery - no longer needed,22657.9,Refunded
+ORD434721,U1257,2026-03-18,Quality not as expected,2059.41,Refunded
+ORD465400,U1346,2026-08-03,Better price found elsewhere,653.99,Pending Pickup
+ORD857155,U1137,2026-01-29,Did not match product description,6963.24,Pending Pickup
+ORD266926,U1023,2026-05-15,Late delivery - no longer needed,5146.44,Refunded
+ORD765047,U1375,2026-01-14,Late delivery - no longer needed,7393.4,Refunded
+ORD984384,U1145,2026-04-13,Size/fit issue,2811.47,Pending Pickup
+ORD359433,U1617,2026-01-12,Size/fit issue,13952.16,Pending Pickup
+ORD804233,U1489,2026-04-30,Quality not as expected,6577.72,Refunded
+ORD629315,U1268,2026-05-25,Item defective/not working,15756.17,Refunded
+ORD286657,U1246,2026-02-22,Item defective/not working,2509.54,Processing
+ORD769915,U1230,2026-07-07,Changed my mind,4854.04,Refunded
+ORD419382,U1071,2026-05-16,Late delivery - no longer needed,3816.64,Refunded
+ORD778661,U1019,2026-04-18,Did not match product description,7564.58,Pending Pickup
+ORD840204,U1294,2026-04-22,Item defective/not working,1559.71,Refunded
+ORD851763,U1182,2026-07-07,Size/fit issue,305.48,Refunded
+ORD226036,U1162,2026-01-23,Item defective/not working,4758.55,Processing
+ORD198690,U1173,2026-04-15,Better price found elsewhere,8290.39,Refunded
+ORD980537,U1461,2026-08-04,Changed my mind,830.41,Refunded
+ORD744357,U1456,2026-02-27,Did not match product description,7820.44,Refunded
+ORD622937,U1237,2026-03-07,Changed my mind,49722.92,Refunded
+ORD565240,U1532,2026-03-21,Late delivery - no longer needed,5066.26,Refunded
+ORD352067,U1421,2026-06-21,Did not match product description,7431.17,Processing
+ORD222588,U1602,2026-04-23,Changed my mind,6377.86,Refunded
+ORD251670,U1269,2026-06-29,Missing parts/accessories,7757.05,Refunded
+ORD445623,U1795,2026-07-01,Better price found elsewhere,2424.16,Refunded
+ORD684492,U1068,2026-07-18,Changed my mind,11769.32,Refunded
+ORD353411,U1432,2026-03-05,Did not match product description,3967.08,Refunded
+ORD499731,U1004,2026-06-11,Missing parts/accessories,367.42,Refunded
+ORD676991,U1714,2026-06-22,Wrong item delivered,7293.5,Pending Pickup
+ORD411526,U1267,2026-06-08,Quality not as expected,7774.59,Processing
+ORD170012,U1645,2026-03-05,Item defective/not working,23962.29,Processing
+ORD132826,U1555,2026-07-18,Changed my mind,10651.06,Refunded
+ORD570102,U1446,2026-01-13,Better price found elsewhere,9575.7,Processing
+ORD151610,U1204,2026-04-09,Better price found elsewhere,4247.74,Refunded
+ORD965464,U1291,2026-01-29,Missing parts/accessories,638.62,Refunded
+ORD512074,U1424,2026-05-03,Did not match product description,280.65,Processing
+ORD795931,U1473,2026-06-03,Missing parts/accessories,1374.45,Pending Pickup
+ORD374612,U1458,2026-06-21,Item defective/not working,1732.78,Pending Pickup
+ORD522521,U1758,2026-01-30,Item defective/not working,9716.71,Refunded
+ORD948947,U1142,2026-02-19,Wrong item delivered,395.51,Pending Pickup
+ORD229469,U1075,2026-02-05,Quality not as expected,1916.66,Refunded
+ORD946489,U1525,2026-06-27,Did not match product description,1726.85,Processing
+ORD328599,U1064,2026-08-12,Product damaged on arrival,26181.43,Refunded
+ORD655209,U1484,2026-03-14,Missing parts/accessories,29492.81,Pending Pickup
+ORD953087,U1178,2026-02-22,Item defective/not working,11283.39,Processing
+ORD621292,U1610,2026-05-05,Quality not as expected,3490.63,Pending Pickup
+ORD795000,U1376,2026-05-04,Better price found elsewhere,2087.2,Refunded
+ORD893596,U1060,2026-07-31,Product damaged on arrival,53009.02,Processing
+ORD594824,U1129,2026-03-17,Better price found elsewhere,113333.43,Refunded
+ORD665917,U1113,2026-01-12,Quality not as expected,3914.94,Refunded
+ORD176590,U1020,2026-02-19,Better price found elsewhere,3484.13,Processing
+ORD554196,U1771,2026-05-07,Changed my mind,5900.76,Refunded
+ORD227765,U1197,2026-04-11,Late delivery - no longer needed,3836.73,Refunded
+ORD349260,U1556,2026-04-14,Better price found elsewhere,11553.85,Refunded
+ORD535718,U1768,2026-02-09,Wrong item delivered,242169.66,Refunded
+ORD902434,U1277,2026-07-10,Quality not as expected,2866.17,Refunded
+ORD584184,U1096,2026-06-07,Wrong item delivered,686.36,Processing
+ORD408850,U1253,2026-02-13,Size/fit issue,13892.89,Processing
+ORD526638,U1512,2026-01-27,Missing parts/accessories,3378.26,Refunded
+ORD120002,U1056,2026-04-04,Better price found elsewhere,2276.97,Refunded
+ORD110025,U1365,2026-07-27,Wrong item delivered,4803.93,Refunded
+ORD856508,U1765,2026-03-07,Late delivery - no longer needed,15734.63,Pending Pickup
+ORD255863,U1797,2026-07-13,Late delivery - no longer needed,990.24,Refunded
+ORD393677,U1350,2026-05-05,Wrong item delivered,25321.74,Refunded
+ORD287619,U1049,2026-06-30,Did not match product description,39828.2,Processing
+ORD992644,U1245,2026-04-30,Better price found elsewhere,179.66,Pending Pickup
+ORD654876,U1403,2026-07-08,Item defective/not working,13273.27,Refunded
+ORD516721,U1435,2026-07-06,Changed my mind,6603.99,Pending Pickup
+ORD103380,U1726,2026-04-12,Better price found elsewhere,402.03,Refunded
+ORD532633,U1614,2026-07-15,Quality not as expected,986.97,Pending Pickup
+ORD698388,U1515,2026-06-23,Changed my mind,9796.68,Refunded
+ORD558007,U1523,2026-03-30,Quality not as expected,4659.73,Refunded
+ORD740098,U1517,2026-06-20,Quality not as expected,12994.51,Refunded
+ORD974043,U1493,2026-05-19,Product damaged on arrival,1388.49,Pending Pickup
+ORD610502,U1461,2026-06-13,Item defective/not working,2443.37,Pending Pickup
+ORD335149,U1640,2026-02-16,Quality not as expected,7544.22,Processing
+ORD790130,U1632,2026-02-24,Did not match product description,11149.2,Processing
+ORD566794,U1431,2026-05-30,Item defective/not working,766.1,Refunded
+ORD205461,U1176,2026-03-10,Better price found elsewhere,11880.88,Refunded
+ORD230889,U1172,2026-07-22,Quality not as expected,8169.49,Refunded
+ORD949438,U1258,2026-06-05,Size/fit issue,1005.44,Refunded
+ORD784302,U1447,2026-07-04,Quality not as expected,9388.0,Pending Pickup
+ORD419826,U1482,2026-03-21,Late delivery - no longer needed,5083.34,Processing
+ORD891062,U1551,2026-07-14,Did not match product description,573.53,Refunded
+ORD983993,U1618,2026-06-05,Late delivery - no longer needed,6104.27,Refunded
+ORD812453,U1333,2026-03-22,Product damaged on arrival,5822.17,Processing
+ORD106185,U1657,2026-01-26,Did not match product description,748.77,Processing
+ORD677022,U1188,2026-05-11,Size/fit issue,4606.94,Refunded
+ORD455584,U1538,2026-06-03,Product damaged on arrival,1452.35,Refunded
+ORD515490,U1267,2026-03-25,Size/fit issue,5569.43,Refunded
+ORD642277,U1169,2026-07-13,Changed my mind,5272.82,Pending Pickup
+ORD429059,U1697,2026-02-07,Product damaged on arrival,10440.11,Pending Pickup
+ORD970702,U1522,2026-01-16,Size/fit issue,3386.11,Processing
+ORD126293,U1768,2026-05-21,Changed my mind,146.98,Pending Pickup
+ORD104270,U1482,2026-06-15,Better price found elsewhere,2928.14,Refunded
+ORD531414,U1700,2026-06-10,Late delivery - no longer needed,2853.36,Processing
+ORD425498,U1231,2026-05-09,Did not match product description,1016.71,Refunded
+ORD180122,U1113,2026-06-04,Did not match product description,2796.13,Refunded
+ORD160174,U1590,2026-02-11,Did not match product description,5609.23,Refunded
+ORD249612,U1097,2026-05-18,Did not match product description,401679.08,Refunded
+ORD374546,U1652,2026-05-17,Size/fit issue,15859.03,Refunded
+ORD134294,U1409,2026-05-04,Size/fit issue,936.21,Refunded
+ORD640776,U1338,2026-06-10,Missing parts/accessories,3532.69,Refunded
+ORD813914,U1572,2026-04-10,Item defective/not working,380.84,Pending Pickup
+ORD867847,U1549,2026-05-10,Item defective/not working,12424.66,Processing
+ORD256562,U1560,2026-01-26,Size/fit issue,7007.49,Refunded
+ORD512504,U1496,2026-05-31,Better price found elsewhere,23287.56,Refunded
+ORD703879,U1166,2026-04-18,Changed my mind,44683.75,Processing
+ORD498343,U1258,2026-03-09,Item defective/not working,8567.64,Refunded
+ORD821576,U1054,2026-01-18,Wrong item delivered,19792.03,Refunded
+ORD698030,U1292,2026-02-15,Late delivery - no longer needed,1481.91,Refunded
+ORD784532,U1377,2026-02-12,Product damaged on arrival,6488.38,Pending Pickup
+ORD148307,U1397,2026-02-15,Wrong item delivered,3254.72,Refunded
+ORD854121,U1559,2026-03-05,Late delivery - no longer needed,12411.06,Refunded
+ORD179922,U1559,2026-03-09,Changed my mind,627.03,Refunded
+ORD221183,U1455,2026-08-09,Did not match product description,1107.43,Refunded
+ORD947606,U1661,2026-05-18,Size/fit issue,15663.83,Refunded
+ORD874368,U1560,2026-05-17,Size/fit issue,9623.61,Pending Pickup
+ORD232461,U1276,2026-01-23,Wrong item delivered,3380.79,Refunded
+ORD389347,U1122,2026-06-01,Size/fit issue,1140.67,Processing
+ORD423793,U1524,2026-06-18,Size/fit issue,8578.68,Pending Pickup
+ORD147064,U1050,2026-07-18,Missing parts/accessories,897.75,Refunded
+ORD898868,U1567,2026-02-10,Late delivery - no longer needed,11073.25,Refunded
+ORD300053,U1434,2026-01-23,Changed my mind,391.89,Refunded
+ORD432490,U1031,2026-03-26,Did not match product description,45531.76,Pending Pickup
+ORD581126,U1188,2026-03-06,Missing parts/accessories,9050.5,Refunded
+ORD185420,U1107,2026-07-27,Did not match product description,12690.0,Refunded
+ORD935297,U1712,2026-07-11,Late delivery - no longer needed,2682.37,Processing
+ORD792390,U1544,2026-08-07,Wrong item delivered,4527.01,Pending Pickup
+ORD458660,U1177,2026-03-04,Better price found elsewhere,1430.6,Refunded
+ORD947808,U1371,2026-03-04,Missing parts/accessories,7784.17,Refunded
+ORD259472,U1358,2026-08-04,Better price found elsewhere,389.72,Refunded
+ORD204364,U1650,2026-05-11,Did not match product description,21090.26,Refunded
+ORD160738,U1247,2026-05-23,Better price found elsewhere,4397.73,Pending Pickup
+ORD153922,U1420,2026-04-09,Late delivery - no longer needed,847.3,Pending Pickup
+ORD857155,U1137,2026-01-26,Quality not as expected,6938.38,Refunded
+ORD487401,U1718,2026-02-12,Quality not as expected,2082.91,Refunded
+ORD529267,U1089,2026-07-29,Item defective/not working,13279.41,Processing
+ORD205939,U1345,2026-07-13,Missing parts/accessories,15674.73,Refunded
+ORD813319,U1430,2026-01-23,Did not match product description,2613.73,Processing
+ORD123823,U1761,2026-05-31,Changed my mind,8189.02,Refunded
+ORD591638,U1467,2026-07-18,Quality not as expected,10436.17,Refunded
+ORD365503,U1600,2026-05-05,Did not match product description,8973.45,Pending Pickup
+ORD657019,U1110,2026-03-05,Product damaged on arrival,704.26,Pending Pickup
+ORD626306,U1503,2026-02-06,Changed my mind,4981.05,Processing
+ORD234193,U1142,2026-02-03,Late delivery - no longer needed,191.25,Refunded
+ORD583071,U1209,2026-04-21,Item defective/not working,72522.32,Pending Pickup
+ORD700534,U1117,2026-04-17,Late delivery - no longer needed,22889.38,Refunded
+ORD555194,U1493,2026-01-28,Quality not as expected,6991.12,Refunded
+ORD352382,U1048,2026-05-17,Quality not as expected,9761.24,Refunded
+ORD701195,U1625,2026-07-28,Missing parts/accessories,25195.75,Refunded
+ORD417710,U1743,2026-03-09,Product damaged on arrival,2628.71,Refunded
+ORD128962,U1248,2026-05-14,Wrong item delivered,10682.24,Refunded
+ORD921124,U1572,2026-04-20,Better price found elsewhere,1805.87,Refunded
+ORD787991,U1729,2026-03-14,Better price found elsewhere,2031.26,Processing
+ORD779587,U1693,2026-04-03,Did not match product description,54435.42,Refunded
+ORD905363,U1310,2026-06-29,Item defective/not working,28668.59,Pending Pickup
+ORD907816,U1304,2026-01-24,Changed my mind,8289.89,Refunded
+ORD833839,U1035,2026-05-18,Changed my mind,3172.71,Processing
+ORD449103,U1464,2026-08-03,Item defective/not working,1092.0,Processing
+ORD764920,U1119,2026-05-18,Quality not as expected,11874.65,Processing
+ORD978553,U1079,2026-05-30,Item defective/not working,152060.89,Refunded
+ORD156084,U1174,2026-05-14,Size/fit issue,7421.5,Refunded
+ORD414527,U1162,2026-02-07,Wrong item delivered,2270.22,Refunded
+ORD864670,U1024,2026-08-08,Size/fit issue,5711.73,Pending Pickup
+ORD119275,U1145,2026-03-11,Changed my mind,4980.45,Processing
+ORD690514,U1637,2026-05-28,Changed my mind,13088.19,Pending Pickup
+ORD143479,U1650,2026-04-17,Wrong item delivered,15618.24,Processing
+ORD999428,U1209,2026-07-13,Quality not as expected,842.11,Refunded
+ORD231425,U1742,2026-05-20,Quality not as expected,53407.72,Refunded
+ORD795812,U1750,2026-07-18,Missing parts/accessories,52250.28,Processing
+ORD446592,U1588,2026-05-26,Product damaged on arrival,1645.75,Processing
+ORD200757,U1390,2026-04-01,Wrong item delivered,4086.69,Refunded
+ORD175916,U1262,2026-05-09,Missing parts/accessories,6719.98,Refunded
+ORD644624,U1509,2026-03-18,Product damaged on arrival,9380.32,Pending Pickup
+ORD351877,U1410,2026-01-30,Quality not as expected,5533.52,Refunded
+ORD243628,U1524,2026-03-24,Size/fit issue,1020.66,Refunded
+ORD196334,U1569,2026-02-21,Size/fit issue,46592.7,Refunded
+ORD864989,U1089,2026-01-18,Product damaged on arrival,1794.96,Processing
+ORD285514,U1194,2026-06-14,Changed my mind,6848.97,Pending Pickup
+ORD298687,U1348,2026-01-31,Quality not as expected,1532.48,Refunded
+ORD182071,U1343,2026-03-23,Product damaged on arrival,13933.24,Processing
+ORD862287,U1377,2026-01-28,Did not match product description,4003.18,Pending Pickup
+ORD522868,U1235,2026-03-26,Size/fit issue,2660.05,Pending Pickup
+ORD869261,U1164,2026-04-24,Wrong item delivered,1494.58,Processing
+ORD226946,U1319,2026-03-24,Did not match product description,4096.36,Refunded
+ORD687508,U1720,2026-02-03,Better price found elsewhere,5678.73,Refunded
+ORD706799,U1605,2026-02-14,Quality not as expected,1862.8,Refunded
+ORD320430,U1052,2026-03-02,Product damaged on arrival,8710.41,Processing
+ORD915556,U1518,2026-07-30,Quality not as expected,1068.15,Refunded
+ORD647066,U1586,2026-03-18,Product damaged on arrival,3935.62,Processing
+ORD485792,U1175,2026-05-06,Changed my mind,1276.21,Pending Pickup
+ORD191506,U1551,2026-04-15,Quality not as expected,8935.44,Processing
+ORD144748,U1434,2026-06-24,Missing parts/accessories,11403.04,Processing
+ORD275622,U1405,2026-04-25,Better price found elsewhere,57883.12,Refunded
+ORD965637,U1559,2026-01-24,Size/fit issue,1738.79,Processing
+ORD669268,U1767,2026-01-21,Better price found elsewhere,6498.17,Refunded
+ORD119506,U1643,2026-03-07,Size/fit issue,25177.4,Refunded
+ORD541550,U1501,2026-02-14,Late delivery - no longer needed,13734.23,Refunded
+ORD991222,U1317,2026-07-31,Better price found elsewhere,16194.35,Refunded
+ORD872460,U1289,2026-06-19,Item defective/not working,3432.83,Processing
+ORD797222,U1335,2026-02-18,Item defective/not working,490.47,Processing
+ORD284100,U1725,2026-05-22,Item defective/not working,1914.91,Refunded
+ORD553355,U1504,2026-01-20,Quality not as expected,1219.06,Refunded
+ORD843555,U1729,2026-03-22,Quality not as expected,1636.97,Pending Pickup
+ORD413621,U1354,2026-03-23,Late delivery - no longer needed,4091.35,Processing
+ORD504903,U1125,2026-05-15,Quality not as expected,3455.69,Processing
+ORD923586,U1740,2026-05-08,Late delivery - no longer needed,754.83,Processing
+ORD804233,U1489,2026-04-25,Did not match product description,7096.81,Processing
+ORD710384,U1025,2026-01-07,Better price found elsewhere,7297.49,Pending Pickup
+ORD374612,U1458,2026-06-14,Late delivery - no longer needed,1685.43,Processing
+ORD423092,U1612,2026-01-27,Product damaged on arrival,900.55,Refunded
+ORD471091,U1610,2026-04-12,Size/fit issue,17584.11,Refunded
+ORD820568,U1553,2026-06-25,Size/fit issue,9549.03,Processing
+ORD524457,U1428,2026-02-18,Quality not as expected,4091.94,Refunded
+ORD978135,U1170,2026-02-04,Quality not as expected,22840.4,Refunded
+ORD628279,U1147,2026-02-11,Better price found elsewhere,593.48,Pending Pickup
+ORD333500,U1561,2026-03-16,Product damaged on arrival,684.95,Refunded
+ORD651403,U1659,2026-07-05,Product damaged on arrival,8428.82,Refunded
+ORD148745,U1744,2026-07-26,Better price found elsewhere,8401.83,Refunded
+ORD733136,U1432,2026-06-25,Better price found elsewhere,5728.16,Refunded
+ORD727324,U1034,2026-04-03,Quality not as expected,7836.35,Refunded
+ORD610502,U1461,2026-06-19,Did not match product description,2153.41,Refunded
+ORD409745,U1728,2026-03-08,Missing parts/accessories,3317.57,Processing
+ORD353022,U1572,2026-07-25,Changed my mind,1423.6,Refunded
+ORD797118,U1141,2026-03-19,Size/fit issue,39794.12,Refunded
+ORD514146,U1536,2026-04-22,Late delivery - no longer needed,1704.78,Pending Pickup
+ORD158240,U1182,2026-04-04,Late delivery - no longer needed,14457.9,Processing
+ORD724274,U1336,2026-06-29,Quality not as expected,49258.42,Refunded
+ORD459983,U1647,2026-05-09,Missing parts/accessories,20111.95,Refunded
+ORD897749,U1118,2026-02-14,Item defective/not working,58201.7,Processing
+ORD614345,U1747,2026-02-22,Product damaged on arrival,1821.81,Pending Pickup
+ORD384686,U1082,2026-02-12,Better price found elsewhere,711.32,Processing
+ORD396955,U1291,2026-03-09,Missing parts/accessories,2330.68,Refunded
+ORD754140,U1529,2026-04-15,Did not match product description,2347.93,Refunded
+ORD243358,U1497,2026-05-02,Better price found elsewhere,20117.16,Refunded
+ORD900332,U1192,2026-07-09,Changed my mind,15200.2,Processing
+ORD762880,U1348,2026-03-30,Quality not as expected,1877.7,Refunded
+ORD360702,U1045,2026-04-22,Wrong item delivered,3234.52,Refunded
+ORD430348,U1794,2026-04-01,Missing parts/accessories,13447.79,Refunded
+ORD513416,U1319,2026-01-30,Item defective/not working,5033.31,Refunded
+ORD114060,U1677,2026-08-06,Quality not as expected,4163.48,Pending Pickup
+ORD955946,U1749,2026-02-13,Product damaged on arrival,2627.08,Processing
+ORD907816,U1304,2026-01-18,Product damaged on arrival,8343.3,Refunded
+ORD488584,U1451,2026-07-06,Missing parts/accessories,7181.71,Processing
+ORD149764,U1383,2026-08-01,Missing parts/accessories,3848.87,Refunded
+ORD109784,U1413,2026-05-02,Size/fit issue,3773.13,Pending Pickup
+ORD415942,U1295,2026-03-20,Product damaged on arrival,6478.12,Refunded
+ORD380448,U1466,2026-03-24,Missing parts/accessories,8280.79,Processing
+ORD757386,U1068,2026-07-06,Changed my mind,6991.92,Processing
+ORD999745,U1759,2026-07-05,Late delivery - no longer needed,2321.35,Processing
+ORD357957,U1223,2026-07-17,Size/fit issue,13368.61,Refunded
+ORD876634,U1135,2026-04-26,Quality not as expected,156258.95,Processing
+ORD843711,U1503,2026-05-15,Missing parts/accessories,8149.52,Refunded
+ORD275622,U1405,2026-05-05,Better price found elsewhere,59887.92,Pending Pickup
+ORD483513,U1654,2026-07-18,Size/fit issue,1526.95,Refunded
+ORD538723,U1384,2026-05-30,Better price found elsewhere,76006.69,Refunded
+ORD413877,U1218,2026-04-05,Quality not as expected,519.48,Refunded
+ORD513046,U1594,2026-06-18,Product damaged on arrival,7642.45,Refunded
+ORD479039,U1715,2026-03-27,Wrong item delivered,3375.4,Refunded
+ORD153035,U1342,2026-03-08,Missing parts/accessories,11202.73,Refunded
+ORD952595,U1253,2026-07-27,Did not match product description,8273.59,Refunded
+ORD120158,U1284,2026-06-26,Quality not as expected,6552.36,Refunded
+ORD549874,U1503,2026-03-23,Wrong item delivered,736.23,Refunded
+ORD624282,U1328,2026-08-04,Quality not as expected,426.36,Refunded
+ORD437235,U1346,2026-06-01,Item defective/not working,2830.09,Refunded
+ORD317385,U1338,2026-05-29,Missing parts/accessories,18428.27,Refunded
+ORD292930,U1227,2026-03-04,Did not match product description,4181.69,Refunded
+ORD706315,U1591,2026-08-04,Did not match product description,10311.12,Refunded
+ORD743107,U1700,2026-03-18,Product damaged on arrival,474.48,Refunded
+ORD317445,U1568,2026-06-24,Changed my mind,3465.33,Refunded
+ORD365423,U1792,2026-03-09,Quality not as expected,15034.41,Refunded
+ORD610544,U1584,2026-06-12,Quality not as expected,157.11,Refunded
+ORD978316,U1576,2026-04-22,Quality not as expected,1389.58,Refunded
+ORD314687,U1219,2026-05-14,Did not match product description,14740.54,Refunded
+ORD314687,U1219,2026-05-17,Changed my mind,14218.9,Refunded
+ORD160831,U1005,2026-02-24,Better price found elsewhere,1276.68,Refunded
+ORD491616,U1017,2026-05-23,Changed my mind,1907.46,Refunded
+ORD659908,U1448,2026-07-14,Product damaged on arrival,2245.29,Refunded
+ORD609881,U1797,2026-07-19,Product damaged on arrival,2581.05,Pending Pickup
+ORD324498,U1759,2026-07-24,Wrong item delivered,27503.74,Processing
+ORD321368,U1711,2026-03-17,Wrong item delivered,17105.95,Refunded
+ORD151604,U1458,2026-04-22,Better price found elsewhere,991.77,Pending Pickup
+ORD925612,U1075,2026-05-22,Did not match product description,2602.09,Refunded
+ORD751618,U1735,2026-03-11,Missing parts/accessories,8915.23,Refunded
+ORD613916,U1044,2026-06-06,Better price found elsewhere,2643.83,Processing
+ORD226946,U1319,2026-03-20,Better price found elsewhere,4247.73,Pending Pickup
+ORD850895,U1457,2026-04-08,Did not match product description,154537.32,Refunded
+ORD681372,U1589,2026-02-08,Item defective/not working,12760.46,Processing
+ORD339747,U1678,2026-06-23,Item defective/not working,9537.14,Processing
+ORD152031,U1733,2026-04-18,Missing parts/accessories,7165.75,Refunded
+ORD888533,U1317,2026-05-19,Item defective/not working,58802.64,Processing
+ORD424698,U1217,2026-05-25,Better price found elsewhere,28989.4,Processing
+ORD715354,U1740,2026-05-02,Item defective/not working,7984.67,Refunded
+ORD677321,U1629,2026-01-07,Size/fit issue,53874.21,Refunded
+ORD791895,U1073,2026-06-19,Quality not as expected,2970.61,Refunded
+ORD339997,U1464,2026-07-09,Size/fit issue,2802.88,Refunded
+ORD334040,U1266,2026-03-10,Missing parts/accessories,6500.26,Processing
+ORD106832,U1258,2026-06-02,Late delivery - no longer needed,9946.19,Refunded
+ORD123823,U1761,2026-05-30,Did not match product description,7780.29,Processing
+ORD568031,U1714,2026-06-27,Size/fit issue,14223.68,Processing
+ORD552029,U1107,2026-03-31,Wrong item delivered,7589.88,Refunded
+ORD628671,U1588,2026-03-27,Did not match product description,5473.79,Refunded
+ORD535718,U1768,2026-01-29,Missing parts/accessories,231775.04,Refunded
+ORD501675,U1396,2026-02-17,Changed my mind,5794.18,Refunded
+ORD359832,U1378,2026-07-13,Did not match product description,664.31,Processing
+ORD355520,U1692,2026-04-20,Size/fit issue,7704.15,Pending Pickup
+ORD357802,U1787,2026-05-24,Better price found elsewhere,2816.96,Refunded
+ORD302635,U1714,2026-04-27,Missing parts/accessories,5452.87,Refunded
+ORD121852,U1770,2026-02-04,Item defective/not working,1332.15,Refunded
+ORD517305,U1736,2026-05-19,Quality not as expected,3704.79,Refunded
+ORD642442,U1652,2026-05-07,Missing parts/accessories,1447.7,Refunded
+ORD653807,U1550,2026-05-31,Better price found elsewhere,7076.72,Refunded
+ORD521202,U1093,2026-04-26,Did not match product description,26559.26,Refunded
+ORD891288,U1295,2026-03-18,Quality not as expected,2584.58,Refunded
+ORD210889,U1348,2026-06-09,Product damaged on arrival,6660.27,Refunded
+ORD863232,U1271,2026-02-13,Item defective/not working,8772.16,Refunded
+ORD308483,U1031,2026-04-11,Late delivery - no longer needed,37670.96,Processing
+ORD490784,U1597,2026-07-21,Changed my mind,33640.22,Refunded
+ORD149334,U1019,2026-02-22,Quality not as expected,3210.9,Refunded
+ORD392973,U1739,2026-07-27,Product damaged on arrival,28757.16,Processing
+ORD756164,U1303,2026-05-15,Product damaged on arrival,2548.01,Refunded
+ORD486465,U1439,2026-01-22,Missing parts/accessories,2152.57,Pending Pickup
+ORD940886,U1361,2026-06-30,Better price found elsewhere,7530.23,Processing
+ORD712145,U1172,2026-02-22,Late delivery - no longer needed,7500.56,Refunded
+ORD176590,U1020,2026-02-25,Quality not as expected,3498.73,Pending Pickup
+ORD601702,U1642,2026-04-23,Product damaged on arrival,8905.66,Refunded
+ORD673094,U1427,2026-08-05,Changed my mind,175756.52,Refunded
+ORD587861,U1488,2026-02-14,Product damaged on arrival,13408.53,Refunded
+ORD712129,U1780,2026-03-26,Changed my mind,4621.72,Refunded
+ORD649217,U1458,2026-07-31,Item defective/not working,6058.88,Refunded
+ORD329842,U1748,2026-05-20,Size/fit issue,1301.78,Processing
+ORD961621,U1051,2026-02-17,Size/fit issue,12311.82,Pending Pickup
+ORD986142,U1676,2026-02-07,Wrong item delivered,9881.99,Refunded
+ORD580231,U1722,2026-03-12,Did not match product description,5570.13,Processing
+ORD159404,U1237,2026-06-05,Size/fit issue,6582.09,Refunded
+ORD708396,U1412,2026-03-21,Better price found elsewhere,1669.59,Pending Pickup
+ORD892916,U1752,2026-04-01,Better price found elsewhere,8642.5,Processing
+ORD218661,U1574,2026-07-15,Item defective/not working,1734.6,Refunded
+ORD768332,U1249,2026-07-08,Did not match product description,4389.07,Refunded
+ORD283963,U1659,2026-02-04,Did not match product description,1336.17,Pending Pickup
+ORD150057,U1113,2026-05-04,Product damaged on arrival,24273.84,Refunded
+ORD742439,U1046,2026-04-25,Wrong item delivered,8456.01,Refunded
+ORD524859,U1241,2026-05-31,Size/fit issue,1482.96,Refunded
+ORD520872,U1511,2026-05-02,Better price found elsewhere,1717.87,Refunded
+ORD439349,U1350,2026-03-20,Wrong item delivered,751.95,Processing
+ORD679651,U1426,2026-01-30,Late delivery - no longer needed,961.53,Processing
+ORD197177,U1687,2026-07-29,Size/fit issue,4606.61,Pending Pickup
+ORD631187,U1782,2026-02-14,Quality not as expected,20639.36,Processing
+ORD504920,U1303,2026-03-26,Changed my mind,2941.14,Refunded
+ORD701186,U1485,2026-07-19,Late delivery - no longer needed,3958.58,Refunded
+ORD695847,U1157,2026-01-25,Quality not as expected,5611.96,Processing
+ORD863245,U1050,2026-03-06,Quality not as expected,2356.39,Refunded
+ORD238394,U1397,2026-03-04,Better price found elsewhere,1881.68,Refunded
+ORD510847,U1056,2026-05-20,Item defective/not working,2112.24,Refunded
+ORD931058,U1298,2026-04-09,Missing parts/accessories,6928.45,Refunded
+ORD647271,U1670,2026-06-18,Item defective/not working,14097.74,Pending Pickup
+ORD794214,U1734,2026-03-30,Did not match product description,2673.58,Refunded
+ORD499731,U1004,2026-06-03,Missing parts/accessories,340.73,Refunded
+ORD728437,U1057,2026-07-26,Did not match product description,71208.96,Refunded
+ORD413054,U1511,2026-05-03,Size/fit issue,7250.73,Processing
+ORD238599,U1255,2026-06-11,Product damaged on arrival,12528.34,Pending Pickup
+ORD744906,U1457,2026-04-19,Better price found elsewhere,4830.83,Pending Pickup
+ORD996239,U1173,2026-02-11,Quality not as expected,2335.59,Pending Pickup
+ORD644071,U1126,2026-07-05,Better price found elsewhere,11376.89,Refunded
+ORD560434,U1109,2026-07-17,Changed my mind,137066.25,Processing
+ORD216020,U1128,2026-02-21,Late delivery - no longer needed,1392.41,Processing
+ORD856194,U1570,2026-05-13,Product damaged on arrival,191449.24,Processing
+ORD768400,U1043,2026-05-04,Quality not as expected,6903.04,Refunded
+ORD679285,U1464,2026-03-06,Changed my mind,11472.12,Refunded
+ORD836577,U1309,2026-05-07,Better price found elsewhere,7158.47,Processing
+ORD407124,U1781,2026-07-05,Quality not as expected,4137.08,Pending Pickup
+ORD678985,U1521,2026-06-06,Late delivery - no longer needed,474.96,Refunded
+ORD745868,U1195,2026-03-24,Size/fit issue,7776.72,Refunded
+ORD187963,U1145,2026-07-13,Item defective/not working,4613.99,Refunded
+ORD473053,U1110,2026-05-11,Did not match product description,2351.9,Refunded
+ORD417982,U1140,2026-03-25,Did not match product description,53354.83,Refunded
+ORD482384,U1545,2026-03-10,Quality not as expected,1500.51,Refunded
+ORD456955,U1795,2026-06-02,Product damaged on arrival,2717.06,Refunded
+ORD331444,U1621,2026-07-01,Product damaged on arrival,1087.86,Refunded
+ORD899081,U1110,2026-02-14,Item defective/not working,564.71,Pending Pickup
+ORD533250,U1467,2026-05-22,Better price found elsewhere,1522.04,Refunded
+ORD559518,U1283,2026-07-29,Item defective/not working,12096.02,Refunded
+ORD846120,U1755,2026-06-15,Product damaged on arrival,3613.61,Refunded
+ORD207377,U1771,2026-08-09,Wrong item delivered,12033.39,Refunded
+ORD654177,U1322,2026-02-07,Quality not as expected,6224.37,Refunded
+ORD287886,U1735,2026-03-08,Product damaged on arrival,20638.95,Processing
+ORD512584,U1358,2026-03-25,Wrong item delivered,3651.46,Refunded
+ORD960070,U1414,2026-07-21,Did not match product description,156711.77,Pending Pickup
+ORD506445,U1228,2026-07-26,Did not match product description,2353.31,Processing
+ORD230244,U1008,2026-07-15,Size/fit issue,3046.0,Refunded
+ORD513416,U1319,2026-01-22,Item defective/not working,4654.53,Refunded
+ORD738206,U1723,2026-03-05,Missing parts/accessories,5135.53,Processing
+ORD877538,U1408,2026-07-19,Did not match product description,14492.55,Refunded
+ORD596004,U1325,2026-02-21,Changed my mind,22940.69,Refunded
+ORD139778,U1721,2026-05-01,Changed my mind,108076.45,Refunded
+ORD351877,U1410,2026-01-28,Quality not as expected,4948.15,Refunded
+ORD875146,U1323,2026-05-04,Product damaged on arrival,4472.5,Refunded
+ORD576342,U1379,2026-01-22,Item defective/not working,10020.16,Pending Pickup
+ORD345947,U1497,2026-06-07,Quality not as expected,959.77,Refunded
+ORD371818,U1133,2026-06-08,Did not match product description,4334.0,Refunded
+ORD962941,U1143,2026-04-24,Late delivery - no longer needed,13982.38,Refunded
+ORD530468,U1578,2026-06-09,Better price found elsewhere,5419.81,Pending Pickup
+ORD559937,U1354,2026-08-09,Better price found elsewhere,6415.09,Processing
+ORD725967,U1776,2026-03-17,Better price found elsewhere,1361.21,Processing
+ORD513734,U1479,2026-07-31,Size/fit issue,6335.15,Processing
+ORD971974,U1345,2026-01-25,Better price found elsewhere,3548.71,Processing
+ORD914083,U1275,2026-01-23,Size/fit issue,3031.71,Refunded
+ORD356278,U1126,2026-02-27,Missing parts/accessories,8523.36,Pending Pickup
+ORD423793,U1524,2026-06-20,Product damaged on arrival,8360.5,Refunded
+ORD745868,U1195,2026-03-28,Size/fit issue,9017.29,Pending Pickup
+ORD733604,U1310,2026-04-05,Size/fit issue,3271.85,Pending Pickup
+ORD934891,U1736,2026-05-17,Quality not as expected,20504.19,Processing
+ORD235364,U1799,2026-06-05,Wrong item delivered,15869.55,Pending Pickup
+ORD858680,U1626,2026-02-19,Wrong item delivered,8952.92,Pending Pickup
+ORD769987,U1520,2026-02-16,Late delivery - no longer needed,953.63,Refunded
+ORD280854,U1128,2026-06-23,Better price found elsewhere,43199.13,Processing
+ORD816339,U1415,2026-03-20,Better price found elsewhere,3313.85,Pending Pickup
+ORD950750,U1069,2026-02-26,Item defective/not working,2633.2,Refunded
+ORD120232,U1080,2026-07-02,Item defective/not working,1627.41,Refunded
+ORD933853,U1551,2026-04-19,Missing parts/accessories,2411.46,Refunded
+ORD698338,U1755,2026-04-07,Quality not as expected,2004.15,Refunded
+ORD376163,U1150,2026-04-26,Wrong item delivered,2167.0,Processing
+ORD278510,U1711,2026-01-08,Changed my mind,144.56,Refunded
+ORD507440,U1695,2026-07-13,Quality not as expected,1934.66,Pending Pickup
+ORD460005,U1149,2026-06-02,Quality not as expected,1676.53,Refunded
+ORD442237,U1684,2026-04-30,Wrong item delivered,7471.5,Refunded
+ORD607536,U1558,2026-08-03,Wrong item delivered,4645.04,Refunded
+ORD335746,U1317,2026-07-28,Wrong item delivered,1376.83,Processing
+ORD876533,U1571,2026-01-23,Product damaged on arrival,2116.85,Pending Pickup
+ORD739095,U1606,2026-03-21,Better price found elsewhere,4928.08,Refunded
+ORD604752,U1271,2026-04-25,Did not match product description,5914.18,Processing
+ORD500988,U1674,2026-01-29,Product damaged on arrival,3549.46,Processing
+ORD790727,U1559,2026-01-19,Better price found elsewhere,627.56,Refunded
+ORD711705,U1649,2026-04-09,Item defective/not working,18586.83,Pending Pickup
+ORD655372,U1740,2026-07-13,Did not match product description,1973.74,Pending Pickup
+ORD674485,U1457,2026-03-18,Missing parts/accessories,2238.39,Refunded
+ORD845115,U1544,2026-07-05,Missing parts/accessories,2898.08,Refunded
+ORD560022,U1149,2026-04-01,Wrong item delivered,2628.21,Refunded
+ORD570735,U1240,2026-07-28,Wrong item delivered,14336.26,Processing
+ORD487401,U1718,2026-02-13,Quality not as expected,2303.17,Pending Pickup
+ORD598758,U1260,2026-03-02,Changed my mind,48852.77,Pending Pickup
+ORD582569,U1794,2026-05-19,Missing parts/accessories,8581.5,Refunded
+ORD359433,U1617,2026-01-18,Product damaged on arrival,13024.93,Refunded
+ORD633351,U1671,2026-03-21,Product damaged on arrival,5781.01,Pending Pickup
+ORD852619,U1585,2026-06-28,Size/fit issue,408.75,Processing
+ORD863232,U1271,2026-02-09,Item defective/not working,8526.18,Pending Pickup
+ORD201972,U1394,2026-01-20,Changed my mind,15909.39,Pending Pickup
+ORD358457,U1082,2026-06-08,Missing parts/accessories,39576.31,Refunded
+ORD387892,U1655,2026-04-16,Size/fit issue,12570.1,Refunded
+ORD631900,U1270,2026-05-25,Item defective/not working,147069.64,Refunded
+ORD496577,U1086,2026-03-01,Wrong item delivered,12171.18,Refunded
+ORD326642,U1655,2026-05-21,Product damaged on arrival,8130.67,Processing
+ORD734441,U1089,2026-01-18,Size/fit issue,1883.41,Processing
+ORD632990,U1604,2026-03-25,Quality not as expected,1801.21,Refunded
+ORD117493,U1210,2026-02-26,Missing parts/accessories,11629.1,Refunded
+ORD863245,U1050,2026-03-17,Wrong item delivered,2522.52,Refunded
+ORD408224,U1191,2026-02-15,Did not match product description,3103.36,Pending Pickup
+ORD392130,U1229,2026-03-14,Better price found elsewhere,2701.66,Processing
+ORD689756,U1017,2026-03-06,Better price found elsewhere,4231.51,Pending Pickup
+ORD420013,U1252,2026-03-29,Product damaged on arrival,36750.68,Refunded
+ORD754400,U1221,2026-04-22,Item defective/not working,14824.6,Refunded
+ORD204827,U1040,2026-01-07,Better price found elsewhere,433.69,Processing
+ORD849127,U1096,2026-04-22,Quality not as expected,1810.23,Refunded
+ORD855649,U1139,2026-02-05,Wrong item delivered,33118.13,Pending Pickup
+ORD851591,U1097,2026-02-13,Missing parts/accessories,10369.88,Pending Pickup
+ORD151685,U1764,2026-01-16,Missing parts/accessories,6456.02,Refunded
+ORD865853,U1391,2026-06-29,Did not match product description,6765.09,Processing
+ORD110971,U1187,2026-02-21,Quality not as expected,2349.05,Refunded
+ORD512504,U1496,2026-05-31,Item defective/not working,24113.9,Refunded
+ORD949548,U1185,2026-06-07,Product damaged on arrival,3978.64,Refunded
+ORD523811,U1214,2026-02-15,Did not match product description,51234.27,Pending Pickup
+ORD283095,U1606,2026-02-19,Size/fit issue,1800.45,Refunded
+ORD578938,U1304,2026-02-22,Quality not as expected,4675.83,Refunded
+ORD922786,U1213,2026-07-08,Missing parts/accessories,452.34,Refunded
+ORD962026,U1490,2026-03-11,Late delivery - no longer needed,4160.74,Pending Pickup
+ORD512584,U1358,2026-04-05,Size/fit issue,4158.93,Refunded
+ORD119865,U1721,2026-02-12,Wrong item delivered,2071.44,Processing
+ORD810401,U1011,2026-02-01,Wrong item delivered,12089.39,Pending Pickup
+ORD353943,U1349,2026-08-01,Item defective/not working,858.35,Refunded
+ORD526128,U1700,2026-02-26,Item defective/not working,222.38,Refunded
+ORD302635,U1714,2026-05-04,Better price found elsewhere,5336.1,Processing
+ORD105411,U1772,2026-05-09,Better price found elsewhere,17314.08,Processing
+ORD465167,U1317,2026-03-10,Quality not as expected,1299.19,Refunded
+ORD219252,U1492,2026-02-22,Late delivery - no longer needed,3821.25,Processing
+ORD699966,U1758,2026-08-10,Size/fit issue,11563.52,Refunded
+ORD824534,U1746,2026-06-27,Missing parts/accessories,1999.5,Refunded
+ORD250025,U1682,2026-04-13,Item defective/not working,3123.37,Refunded
+ORD758369,U1786,2026-05-10,Size/fit issue,1241.23,Refunded
+ORD947038,U1255,2026-04-21,Changed my mind,2119.31,Processing
+ORD829427,U1078,2026-07-04,Better price found elsewhere,1438.1,Refunded
+ORD653764,U1701,2026-03-03,Better price found elsewhere,285.17,Refunded
+ORD315624,U1246,2026-02-28,Late delivery - no longer needed,10157.42,Processing
+ORD346437,U1549,2026-02-25,Did not match product description,5205.57,Pending Pickup
+ORD602123,U1109,2026-01-31,Did not match product description,3354.44,Refunded
+ORD297517,U1460,2026-07-13,Missing parts/accessories,3608.24,Refunded
+ORD986378,U1570,2026-03-13,Wrong item delivered,228.01,Refunded
+ORD869446,U1523,2026-06-17,Changed my mind,7679.18,Refunded
+ORD898210,U1420,2026-07-29,Better price found elsewhere,3102.98,Refunded
+ORD886325,U1696,2026-06-13,Better price found elsewhere,2675.77,Refunded
+ORD611708,U1575,2026-03-04,Late delivery - no longer needed,2435.14,Processing
+ORD440140,U1796,2026-02-18,Item defective/not working,8060.99,Refunded
+ORD149334,U1019,2026-02-27,Size/fit issue,3329.38,Refunded
+ORD579710,U1414,2026-07-07,Better price found elsewhere,5701.08,Pending Pickup
+ORD492585,U1408,2026-04-11,Missing parts/accessories,3018.7,Pending Pickup
+ORD881208,U1177,2026-06-02,Changed my mind,30009.12,Refunded
+ORD693677,U1063,2026-07-03,Better price found elsewhere,4224.18,Refunded
+ORD669868,U1553,2026-04-26,Better price found elsewhere,1603.91,Refunded
+ORD487079,U1712,2026-05-23,Changed my mind,66050.81,Pending Pickup
+ORD776341,U1079,2026-04-24,Size/fit issue,8572.51,Refunded
+ORD271257,U1532,2026-03-11,Wrong item delivered,1621.59,Processing
+ORD143438,U1284,2026-07-20,Item defective/not working,709.19,Refunded
+ORD949438,U1258,2026-05-29,Changed my mind,977.37,Processing
+ORD439392,U1124,2026-02-13,Late delivery - no longer needed,6481.04,Pending Pickup
+ORD421505,U1453,2026-07-15,Did not match product description,5778.97,Processing
+ORD980435,U1113,2026-04-25,Item defective/not working,5786.28,Processing
+ORD873011,U1445,2026-01-30,Item defective/not working,4757.18,Processing
+ORD139302,U1510,2026-04-24,Size/fit issue,3038.73,Refunded
+ORD248725,U1290,2026-05-17,Product damaged on arrival,8648.6,Refunded
+ORD449103,U1464,2026-08-05,Wrong item delivered,1103.55,Pending Pickup
+ORD818537,U1012,2026-03-02,Wrong item delivered,23520.83,Processing
+ORD777304,U1589,2026-03-02,Did not match product description,499.93,Refunded
+ORD454779,U1253,2026-05-11,Did not match product description,2254.81,Refunded
+ORD255768,U1298,2026-03-03,Quality not as expected,4743.88,Refunded
+ORD613406,U1457,2026-05-03,Changed my mind,7315.69,Pending Pickup
+ORD852420,U1719,2026-03-20,Size/fit issue,12055.95,Refunded
+ORD293807,U1214,2026-02-10,Quality not as expected,84154.5,Refunded
+ORD698456,U1696,2026-07-18,Item defective/not working,5620.47,Refunded
+ORD812563,U1249,2026-03-12,Size/fit issue,78458.1,Refunded
+ORD294967,U1509,2026-04-05,Changed my mind,20986.56,Processing
+ORD486035,U1628,2026-07-22,Item defective/not working,1421.59,Refunded
+ORD406474,U1423,2026-03-14,Size/fit issue,181107.77,Refunded
+ORD562002,U1697,2026-02-02,Product damaged on arrival,1036.11,Refunded
+ORD241387,U1097,2026-05-02,Did not match product description,92.96,Pending Pickup
+ORD187863,U1222,2026-04-23,Quality not as expected,2059.95,Refunded
+ORD517726,U1443,2026-06-19,Item defective/not working,5531.83,Processing
+ORD865853,U1391,2026-06-24,Item defective/not working,6223.83,Pending Pickup
+ORD106185,U1657,2026-01-29,Late delivery - no longer needed,741.69,Refunded
+ORD261246,U1560,2026-06-19,Missing parts/accessories,13636.55,Processing
+ORD365641,U1302,2026-05-14,Better price found elsewhere,1635.95,Refunded
+ORD261156,U1339,2026-06-10,Did not match product description,5891.71,Processing
+ORD118016,U1201,2026-02-13,Quality not as expected,3289.98,Refunded
+ORD478227,U1296,2026-02-09,Did not match product description,1280.63,Processing
+ORD999601,U1512,2026-06-10,Quality not as expected,2355.69,Refunded
+ORD867847,U1549,2026-05-04,Changed my mind,11305.78,Refunded
+ORD581416,U1047,2026-08-06,Quality not as expected,5313.5,Processing
+ORD874425,U1729,2026-02-26,Product damaged on arrival,955.39,Pending Pickup
+ORD840327,U1566,2026-07-31,Wrong item delivered,5364.26,Processing
+ORD979979,U1577,2026-06-01,Item defective/not working,700.15,Pending Pickup
+ORD360419,U1206,2026-03-25,Product damaged on arrival,5963.87,Processing
+ORD846060,U1439,2026-05-12,Item defective/not working,313.29,Refunded
+ORD455584,U1538,2026-06-01,Quality not as expected,1406.38,Refunded
+ORD531907,U1507,2026-03-17,Changed my mind,1890.94,Processing
+ORD698822,U1608,2026-03-17,Did not match product description,5284.64,Pending Pickup
+ORD348455,U1798,2026-01-18,Quality not as expected,10456.06,Refunded
+ORD189755,U1305,2026-02-27,Quality not as expected,4199.44,Refunded
+ORD893988,U1527,2026-06-10,Wrong item delivered,1375.46,Pending Pickup
+ORD798100,U1720,2026-03-23,Changed my mind,1867.43,Refunded
+ORD981689,U1046,2026-05-20,Missing parts/accessories,2238.78,Refunded
+ORD517146,U1503,2026-03-27,Item defective/not working,1867.64,Refunded
+ORD821484,U1641,2026-07-07,Quality not as expected,3832.19,Processing
+ORD625580,U1772,2026-07-31,Wrong item delivered,23999.88,Refunded
+ORD104487,U1010,2026-07-18,Product damaged on arrival,3361.64,Pending Pickup
+ORD704856,U1015,2026-04-04,Size/fit issue,3166.26,Refunded
+ORD660244,U1655,2026-04-08,Item defective/not working,6276.53,Refunded
+ORD859993,U1661,2026-03-06,Quality not as expected,4744.41,Pending Pickup
+ORD480342,U1006,2026-06-28,Wrong item delivered,17657.49,Refunded
+ORD110282,U1263,2026-02-24,Late delivery - no longer needed,4446.96,Refunded
+ORD911799,U1780,2026-05-04,Better price found elsewhere,16657.93,Refunded
+ORD525819,U1146,2026-05-23,Size/fit issue,958.99,Refunded
+ORD989927,U1601,2026-08-01,Size/fit issue,1081.73,Refunded
+ORD575549,U1439,2026-07-20,Late delivery - no longer needed,233.97,Pending Pickup
+ORD432711,U1774,2026-05-15,Size/fit issue,2818.12,Refunded
+ORD807814,U1503,2026-05-14,Size/fit issue,18066.07,Refunded
+ORD708325,U1431,2026-05-26,Better price found elsewhere,1629.77,Pending Pickup
+ORD391904,U1696,2026-07-16,Quality not as expected,233823.17,Processing
+ORD601639,U1548,2026-07-17,Quality not as expected,7199.04,Refunded
+ORD893547,U1043,2026-02-11,Product damaged on arrival,6527.83,Refunded
+ORD227765,U1197,2026-04-14,Changed my mind,3576.28,Processing
+ORD992012,U1209,2026-06-05,Item defective/not working,8835.19,Pending Pickup
+ORD110151,U1512,2026-07-08,Late delivery - no longer needed,1365.82,Processing
+ORD211430,U1398,2026-05-01,Better price found elsewhere,4478.0,Pending Pickup
+ORD795830,U1744,2026-07-11,Item defective/not working,4143.78,Refunded
+ORD946520,U1323,2026-04-24,Size/fit issue,59793.02,Pending Pickup
+ORD119506,U1643,2026-03-14,Product damaged on arrival,23988.09,Refunded
+ORD598674,U1663,2026-05-29,Better price found elsewhere,20635.57,Refunded
+ORD517547,U1292,2026-03-14,Item defective/not working,12524.79,Processing
+ORD801908,U1390,2026-05-01,Product damaged on arrival,2854.35,Refunded
+ORD642491,U1133,2026-04-23,Product damaged on arrival,113678.55,Refunded
+ORD530723,U1745,2026-07-19,Size/fit issue,9116.09,Processing
+ORD799145,U1554,2026-05-20,Size/fit issue,6956.7,Refunded
+ORD123359,U1090,2026-04-13,Product damaged on arrival,2395.23,Refunded
+ORD642491,U1133,2026-04-23,Item defective/not working,114729.35,Processing
+ORD833839,U1035,2026-05-19,Quality not as expected,3038.22,Processing
+ORD414694,U1796,2026-04-01,Product damaged on arrival,7031.36,Refunded
+ORD272624,U1638,2026-01-31,Wrong item delivered,6654.32,Refunded
+ORD812650,U1497,2026-04-14,Missing parts/accessories,482.73,Processing
+ORD148303,U1330,2026-01-30,Wrong item delivered,3398.18,Pending Pickup
+ORD931284,U1219,2026-01-24,Late delivery - no longer needed,6012.64,Pending Pickup
+ORD640056,U1773,2026-07-07,Missing parts/accessories,1837.26,Refunded
+ORD423304,U1497,2026-06-01,Changed my mind,4180.91,Pending Pickup
+ORD117447,U1662,2026-07-08,Wrong item delivered,2680.18,Refunded
+ORD113114,U1179,2026-03-25,Changed my mind,7849.21,Refunded
+ORD451493,U1320,2026-05-31,Late delivery - no longer needed,4532.84,Refunded
+ORD143061,U1294,2026-05-09,Better price found elsewhere,17055.22,Pending Pickup
+ORD319240,U1096,2026-02-05,Better price found elsewhere,6676.73,Refunded
+ORD217071,U1480,2026-07-23,Late delivery - no longer needed,4319.07,Pending Pickup
+ORD983044,U1370,2026-03-22,Missing parts/accessories,21232.14,Processing
+ORD302058,U1639,2026-07-24,Late delivery - no longer needed,746.2,Pending Pickup
+ORD562467,U1451,2026-04-18,Size/fit issue,92716.45,Processing
+ORD556387,U1429,2026-04-17,Missing parts/accessories,1170.36,Refunded
+ORD363368,U1386,2026-02-16,Quality not as expected,2780.78,Refunded
+ORD308886,U1643,2026-07-03,Item defective/not working,996.9,Refunded
+ORD969749,U1310,2026-04-11,Product damaged on arrival,2779.31,Refunded
+ORD679546,U1658,2026-07-01,Quality not as expected,6974.41,Processing
+ORD956244,U1120,2026-03-13,Size/fit issue,22854.23,Processing
+ORD850895,U1457,2026-04-05,Quality not as expected,164508.37,Refunded
+ORD714673,U1214,2026-06-06,Product damaged on arrival,6004.32,Refunded
+ORD994662,U1105,2026-01-17,Wrong item delivered,3822.49,Refunded
+ORD478964,U1585,2026-03-01,Size/fit issue,651.32,Processing
+ORD197429,U1716,2026-06-20,Missing parts/accessories,247.64,Refunded
+ORD792687,U1289,2026-06-10,Better price found elsewhere,2460.41,Processing
+ORD480181,U1602,2026-03-11,Late delivery - no longer needed,219.15,Refunded
+ORD265204,U1592,2026-02-13,Late delivery - no longer needed,11961.21,Refunded
+ORD902325,U1568,2026-03-16,Did not match product description,10284.83,Pending Pickup
+ORD569579,U1608,2026-02-07,Did not match product description,6183.77,Refunded
+ORD447048,U1796,2026-08-04,Item defective/not working,2554.74,Processing
+ORD453123,U1785,2026-02-20,Late delivery - no longer needed,666.45,Refunded
+ORD101058,U1482,2026-06-22,Item defective/not working,695.49,Refunded
+ORD262934,U1643,2026-04-10,Changed my mind,2000.03,Refunded
+ORD340932,U1458,2026-08-08,Quality not as expected,339.99,Refunded
+ORD866084,U1707,2026-05-27,Size/fit issue,10154.84,Refunded
+ORD907212,U1636,2026-06-22,Better price found elsewhere,5914.17,Processing
+ORD773699,U1516,2026-07-07,Did not match product description,6104.86,Refunded
+ORD270072,U1048,2026-04-08,Size/fit issue,90193.76,Pending Pickup
+ORD219923,U1726,2026-07-20,Wrong item delivered,463.02,Refunded
+ORD561421,U1439,2026-07-19,Item defective/not working,4065.66,Refunded
+ORD886806,U1746,2026-02-02,Product damaged on arrival,28509.96,Refunded
+ORD542983,U1302,2026-02-16,Quality not as expected,7987.07,Processing
+ORD792956,U1738,2026-06-11,Item defective/not working,4037.66,Pending Pickup
+ORD398151,U1481,2026-01-22,Quality not as expected,1027.52,Refunded
+ORD953155,U1406,2026-04-15,Size/fit issue,3395.77,Refunded
+ORD529854,U1308,2026-06-27,Did not match product description,2217.58,Processing
+ORD287214,U1201,2026-02-13,Wrong item delivered,13879.23,Refunded
+ORD957530,U1012,2026-02-01,Size/fit issue,790.24,Pending Pickup
+ORD997845,U1562,2026-08-02,Wrong item delivered,843.48,Refunded
+ORD628279,U1147,2026-01-30,Size/fit issue,509.9,Refunded
+ORD678898,U1731,2026-05-19,Better price found elsewhere,790.86,Refunded
+ORD742243,U1056,2026-03-18,Product damaged on arrival,3896.82,Refunded
+ORD339683,U1092,2026-03-01,Product damaged on arrival,1156.35,Pending Pickup
+ORD143019,U1696,2026-05-25,Did not match product description,15676.93,Refunded
+ORD289633,U1364,2026-05-03,Size/fit issue,3437.71,Processing
+ORD686741,U1320,2026-07-18,Wrong item delivered,12166.29,Refunded
+ORD474989,U1731,2026-05-25,Late delivery - no longer needed,15748.76,Refunded
+ORD125488,U1620,2026-05-21,Size/fit issue,1058.56,Refunded
+ORD983993,U1618,2026-06-01,Changed my mind,6365.92,Refunded
+ORD894541,U1746,2026-06-23,Late delivery - no longer needed,1539.47,Refunded
+ORD909985,U1386,2026-07-06,Changed my mind,25795.08,Refunded
+ORD270744,U1175,2026-02-05,Size/fit issue,4781.99,Processing
+ORD738206,U1723,2026-03-17,Late delivery - no longer needed,5098.11,Refunded
+ORD843711,U1503,2026-05-15,Item defective/not working,8680.81,Processing
+ORD764920,U1119,2026-05-26,Changed my mind,12034.94,Refunded
+ORD400102,U1487,2026-02-03,Size/fit issue,2449.82,Refunded
+ORD364132,U1198,2026-06-07,Did not match product description,2090.09,Refunded
+ORD208279,U1114,2026-07-21,Missing parts/accessories,10104.85,Refunded
+ORD610094,U1216,2026-02-17,Changed my mind,8440.78,Refunded
+ORD125488,U1620,2026-05-19,Quality not as expected,1009.2,Processing
+ORD772078,U1472,2026-05-21,Late delivery - no longer needed,11608.0,Pending Pickup
+ORD319964,U1778,2026-05-02,Quality not as expected,62671.48,Processing
+ORD850061,U1568,2026-05-08,Size/fit issue,1070.73,Processing
+ORD633729,U1438,2026-03-14,Product damaged on arrival,11440.05,Refunded
+ORD359294,U1178,2026-07-16,Changed my mind,1740.15,Processing
+ORD126559,U1639,2026-07-14,Missing parts/accessories,23452.15,Processing
+ORD665541,U1491,2026-03-27,Better price found elsewhere,1841.52,Processing
+ORD415895,U1385,2026-06-14,Item defective/not working,4568.71,Refunded
+ORD607047,U1729,2026-03-28,Size/fit issue,69777.4,Refunded
+ORD470251,U1168,2026-05-12,Changed my mind,3128.27,Processing
+ORD666139,U1300,2026-03-09,Better price found elsewhere,16428.16,Refunded
+ORD538229,U1344,2026-01-06,Quality not as expected,36181.59,Pending Pickup
+ORD772300,U1640,2026-06-20,Changed my mind,307.89,Refunded
+ORD345265,U1772,2026-08-04,Product damaged on arrival,2592.85,Refunded
+ORD697712,U1627,2026-08-09,Better price found elsewhere,1395.89,Pending Pickup
+ORD368532,U1058,2026-03-31,Wrong item delivered,1388.28,Processing
+ORD648736,U1403,2026-07-14,Late delivery - no longer needed,3337.83,Refunded
+ORD659877,U1663,2026-05-09,Late delivery - no longer needed,50385.7,Refunded
+ORD779992,U1665,2026-07-24,Late delivery - no longer needed,1023.81,Pending Pickup
+ORD722503,U1112,2026-01-26,Quality not as expected,5077.06,Processing
+ORD521202,U1093,2026-05-06,Product damaged on arrival,26496.56,Processing
+ORD871242,U1071,2026-05-24,Changed my mind,6363.68,Pending Pickup
+ORD354368,U1309,2026-02-19,Changed my mind,22124.32,Refunded
+ORD962198,U1049,2026-07-06,Wrong item delivered,10293.59,Processing
+ORD597126,U1136,2026-03-24,Missing parts/accessories,1808.66,Pending Pickup
+ORD665541,U1491,2026-03-24,Better price found elsewhere,1703.4,Pending Pickup
+ORD253520,U1204,2026-04-21,Changed my mind,114577.55,Refunded
+ORD396612,U1795,2026-05-27,Did not match product description,6381.95,Refunded
+ORD497818,U1557,2026-02-27,Late delivery - no longer needed,3589.58,Refunded
+ORD345947,U1497,2026-05-27,Missing parts/accessories,918.18,Refunded
+ORD765640,U1552,2026-03-21,Product damaged on arrival,2866.79,Refunded
+ORD187458,U1736,2026-04-01,Late delivery - no longer needed,13883.4,Pending Pickup
+ORD295413,U1345,2026-03-22,Changed my mind,11932.0,Pending Pickup
+ORD687367,U1358,2026-07-04,Did not match product description,4944.96,Refunded
+ORD787327,U1450,2026-03-03,Changed my mind,5296.41,Refunded
+ORD487470,U1285,2026-04-16,Item defective/not working,4166.82,Pending Pickup
+ORD202629,U1106,2026-07-26,Late delivery - no longer needed,2159.57,Refunded
+ORD788320,U1251,2026-02-25,Wrong item delivered,18917.81,Refunded
+ORD668178,U1296,2026-02-17,Missing parts/accessories,46280.78,Refunded
+ORD831522,U1440,2026-06-28,Changed my mind,7594.04,Refunded
+ORD193283,U1558,2026-03-18,Changed my mind,16083.84,Processing
+ORD495327,U1360,2026-02-22,Quality not as expected,5080.46,Refunded
+ORD102359,U1441,2026-03-22,Changed my mind,223826.36,Refunded
+ORD756846,U1187,2026-01-21,Wrong item delivered,3871.18,Refunded
+ORD613406,U1457,2026-04-26,Product damaged on arrival,7630.19,Refunded
+ORD965292,U1746,2026-05-17,Changed my mind,830.39,Refunded
+ORD961442,U1579,2026-03-31,Better price found elsewhere,2857.49,Refunded
+ORD556376,U1603,2026-07-13,Late delivery - no longer needed,3000.61,Processing
+ORD543757,U1511,2026-07-08,Did not match product description,6640.75,Refunded
+ORD683715,U1544,2026-08-03,Wrong item delivered,6013.55,Refunded
+ORD211306,U1010,2026-05-12,Quality not as expected,67763.6,Pending Pickup
+ORD578776,U1091,2026-04-08,Did not match product description,2407.48,Refunded
+ORD152938,U1579,2026-07-24,Better price found elsewhere,1113.4,Refunded
+ORD233699,U1585,2026-01-14,Late delivery - no longer needed,2804.61,Refunded
+ORD633464,U1740,2026-04-12,Better price found elsewhere,19813.43,Refunded
+ORD195533,U1165,2026-03-23,Item defective/not working,2566.16,Refunded
+ORD292390,U1123,2026-08-11,Item defective/not working,7517.2,Refunded
+ORD631401,U1291,2026-03-11,Missing parts/accessories,5263.14,Pending Pickup
+ORD708352,U1512,2026-04-18,Quality not as expected,1606.86,Processing
+ORD984325,U1746,2026-06-23,Item defective/not working,2992.38,Refunded
+ORD806965,U1082,2026-05-03,Product damaged on arrival,9528.02,Refunded
+ORD355729,U1678,2026-07-23,Did not match product description,156574.89,Refunded
+ORD756480,U1685,2026-04-21,Better price found elsewhere,2424.7,Refunded
+ORD738320,U1457,2026-04-21,Product damaged on arrival,1568.23,Refunded
+ORD437503,U1511,2026-04-15,Size/fit issue,6478.25,Refunded
+ORD819764,U1034,2026-01-18,Wrong item delivered,1582.48,Pending Pickup
+ORD761674,U1329,2026-07-11,Late delivery - no longer needed,27820.85,Pending Pickup
+ORD820087,U1730,2026-03-04,Wrong item delivered,1767.72,Pending Pickup
+ORD764973,U1656,2026-08-03,Better price found elsewhere,2028.0,Refunded
+ORD569519,U1370,2026-01-10,Item defective/not working,1825.6,Refunded
+ORD120480,U1784,2026-04-06,Product damaged on arrival,1921.25,Refunded
+ORD946007,U1273,2026-01-20,Size/fit issue,8067.66,Refunded
+ORD795993,U1091,2026-06-24,Size/fit issue,8469.5,Refunded
+ORD177797,U1169,2026-01-31,Wrong item delivered,3909.66,Pending Pickup
+ORD794861,U1612,2026-07-03,Changed my mind,10714.75,Refunded
+ORD147897,U1714,2026-05-17,Changed my mind,2928.26,Refunded
+ORD985146,U1697,2026-06-21,Size/fit issue,160.82,Pending Pickup
+ORD227959,U1119,2026-06-13,Wrong item delivered,2695.41,Refunded
+ORD256130,U1247,2026-04-07,Changed my mind,3278.82,Refunded
+ORD171163,U1167,2026-05-30,Size/fit issue,4827.74,Pending Pickup
+ORD174236,U1432,2026-01-23,Wrong item delivered,28002.74,Refunded
+ORD550453,U1578,2026-03-10,Late delivery - no longer needed,1874.25,Pending Pickup
+ORD982905,U1221,2026-02-14,Late delivery - no longer needed,7773.49,Pending Pickup
+ORD241504,U1172,2026-03-21,Changed my mind,121220.88,Pending Pickup
+ORD471528,U1127,2026-01-20,Item defective/not working,10792.19,Refunded
+ORD779587,U1693,2026-04-07,Item defective/not working,61567.86,Refunded
+ORD129117,U1512,2026-07-15,Product damaged on arrival,858.63,Refunded
+ORD109417,U1343,2026-06-04,Did not match product description,10128.51,Refunded
+ORD965375,U1311,2026-04-05,Product damaged on arrival,3772.33,Processing
+ORD886270,U1057,2026-05-04,Late delivery - no longer needed,9638.43,Refunded
+ORD691690,U1219,2026-04-20,Late delivery - no longer needed,4281.26,Refunded
+ORD279429,U1416,2026-01-20,Size/fit issue,2062.02,Pending Pickup
+ORD205657,U1292,2026-04-19,Product damaged on arrival,13433.62,Processing
+ORD201675,U1700,2026-05-01,Size/fit issue,3526.78,Refunded
+ORD852619,U1585,2026-07-02,Late delivery - no longer needed,472.05,Refunded
+ORD141786,U1590,2026-04-01,Late delivery - no longer needed,3191.1,Refunded
+ORD451199,U1245,2026-07-26,Quality not as expected,1821.76,Processing
+ORD737519,U1534,2026-03-31,Item defective/not working,7132.24,Refunded
+ORD292338,U1768,2026-06-22,Quality not as expected,2463.1,Pending Pickup
+ORD705487,U1402,2026-03-11,Item defective/not working,2865.48,Pending Pickup
+ORD947000,U1458,2026-06-12,Changed my mind,4926.33,Refunded
+ORD631970,U1265,2026-06-20,Wrong item delivered,7186.78,Processing
+ORD415895,U1385,2026-06-16,Missing parts/accessories,4450.7,Refunded
+ORD170510,U1501,2026-06-14,Quality not as expected,12334.36,Refunded
+ORD438542,U1705,2026-07-21,Size/fit issue,1673.94,Pending Pickup
+ORD352714,U1232,2026-06-27,Quality not as expected,1711.31,Refunded
+ORD637673,U1106,2026-03-27,Quality not as expected,1882.13,Refunded
+ORD991640,U1549,2026-06-12,Item defective/not working,1606.02,Refunded
+ORD179537,U1737,2026-03-04,Wrong item delivered,18678.94,Pending Pickup
+ORD215808,U1764,2026-04-28,Wrong item delivered,14990.55,Refunded
+ORD492441,U1012,2026-04-05,Quality not as expected,1602.87,Processing
+ORD729718,U1621,2026-06-12,Wrong item delivered,1800.81,Refunded
+ORD962489,U1747,2026-07-15,Item defective/not working,2754.06,Pending Pickup
+ORD199096,U1572,2026-07-03,Quality not as expected,4241.59,Refunded
+ORD821576,U1054,2026-01-18,Quality not as expected,19917.04,Refunded
+ORD277443,U1214,2026-08-03,Changed my mind,1366.37,Processing
+ORD514474,U1278,2026-05-02,Item defective/not working,1131.58,Processing
+ORD948730,U1512,2026-04-30,Product damaged on arrival,5753.53,Processing
+ORD824517,U1367,2026-04-17,Item defective/not working,173.3,Refunded
+ORD339826,U1785,2026-06-28,Changed my mind,5436.55,Refunded
+ORD329842,U1748,2026-05-21,Missing parts/accessories,1366.35,Pending Pickup
+ORD369814,U1794,2026-01-29,Better price found elsewhere,39252.21,Refunded
+ORD640483,U1498,2026-04-21,Quality not as expected,842.83,Refunded
+ORD683390,U1407,2026-05-16,Item defective/not working,4631.29,Refunded
+ORD784302,U1447,2026-06-23,Missing parts/accessories,8886.23,Refunded
+ORD198957,U1231,2026-05-05,Missing parts/accessories,1414.88,Processing
+ORD172187,U1236,2026-03-01,Late delivery - no longer needed,3168.45,Pending Pickup
+ORD319187,U1082,2026-01-30,Wrong item delivered,2047.94,Refunded
+ORD993750,U1172,2026-03-26,Changed my mind,2464.45,Refunded
+ORD741229,U1215,2026-02-03,Late delivery - no longer needed,18519.57,Refunded
+ORD299556,U1233,2026-05-03,Wrong item delivered,3800.1,Pending Pickup
+ORD148785,U1451,2026-05-22,Changed my mind,1714.98,Refunded
+ORD143019,U1696,2026-06-05,Late delivery - no longer needed,13924.53,Pending Pickup
+ORD227765,U1197,2026-04-17,Late delivery - no longer needed,3984.96,Refunded
+ORD302769,U1216,2026-03-04,Late delivery - no longer needed,136.62,Refunded
+ORD278591,U1192,2026-01-31,Better price found elsewhere,327.03,Pending Pickup
+ORD612539,U1783,2026-06-02,Product damaged on arrival,2400.91,Processing
+ORD993750,U1172,2026-03-18,Changed my mind,2389.56,Processing
+ORD641373,U1561,2026-04-26,Changed my mind,42115.69,Pending Pickup
+ORD913769,U1736,2026-06-07,Did not match product description,3297.19,Pending Pickup
+ORD503376,U1317,2026-05-31,Item defective/not working,6543.95,Processing
+ORD442707,U1515,2026-04-25,Quality not as expected,1912.87,Refunded
+ORD524947,U1171,2026-03-04,Better price found elsewhere,1440.24,Processing
+ORD825885,U1126,2026-01-20,Better price found elsewhere,5581.14,Processing
+ORD694543,U1044,2026-05-28,Late delivery - no longer needed,3179.14,Refunded
+ORD280965,U1343,2026-07-22,Did not match product description,3728.64,Refunded
+ORD258471,U1771,2026-05-27,Product damaged on arrival,1139.82,Refunded
+ORD287590,U1761,2026-03-07,Wrong item delivered,2622.07,Refunded
+ORD914237,U1209,2026-04-07,Late delivery - no longer needed,7177.62,Processing
+ORD248481,U1228,2026-04-21,Quality not as expected,3704.8,Refunded
+ORD627953,U1589,2026-02-11,Changed my mind,9562.96,Refunded
+ORD979979,U1577,2026-05-30,Changed my mind,657.82,Pending Pickup
+ORD810694,U1574,2026-05-19,Wrong item delivered,8448.92,Refunded
+ORD301369,U1796,2026-06-08,Wrong item delivered,3895.18,Refunded
+ORD238701,U1508,2026-05-09,Quality not as expected,807.06,Refunded
+ORD786549,U1529,2026-01-28,Late delivery - no longer needed,1834.84,Refunded
+ORD803706,U1781,2026-05-15,Product damaged on arrival,74769.08,Processing
+ORD596403,U1215,2026-03-15,Item defective/not working,106.63,Refunded
+ORD937302,U1179,2026-01-10,Did not match product description,7462.07,Refunded
+ORD579237,U1053,2026-07-26,Item defective/not working,5226.65,Refunded
+ORD654994,U1417,2026-07-28,Late delivery - no longer needed,14417.11,Refunded
+ORD347872,U1456,2026-01-17,Did not match product description,2539.24,Refunded
+ORD701636,U1210,2026-05-15,Size/fit issue,850.9,Refunded
+ORD694116,U1603,2026-02-05,Size/fit issue,14659.27,Refunded
+ORD697934,U1424,2026-04-12,Size/fit issue,10652.14,Refunded
+ORD450165,U1325,2026-07-09,Missing parts/accessories,4149.81,Refunded
+ORD387481,U1326,2026-01-16,Wrong item delivered,5341.15,Refunded
+ORD345337,U1555,2026-05-10,Changed my mind,1369.68,Processing
+ORD921454,U1215,2026-07-02,Size/fit issue,1349.83,Processing
+ORD541550,U1501,2026-02-13,Better price found elsewhere,12824.01,Refunded
+ORD761506,U1538,2026-07-27,Item defective/not working,1533.16,Refunded
+ORD773684,U1728,2026-05-29,Quality not as expected,58582.87,Refunded
+ORD358457,U1082,2026-06-09,Item defective/not working,37815.62,Refunded
+ORD930072,U1115,2026-02-22,Changed my mind,2258.19,Pending Pickup
+ORD577901,U1088,2026-06-15,Late delivery - no longer needed,6340.68,Pending Pickup
+ORD395881,U1037,2026-04-07,Missing parts/accessories,10444.49,Refunded
+ORD979165,U1004,2026-06-14,Late delivery - no longer needed,6558.92,Pending Pickup
+ORD442406,U1292,2026-02-09,Item defective/not working,295.5,Refunded
+ORD826406,U1645,2026-03-07,Missing parts/accessories,8476.26,Refunded
+ORD666413,U1340,2026-01-27,Quality not as expected,2321.12,Refunded
+ORD308876,U1795,2026-05-05,Item defective/not working,5983.58,Pending Pickup
+ORD730888,U1024,2026-01-18,Did not match product description,2563.3,Refunded
+ORD422364,U1102,2026-03-02,Product damaged on arrival,2478.23,Refunded
+ORD974453,U1054,2026-06-25,Wrong item delivered,10783.43,Pending Pickup
+ORD562669,U1768,2026-07-25,Did not match product description,3451.43,Refunded
+ORD871003,U1609,2026-02-12,Late delivery - no longer needed,365.47,Refunded
+ORD804626,U1273,2026-05-06,Product damaged on arrival,9318.14,Pending Pickup
+ORD703194,U1708,2026-07-20,Wrong item delivered,2007.07,Refunded
+ORD747817,U1585,2026-05-24,Better price found elsewhere,3921.54,Pending Pickup
+ORD523927,U1126,2026-03-26,Changed my mind,8744.04,Refunded
+ORD447454,U1479,2026-03-19,Size/fit issue,6768.26,Refunded
+ORD982832,U1560,2026-04-06,Quality not as expected,6086.2,Refunded
+ORD858068,U1489,2026-06-03,Wrong item delivered,11488.98,Pending Pickup
+ORD827779,U1490,2026-03-16,Wrong item delivered,1898.93,Processing
+ORD760281,U1643,2026-05-02,Wrong item delivered,4729.29,Refunded
+ORD422439,U1275,2026-01-18,Changed my mind,21641.33,Refunded
+ORD346470,U1771,2026-03-27,Product damaged on arrival,5069.81,Refunded
+ORD806434,U1648,2026-08-12,Product damaged on arrival,11049.8,Refunded
+ORD233096,U1768,2026-01-14,Did not match product description,6643.59,Refunded
+ORD794686,U1460,2026-06-23,Missing parts/accessories,46160.6,Refunded
+ORD882401,U1700,2026-07-20,Late delivery - no longer needed,2992.82,Refunded
+ORD540432,U1534,2026-02-26,Did not match product description,14342.19,Refunded
+ORD469922,U1503,2026-04-01,Better price found elsewhere,1683.16,Refunded
+ORD281938,U1375,2026-05-13,Late delivery - no longer needed,12667.52,Refunded
+ORD566415,U1157,2026-03-13,Size/fit issue,5518.7,Refunded
+ORD276412,U1023,2026-07-01,Did not match product description,9455.09,Pending Pickup
+ORD499319,U1300,2026-04-04,Missing parts/accessories,2501.13,Pending Pickup
+ORD774652,U1161,2026-03-01,Size/fit issue,32982.8,Refunded
+ORD140245,U1537,2026-07-28,Product damaged on arrival,1477.25,Refunded
+ORD240607,U1077,2026-08-03,Late delivery - no longer needed,37327.04,Processing
+ORD970702,U1522,2026-01-16,Did not match product description,3161.44,Refunded
+ORD326130,U1154,2026-04-24,Quality not as expected,26797.64,Processing
+ORD927554,U1304,2026-05-15,Wrong item delivered,16722.11,Refunded
+ORD353558,U1557,2026-02-03,Late delivery - no longer needed,2709.53,Refunded
+ORD103597,U1654,2026-07-03,Wrong item delivered,6094.65,Refunded
+ORD817552,U1361,2026-05-20,Changed my mind,2213.6,Pending Pickup
+ORD360702,U1045,2026-04-21,Better price found elsewhere,3376.14,Refunded
+ORD354134,U1009,2026-07-18,Size/fit issue,1357.02,Pending Pickup
+ORD593100,U1716,2026-04-12,Late delivery - no longer needed,9952.42,Refunded
+ORD243358,U1497,2026-05-07,Item defective/not working,18551.06,Refunded
+ORD768938,U1648,2026-04-17,Did not match product description,3629.88,Pending Pickup
+ORD116477,U1028,2026-05-01,Product damaged on arrival,6427.01,Pending Pickup
+ORD648421,U1685,2026-04-06,Late delivery - no longer needed,9747.07,Refunded
+ORD623420,U1712,2026-01-22,Changed my mind,3208.81,Refunded
+ORD326634,U1480,2026-03-01,Changed my mind,1591.32,Pending Pickup
+ORD932185,U1209,2026-01-25,Late delivery - no longer needed,10773.48,Refunded
+ORD390716,U1311,2026-06-27,Changed my mind,888.43,Refunded
+ORD248150,U1669,2026-05-07,Missing parts/accessories,7999.8,Refunded
+ORD137731,U1712,2026-08-07,Quality not as expected,6191.66,Pending Pickup
+ORD206157,U1718,2026-06-20,Changed my mind,5549.25,Refunded
+ORD451040,U1531,2026-06-15,Size/fit issue,1574.55,Processing
+ORD757386,U1068,2026-07-09,Size/fit issue,7778.96,Pending Pickup
+ORD687775,U1530,2026-06-29,Changed my mind,3935.41,Processing
+ORD102850,U1116,2026-06-28,Quality not as expected,13690.19,Processing
+ORD777304,U1589,2026-03-11,Better price found elsewhere,559.25,Pending Pickup
+ORD221060,U1350,2026-03-04,Changed my mind,120.79,Refunded
+ORD560073,U1305,2026-01-17,Product damaged on arrival,21868.31,Processing
+ORD924764,U1167,2026-06-19,Item defective/not working,44562.1,Refunded
+ORD295834,U1164,2026-03-21,Better price found elsewhere,859.31,Refunded
+ORD552074,U1067,2026-03-16,Size/fit issue,540.57,Processing
+ORD719766,U1610,2026-01-27,Better price found elsewhere,495.69,Refunded
+ORD857611,U1399,2026-07-08,Changed my mind,2800.89,Refunded
+ORD347864,U1350,2026-06-03,Product damaged on arrival,17684.76,Refunded
+ORD103778,U1714,2026-05-12,Item defective/not working,1300.65,Refunded
+ORD748696,U1347,2026-07-17,Did not match product description,10116.92,Pending Pickup
+ORD336455,U1313,2026-07-29,Product damaged on arrival,1576.27,Refunded
+ORD446782,U1112,2026-07-16,Quality not as expected,2425.15,Pending Pickup
+ORD999516,U1191,2026-08-12,Size/fit issue,2827.43,Refunded
+ORD714026,U1501,2026-04-06,Size/fit issue,41227.57,Processing
+ORD935484,U1397,2026-01-15,Product damaged on arrival,5189.49,Refunded
+ORD893596,U1060,2026-07-27,Product damaged on arrival,47931.51,Refunded
+ORD548186,U1542,2026-02-03,Quality not as expected,3406.55,Refunded
+ORD402283,U1026,2026-02-10,Quality not as expected,3950.42,Pending Pickup
+ORD360797,U1090,2026-06-05,Wrong item delivered,77985.33,Processing
+ORD458163,U1761,2026-04-09,Size/fit issue,5894.55,Refunded
+ORD669868,U1553,2026-04-17,Did not match product description,1426.83,Processing
+ORD996367,U1041,2026-01-30,Wrong item delivered,7071.42,Pending Pickup
+ORD154855,U1039,2026-01-15,Quality not as expected,1910.5,Refunded
+ORD406474,U1423,2026-03-20,Quality not as expected,170226.0,Processing
+ORD182676,U1585,2026-04-01,Better price found elsewhere,25743.21,Refunded
+ORD148303,U1330,2026-01-20,Product damaged on arrival,3403.51,Refunded
+ORD588780,U1420,2026-04-17,Did not match product description,3131.1,Pending Pickup
+ORD626604,U1103,2026-04-16,Better price found elsewhere,4613.0,Processing
+ORD260611,U1347,2026-01-09,Late delivery - no longer needed,1986.48,Processing
+ORD560997,U1753,2026-03-18,Late delivery - no longer needed,5862.42,Refunded
+ORD447605,U1424,2026-01-09,Quality not as expected,3360.91,Refunded
+ORD919282,U1692,2026-04-02,Wrong item delivered,50560.57,Refunded
+ORD831679,U1211,2026-02-05,Late delivery - no longer needed,50452.06,Refunded
+ORD944972,U1374,2026-05-11,Product damaged on arrival,88998.62,Refunded
+ORD793703,U1659,2026-02-27,Missing parts/accessories,8103.5,Processing
+ORD339826,U1785,2026-06-28,Did not match product description,5987.53,Refunded
+ORD869221,U1773,2026-01-21,Product damaged on arrival,697.1,Pending Pickup
+ORD884742,U1405,2026-01-21,Better price found elsewhere,71072.93,Pending Pickup
+ORD197466,U1382,2026-05-14,Product damaged on arrival,732.49,Refunded
+ORD538399,U1069,2026-05-31,Wrong item delivered,330.81,Pending Pickup
+ORD353411,U1432,2026-03-05,Changed my mind,4164.58,Refunded
+ORD541550,U1501,2026-02-15,Quality not as expected,13467.26,Processing
+ORD864989,U1089,2026-01-19,Product damaged on arrival,1879.61,Pending Pickup
+ORD525423,U1642,2026-02-01,Item defective/not working,1610.91,Refunded
+ORD469899,U1785,2026-01-19,Size/fit issue,3280.06,Refunded
+ORD275855,U1378,2026-05-29,Size/fit issue,8606.4,Refunded
+ORD329663,U1276,2026-02-28,Better price found elsewhere,1624.1,Refunded
+ORD985506,U1109,2026-02-01,Changed my mind,2348.41,Refunded
+ORD923690,U1165,2026-02-01,Changed my mind,6648.73,Refunded
+ORD661616,U1273,2026-03-30,Product damaged on arrival,4518.7,Refunded
+ORD292952,U1132,2026-08-05,Better price found elsewhere,7537.06,Refunded
+ORD533266,U1511,2026-04-29,Item defective/not working,1948.64,Processing
+ORD881390,U1598,2026-07-06,Late delivery - no longer needed,3539.05,Refunded
+ORD462351,U1602,2026-03-12,Item defective/not working,6232.15,Refunded
+ORD138770,U1093,2026-05-26,Product damaged on arrival,4729.28,Pending Pickup
+ORD261156,U1339,2026-06-13,Item defective/not working,5760.12,Pending Pickup
+ORD974758,U1007,2026-01-20,Product damaged on arrival,659.75,Processing
+ORD514461,U1191,2026-06-06,Wrong item delivered,2775.14,Refunded
+ORD226395,U1789,2026-01-19,Size/fit issue,12000.06,Refunded
+ORD516721,U1435,2026-06-27,Better price found elsewhere,6545.57,Refunded
+ORD305067,U1163,2026-07-19,Late delivery - no longer needed,1155.6,Refunded
+ORD199096,U1572,2026-06-29,Missing parts/accessories,4453.6,Processing
+ORD339683,U1092,2026-03-03,Size/fit issue,1239.83,Pending Pickup
+ORD501464,U1155,2026-05-07,Changed my mind,1830.16,Refunded
+ORD570077,U1271,2026-07-12,Wrong item delivered,1499.55,Refunded
+ORD486706,U1104,2026-04-14,Product damaged on arrival,2344.22,Pending Pickup
+ORD403858,U1639,2026-03-27,Better price found elsewhere,9700.29,Refunded
+ORD596403,U1215,2026-03-05,Late delivery - no longer needed,98.37,Pending Pickup
+ORD500823,U1138,2026-07-11,Quality not as expected,888.5,Refunded
+ORD550168,U1640,2026-07-17,Wrong item delivered,8092.3,Refunded
+ORD797839,U1355,2026-07-20,Missing parts/accessories,4612.25,Refunded
+ORD974098,U1285,2026-05-20,Late delivery - no longer needed,4934.13,Refunded
+ORD845217,U1292,2026-03-28,Wrong item delivered,6710.88,Refunded
+ORD373484,U1138,2026-05-18,Product damaged on arrival,6504.54,Processing
+ORD355090,U1776,2026-05-07,Size/fit issue,3607.09,Processing
+ORD234927,U1515,2026-06-21,Did not match product description,1247.56,Pending Pickup
+ORD244185,U1028,2026-06-15,Did not match product description,3503.36,Pending Pickup
+ORD451577,U1150,2026-05-18,Changed my mind,571.24,Pending Pickup
+ORD712495,U1395,2026-04-28,Did not match product description,2572.38,Processing
+ORD776095,U1558,2026-07-16,Changed my mind,1100.32,Refunded
+ORD882401,U1700,2026-07-21,Did not match product description,2992.76,Processing
+ORD260378,U1575,2026-04-17,Quality not as expected,494.03,Refunded
+ORD746624,U1201,2026-04-22,Changed my mind,290.8,Refunded
+ORD529512,U1052,2026-02-01,Changed my mind,1353.48,Pending Pickup
+ORD279516,U1675,2026-06-08,Quality not as expected,7034.01,Refunded
+ORD584570,U1015,2026-03-17,Quality not as expected,2621.62,Refunded
+ORD742882,U1589,2026-06-18,Item defective/not working,12376.38,Processing
+ORD526932,U1688,2026-06-21,Product damaged on arrival,37256.78,Processing
+ORD905363,U1310,2026-06-29,Late delivery - no longer needed,28809.53,Processing
+ORD177797,U1169,2026-01-28,Wrong item delivered,3638.62,Processing
+ORD828509,U1030,2026-04-15,Product damaged on arrival,7059.48,Processing
+ORD482001,U1788,2026-07-12,Changed my mind,10993.4,Pending Pickup
+ORD570468,U1558,2026-03-14,Did not match product description,5747.21,Refunded
+ORD824876,U1382,2026-02-23,Did not match product description,410.1,Refunded
+ORD406019,U1041,2026-02-19,Late delivery - no longer needed,2509.89,Refunded
+ORD459315,U1420,2026-02-21,Product damaged on arrival,22024.31,Refunded
+ORD923856,U1422,2026-02-20,Better price found elsewhere,227902.27,Processing
+ORD955063,U1794,2026-07-26,Size/fit issue,37636.87,Pending Pickup
+ORD778981,U1409,2026-05-04,Product damaged on arrival,4565.68,Pending Pickup
+ORD197177,U1687,2026-07-31,Size/fit issue,4648.88,Processing
+ORD339747,U1678,2026-06-25,Late delivery - no longer needed,10235.57,Refunded
+ORD768550,U1517,2026-07-24,Wrong item delivered,3226.64,Pending Pickup
+ORD674600,U1352,2026-07-21,Better price found elsewhere,5193.57,Processing
+ORD709775,U1760,2026-02-26,Quality not as expected,14549.16,Refunded
+ORD721497,U1594,2026-04-07,Item defective/not working,3197.32,Refunded
+ORD876629,U1278,2026-05-02,Size/fit issue,3068.39,Refunded
+ORD770318,U1499,2026-07-14,Did not match product description,2893.36,Refunded
+ORD118151,U1685,2026-07-30,Quality not as expected,1877.78,Refunded
+ORD631187,U1782,2026-02-07,Quality not as expected,22260.04,Pending Pickup
+ORD126735,U1086,2026-02-12,Late delivery - no longer needed,5518.16,Refunded
+ORD922786,U1213,2026-07-08,Product damaged on arrival,483.59,Refunded
+ORD693101,U1495,2026-04-03,Product damaged on arrival,9379.27,Refunded
+ORD905843,U1307,2026-02-02,Item defective/not working,1502.36,Pending Pickup
+ORD289570,U1236,2026-02-20,Item defective/not working,7645.08,Refunded
+ORD951304,U1697,2026-03-25,Item defective/not working,2381.65,Pending Pickup
+ORD353880,U1744,2026-05-16,Quality not as expected,72880.69,Pending Pickup
+ORD582171,U1192,2026-07-07,Product damaged on arrival,487.25,Refunded
+ORD123853,U1340,2026-05-26,Product damaged on arrival,4070.17,Pending Pickup
+ORD107432,U1050,2026-02-13,Changed my mind,18231.01,Pending Pickup
+ORD460776,U1490,2026-07-03,Better price found elsewhere,45777.89,Refunded
+ORD397159,U1290,2026-02-24,Size/fit issue,1505.0,Pending Pickup
+ORD565463,U1771,2026-02-26,Missing parts/accessories,1272.36,Processing
+ORD844996,U1541,2026-07-02,Better price found elsewhere,1145.28,Refunded
+ORD463251,U1652,2026-07-03,Product damaged on arrival,76355.16,Processing
+ORD923856,U1422,2026-02-14,Changed my mind,245573.45,Processing
+ORD371661,U1041,2026-03-31,Missing parts/accessories,8992.15,Refunded
+ORD533828,U1161,2026-06-23,Item defective/not working,49061.64,Refunded
+ORD367658,U1012,2026-03-18,Product damaged on arrival,781.59,Pending Pickup
+ORD583071,U1209,2026-04-20,Missing parts/accessories,64330.41,Processing
+ORD518504,U1592,2026-02-16,Size/fit issue,4503.62,Pending Pickup
+ORD183840,U1480,2026-05-03,Wrong item delivered,64686.34,Refunded
+ORD520872,U1511,2026-05-01,Late delivery - no longer needed,1622.26,Pending Pickup
+ORD868040,U1365,2026-02-04,Quality not as expected,1518.37,Refunded
+ORD232219,U1674,2026-03-15,Wrong item delivered,11078.6,Refunded
+ORD943623,U1594,2026-02-13,Size/fit issue,8152.33,Refunded
+ORD281375,U1440,2026-05-23,Item defective/not working,9672.98,Refunded
+ORD576937,U1323,2026-05-09,Wrong item delivered,77391.0,Processing
+ORD475531,U1619,2026-07-09,Size/fit issue,643.71,Refunded
+ORD873876,U1647,2026-06-20,Product damaged on arrival,7627.9,Processing
+ORD793464,U1133,2026-02-03,Item defective/not working,7825.85,Refunded
+ORD523927,U1126,2026-03-31,Better price found elsewhere,9381.24,Refunded
+ORD602123,U1109,2026-01-28,Did not match product description,3295.9,Refunded
+ORD169778,U1194,2026-06-01,Quality not as expected,8069.92,Processing
+ORD233699,U1585,2026-01-07,Late delivery - no longer needed,2837.57,Refunded
+ORD198690,U1173,2026-04-10,Product damaged on arrival,8391.16,Refunded
+ORD550361,U1085,2026-06-15,Product damaged on arrival,3307.44,Refunded
+ORD201972,U1394,2026-01-23,Late delivery - no longer needed,15091.03,Refunded
+ORD183493,U1118,2026-01-24,Changed my mind,1301.07,Refunded
+ORD747817,U1585,2026-05-16,Quality not as expected,3722.43,Refunded
+ORD577079,U1766,2026-05-19,Missing parts/accessories,3339.42,Pending Pickup
+ORD854892,U1038,2026-03-01,Missing parts/accessories,5877.8,Processing
+ORD530744,U1223,2026-05-26,Size/fit issue,8721.93,Refunded
+ORD389347,U1122,2026-05-23,Wrong item delivered,1227.49,Processing
+ORD664032,U1589,2026-06-12,Size/fit issue,26338.97,Refunded
+ORD225638,U1109,2026-08-02,Late delivery - no longer needed,17763.73,Processing
+ORD828509,U1030,2026-04-05,Better price found elsewhere,7239.11,Processing
+ORD211380,U1512,2026-08-03,Did not match product description,808.03,Processing
+ORD102359,U1441,2026-03-20,Quality not as expected,249464.77,Pending Pickup
+ORD616440,U1217,2026-04-23,Late delivery - no longer needed,1652.73,Refunded
+ORD833111,U1319,2026-04-22,Better price found elsewhere,450.18,Processing
+ORD162866,U1198,2026-06-06,Did not match product description,6312.39,Processing
+ORD412453,U1066,2026-02-09,Did not match product description,12270.17,Pending Pickup
+ORD169032,U1590,2026-07-13,Item defective/not working,2737.78,Refunded
+ORD593515,U1752,2026-05-15,Product damaged on arrival,642.07,Processing
+ORD229953,U1589,2026-06-26,Quality not as expected,17426.71,Processing
+ORD270629,U1104,2026-07-21,Size/fit issue,25184.8,Refunded
+ORD927550,U1757,2026-02-06,Item defective/not working,6411.5,Pending Pickup
+ORD389933,U1762,2026-05-10,Size/fit issue,1811.81,Refunded
+ORD680938,U1591,2026-07-10,Better price found elsewhere,2167.49,Refunded
+ORD669410,U1452,2026-02-17,Better price found elsewhere,3716.35,Refunded
+ORD792956,U1738,2026-06-16,Missing parts/accessories,3674.71,Refunded
+ORD369232,U1660,2026-03-18,Did not match product description,7192.38,Refunded
+ORD705835,U1505,2026-04-10,Size/fit issue,1320.35,Refunded
+ORD447605,U1424,2026-01-18,Did not match product description,2966.09,Processing
+ORD982832,U1560,2026-04-07,Product damaged on arrival,6347.61,Pending Pickup
+ORD520872,U1511,2026-05-10,Changed my mind,1658.9,Refunded
+ORD248950,U1256,2026-06-23,Late delivery - no longer needed,690.29,Refunded
+ORD435027,U1114,2026-03-05,Product damaged on arrival,1744.61,Refunded
+ORD463737,U1167,2026-01-31,Product damaged on arrival,10343.24,Refunded
+ORD398810,U1562,2026-03-06,Did not match product description,686.25,Refunded
+ORD904073,U1490,2026-07-12,Item defective/not working,3508.95,Pending Pickup
+ORD117610,U1070,2026-08-10,Late delivery - no longer needed,556.03,Refunded
+ORD352382,U1048,2026-05-20,Did not match product description,8551.57,Refunded
+ORD297517,U1460,2026-07-19,Late delivery - no longer needed,3847.65,Pending Pickup
+ORD390607,U1056,2026-05-24,Wrong item delivered,4247.63,Refunded
+ORD844338,U1013,2026-03-09,Late delivery - no longer needed,3474.19,Pending Pickup
+ORD385822,U1774,2026-04-27,Product damaged on arrival,211.88,Processing
+ORD627464,U1411,2026-05-22,Size/fit issue,3041.81,Refunded
+ORD319964,U1778,2026-05-06,Item defective/not working,57587.02,Processing
+ORD631187,U1782,2026-02-04,Size/fit issue,22252.16,Refunded
+ORD183568,U1724,2026-03-03,Item defective/not working,10068.0,Refunded
+ORD371393,U1077,2026-06-29,Missing parts/accessories,77137.28,Processing
+ORD317385,U1338,2026-05-28,Item defective/not working,18436.79,Pending Pickup
+ORD603645,U1486,2026-06-24,Did not match product description,22383.63,Processing
+ORD384748,U1318,2026-07-06,Size/fit issue,10482.39,Refunded
+ORD337792,U1457,2026-02-25,Quality not as expected,5360.77,Processing
+ORD176319,U1193,2026-05-19,Late delivery - no longer needed,6243.56,Refunded
+ORD495958,U1245,2026-02-27,Item defective/not working,2267.36,Refunded
+ORD278591,U1192,2026-02-08,Quality not as expected,310.57,Refunded
+ORD525239,U1509,2026-04-10,Product damaged on arrival,8738.97,Refunded
+ORD142618,U1286,2026-03-09,Item defective/not working,4984.08,Pending Pickup
+ORD341479,U1597,2026-05-29,Did not match product description,5463.89,Refunded
+ORD429824,U1499,2026-07-23,Size/fit issue,4327.6,Refunded
+ORD114281,U1280,2026-08-04,Better price found elsewhere,665.23,Refunded
+ORD685061,U1268,2026-05-28,Late delivery - no longer needed,921.19,Processing
+ORD295083,U1151,2026-06-02,Quality not as expected,1781.08,Refunded
+ORD425896,U1495,2026-01-13,Did not match product description,6793.64,Refunded
+ORD954978,U1269,2026-04-29,Size/fit issue,287.25,Pending Pickup
+ORD305813,U1751,2026-06-03,Changed my mind,3184.68,Processing
+ORD631697,U1442,2026-07-11,Quality not as expected,1860.58,Pending Pickup
+ORD792398,U1143,2026-05-12,Better price found elsewhere,19333.77,Processing
+ORD876533,U1571,2026-01-20,Better price found elsewhere,1982.76,Refunded
+ORD471091,U1610,2026-04-14,Missing parts/accessories,18131.61,Refunded
+ORD782402,U1066,2026-01-21,Did not match product description,1456.83,Refunded
+ORD843841,U1333,2026-04-29,Quality not as expected,7895.29,Refunded
+ORD225400,U1666,2026-06-23,Better price found elsewhere,2106.82,Refunded
+ORD911288,U1693,2026-06-03,Late delivery - no longer needed,6329.76,Refunded
+ORD371442,U1119,2026-05-11,Better price found elsewhere,19834.38,Refunded
+ORD113851,U1294,2026-01-14,Missing parts/accessories,6409.6,Pending Pickup
+ORD842222,U1523,2026-01-12,Late delivery - no longer needed,941.53,Refunded
+ORD556413,U1620,2026-05-18,Missing parts/accessories,2071.35,Refunded
+ORD569281,U1483,2026-08-10,Product damaged on arrival,581.86,Refunded
+ORD137726,U1589,2026-06-27,Wrong item delivered,1727.5,Pending Pickup
+ORD766123,U1559,2026-04-13,Wrong item delivered,1307.3,Processing
+ORD962177,U1585,2026-06-16,Product damaged on arrival,2236.69,Refunded
+ORD624157,U1124,2026-06-12,Better price found elsewhere,5893.34,Pending Pickup
+ORD824619,U1372,2026-06-10,Product damaged on arrival,6593.4,Refunded
+ORD820442,U1487,2026-02-08,Item defective/not working,3997.67,Refunded
+ORD455305,U1455,2026-02-04,Missing parts/accessories,6415.69,Refunded
+ORD576937,U1323,2026-05-07,Quality not as expected,80916.0,Refunded
+ORD304043,U1385,2026-05-22,Better price found elsewhere,1758.36,Pending Pickup
+ORD752801,U1784,2026-05-16,Missing parts/accessories,357.96,Pending Pickup
+ORD456637,U1496,2026-07-22,Item defective/not working,4244.66,Processing
+ORD171000,U1597,2026-02-03,Product damaged on arrival,1527.92,Pending Pickup
+ORD592585,U1310,2026-05-17,Size/fit issue,173616.8,Refunded
+ORD495618,U1342,2026-07-15,Wrong item delivered,1597.26,Refunded
+ORD614345,U1747,2026-02-28,Missing parts/accessories,1785.33,Processing
+ORD962596,U1478,2026-02-10,Wrong item delivered,11784.8,Pending Pickup
+ORD635490,U1075,2026-07-10,Product damaged on arrival,9885.58,Pending Pickup
+ORD630420,U1352,2026-01-25,Missing parts/accessories,8768.03,Refunded
+ORD109490,U1196,2026-07-28,Quality not as expected,560.6,Pending Pickup
+ORD552074,U1067,2026-03-11,Better price found elsewhere,514.48,Processing
+ORD682215,U1073,2026-06-28,Better price found elsewhere,121538.66,Pending Pickup
+ORD793875,U1378,2026-02-06,Item defective/not working,16093.95,Processing
+ORD684900,U1786,2026-03-31,Did not match product description,4969.32,Pending Pickup
+ORD922987,U1734,2026-02-03,Missing parts/accessories,648.0,Pending Pickup
+ORD355218,U1140,2026-01-16,Size/fit issue,6822.79,Refunded
+ORD276728,U1225,2026-08-08,Late delivery - no longer needed,6231.69,Refunded
+ORD700556,U1274,2026-02-10,Changed my mind,29094.64,Pending Pickup
+ORD714026,U1501,2026-04-11,Did not match product description,38738.25,Processing
+ORD618306,U1661,2026-06-08,Better price found elsewhere,24488.77,Pending Pickup
+ORD840502,U1401,2026-07-12,Size/fit issue,2131.49,Refunded
+ORD214846,U1432,2026-06-21,Wrong item delivered,3134.46,Processing
+ORD459983,U1647,2026-05-04,Product damaged on arrival,17313.56,Refunded
+ORD271930,U1589,2026-07-27,Changed my mind,45664.89,Refunded
+ORD645742,U1532,2026-05-31,Quality not as expected,4480.25,Refunded
+ORD892587,U1390,2026-02-09,Wrong item delivered,20614.93,Refunded
+ORD917755,U1349,2026-06-29,Quality not as expected,2935.1,Refunded
+ORD397120,U1318,2026-03-17,Product damaged on arrival,59580.65,Pending Pickup
+ORD456082,U1394,2026-04-18,Item defective/not working,1260.23,Pending Pickup
+ORD943340,U1553,2026-04-27,Wrong item delivered,107704.02,Refunded
+ORD367130,U1715,2026-03-06,Late delivery - no longer needed,452.22,Pending Pickup
+ORD359533,U1484,2026-07-08,Did not match product description,662.01,Pending Pickup
+ORD430924,U1548,2026-07-31,Missing parts/accessories,3639.15,Refunded
+ORD495327,U1360,2026-02-26,Missing parts/accessories,4727.25,Refunded
+ORD200893,U1617,2026-02-23,Product damaged on arrival,4562.02,Refunded
+ORD834120,U1063,2026-04-24,Size/fit issue,6747.51,Refunded
+ORD249419,U1547,2026-04-26,Wrong item delivered,3955.8,Pending Pickup
+ORD769868,U1542,2026-07-20,Size/fit issue,1855.19,Pending Pickup
+ORD970872,U1155,2026-08-10,Size/fit issue,2031.01,Refunded
+ORD478653,U1355,2026-03-13,Quality not as expected,4201.27,Pending Pickup
+ORD253095,U1248,2026-04-16,Product damaged on arrival,27611.15,Refunded
+ORD948876,U1402,2026-02-13,Item defective/not working,4787.17,Refunded
+ORD706005,U1458,2026-03-24,Item defective/not working,3874.63,Refunded
+ORD579696,U1373,2026-06-13,Late delivery - no longer needed,2821.41,Processing
+ORD986142,U1676,2026-02-05,Size/fit issue,8752.72,Processing
+ORD781539,U1606,2026-06-17,Wrong item delivered,2793.17,Processing
+ORD979579,U1228,2026-06-22,Better price found elsewhere,85978.78,Processing
+ORD193186,U1342,2026-03-12,Better price found elsewhere,4495.97,Pending Pickup
+ORD182160,U1684,2026-04-03,Size/fit issue,4692.83,Processing
+ORD787449,U1213,2026-02-25,Product damaged on arrival,9684.76,Refunded
+ORD331854,U1127,2026-06-13,Late delivery - no longer needed,12717.96,Processing
+ORD736613,U1470,2026-02-26,Late delivery - no longer needed,5560.38,Refunded
+ORD292930,U1227,2026-03-04,Product damaged on arrival,3625.13,Pending Pickup
+ORD414694,U1796,2026-04-12,Missing parts/accessories,6760.69,Refunded
+ORD335149,U1640,2026-02-18,Wrong item delivered,6944.76,Processing
+ORD434562,U1462,2026-05-23,Missing parts/accessories,2641.09,Refunded
+ORD265327,U1434,2026-06-04,Size/fit issue,12921.04,Refunded
+ORD200647,U1120,2026-01-21,Size/fit issue,3515.83,Pending Pickup
+ORD466634,U1574,2026-03-28,Quality not as expected,260.93,Processing
+ORD209153,U1483,2026-01-21,Item defective/not working,4921.95,Refunded
+ORD140579,U1467,2026-03-27,Wrong item delivered,2023.16,Refunded
+ORD852067,U1632,2026-08-04,Size/fit issue,5381.52,Refunded
+ORD427357,U1425,2026-03-28,Better price found elsewhere,2285.92,Refunded
+ORD570735,U1240,2026-08-06,Late delivery - no longer needed,14007.24,Refunded
+ORD914659,U1735,2026-04-19,Changed my mind,4607.94,Refunded
+ORD119865,U1721,2026-02-05,Missing parts/accessories,1941.42,Processing
+ORD444389,U1799,2026-02-11,Item defective/not working,1290.74,Refunded
+ORD363368,U1386,2026-02-17,Did not match product description,3163.6,Refunded
+ORD557861,U1537,2026-06-16,Did not match product description,1327.76,Processing
+ORD791998,U1502,2026-04-10,Wrong item delivered,1334.5,Refunded
+ORD706435,U1671,2026-01-19,Did not match product description,3148.26,Processing
+ORD725818,U1355,2026-07-10,Size/fit issue,1040.51,Processing
+ORD546379,U1212,2026-01-27,Better price found elsewhere,2148.23,Refunded
+ORD103380,U1726,2026-04-13,Missing parts/accessories,397.81,Pending Pickup
+ORD240438,U1271,2026-05-15,Quality not as expected,2190.02,Processing
+ORD359896,U1673,2026-07-24,Better price found elsewhere,5152.44,Refunded
+ORD793805,U1104,2026-02-19,Late delivery - no longer needed,8327.96,Refunded
+ORD970110,U1728,2026-06-12,Wrong item delivered,2878.71,Refunded
+ORD595765,U1449,2026-01-28,Product damaged on arrival,3310.11,Pending Pickup
+ORD669410,U1452,2026-02-19,Product damaged on arrival,3259.32,Refunded
+ORD436320,U1254,2026-03-07,Did not match product description,1706.48,Processing
+ORD428459,U1025,2026-07-16,Did not match product description,1520.38,Processing
+ORD359896,U1673,2026-07-18,Better price found elsewhere,4986.14,Pending Pickup
+ORD945853,U1620,2026-06-13,Late delivery - no longer needed,2083.24,Processing
+ORD319964,U1778,2026-04-28,Product damaged on arrival,61354.83,Refunded
+ORD229592,U1466,2026-06-04,Changed my mind,4856.36,Refunded
+ORD780400,U1357,2026-03-21,Did not match product description,5768.86,Pending Pickup
+ORD802712,U1298,2026-03-21,Wrong item delivered,3879.94,Refunded
+ORD538960,U1270,2026-02-13,Quality not as expected,10521.2,Pending Pickup
+ORD421327,U1511,2026-04-24,Size/fit issue,2730.49,Pending Pickup
+ORD874368,U1560,2026-05-09,Did not match product description,9865.98,Refunded
+ORD613426,U1296,2026-06-23,Changed my mind,1642.99,Refunded
+ORD899081,U1110,2026-02-21,Late delivery - no longer needed,562.23,Refunded
+ORD105150,U1454,2026-01-20,Quality not as expected,691.71,Refunded
+ORD878322,U1111,2026-04-12,Missing parts/accessories,1003.33,Refunded
+ORD294217,U1521,2026-07-31,Missing parts/accessories,32271.56,Refunded
+ORD813914,U1572,2026-04-14,Size/fit issue,438.95,Processing
+ORD477379,U1430,2026-06-21,Size/fit issue,146353.75,Refunded
+ORD881127,U1683,2026-02-23,Missing parts/accessories,7835.97,Processing
+ORD621734,U1061,2026-02-03,Size/fit issue,5524.89,Refunded
+ORD246630,U1671,2026-06-13,Wrong item delivered,16700.24,Refunded
+ORD425896,U1495,2026-01-09,Wrong item delivered,6329.21,Refunded
+ORD333251,U1272,2026-05-11,Did not match product description,7104.19,Refunded
+ORD160784,U1763,2026-04-01,Better price found elsewhere,36929.73,Pending Pickup
+ORD629196,U1344,2026-02-01,Quality not as expected,35062.21,Refunded
+ORD523927,U1126,2026-03-27,Quality not as expected,9735.66,Refunded
+ORD802912,U1333,2026-04-01,Item defective/not working,1561.2,Processing
+ORD916818,U1273,2026-02-18,Product damaged on arrival,3288.25,Refunded
+ORD515277,U1570,2026-06-03,Changed my mind,6587.7,Pending Pickup
+ORD264586,U1521,2026-02-25,Changed my mind,7415.85,Refunded
+ORD804626,U1273,2026-04-25,Product damaged on arrival,9259.71,Pending Pickup
+ORD481878,U1502,2026-06-11,Late delivery - no longer needed,2405.24,Refunded
+ORD526932,U1688,2026-06-17,Did not match product description,39051.82,Refunded
+ORD516721,U1435,2026-06-25,Changed my mind,5800.32,Processing
+ORD242900,U1220,2026-02-10,Did not match product description,8372.14,Refunded
+ORD886806,U1746,2026-02-07,Better price found elsewhere,30245.21,Processing
+ORD983044,U1370,2026-04-03,Product damaged on arrival,20932.12,Refunded
+ORD583071,U1209,2026-04-19,Did not match product description,70752.36,Refunded
+ORD718249,U1519,2026-05-01,Did not match product description,1732.03,Processing
+ORD869446,U1523,2026-06-20,Wrong item delivered,7354.25,Refunded
+ORD186226,U1114,2026-07-28,Changed my mind,1428.13,Refunded
+ORD750925,U1273,2026-02-08,Late delivery - no longer needed,4200.09,Refunded
+ORD689107,U1200,2026-05-23,Changed my mind,2042.2,Refunded
+ORD520007,U1163,2026-05-16,Changed my mind,699.06,Refunded
+ORD732094,U1507,2026-03-01,Product damaged on arrival,108433.92,Refunded
+ORD436168,U1558,2026-07-08,Item defective/not working,2136.92,Refunded
+ORD984384,U1145,2026-04-13,Missing parts/accessories,3031.31,Refunded
+ORD997588,U1586,2026-04-19,Product damaged on arrival,2741.63,Refunded
+ORD134504,U1138,2026-07-15,Missing parts/accessories,2203.68,Refunded
+ORD887558,U1760,2026-02-04,Did not match product description,4319.85,Refunded
+ORD948876,U1402,2026-02-10,Size/fit issue,4899.88,Refunded
+ORD248549,U1020,2026-03-18,Wrong item delivered,12111.02,Refunded
+ORD590199,U1713,2026-06-07,Size/fit issue,5056.66,Refunded
+ORD502651,U1328,2026-06-29,Changed my mind,5442.24,Refunded
+ORD251337,U1451,2026-03-26,Product damaged on arrival,20357.28,Pending Pickup
+ORD272408,U1267,2026-02-27,Item defective/not working,26462.91,Processing
+ORD944668,U1112,2026-02-11,Missing parts/accessories,4587.22,Refunded
+ORD980537,U1461,2026-08-07,Changed my mind,821.6,Pending Pickup
+ORD344602,U1586,2026-03-01,Did not match product description,1248.41,Refunded
+ORD518045,U1267,2026-04-07,Size/fit issue,43507.7,Refunded
+ORD481760,U1795,2026-06-27,Wrong item delivered,2339.97,Refunded
+ORD816339,U1415,2026-04-01,Missing parts/accessories,3581.85,Processing
+ORD222623,U1416,2026-04-25,Late delivery - no longer needed,445.68,Refunded
+ORD884277,U1663,2026-02-08,Late delivery - no longer needed,194536.39,Refunded
+ORD477114,U1526,2026-07-09,Item defective/not working,3147.34,Pending Pickup
+ORD447605,U1424,2026-01-12,Item defective/not working,2946.49,Refunded
+ORD109291,U1526,2026-03-25,Missing parts/accessories,2544.84,Refunded
+ORD748663,U1481,2026-07-28,Late delivery - no longer needed,43769.24,Refunded
+ORD415942,U1295,2026-03-28,Better price found elsewhere,5833.26,Processing
+ORD764323,U1743,2026-03-05,Product damaged on arrival,472.01,Refunded
+ORD145672,U1270,2026-01-24,Missing parts/accessories,5232.02,Refunded
+ORD135730,U1442,2026-02-11,Item defective/not working,288047.45,Processing
+ORD437406,U1229,2026-03-15,Missing parts/accessories,3731.68,Refunded
+ORD943721,U1110,2026-07-21,Product damaged on arrival,2344.23,Refunded
+ORD581741,U1550,2026-06-01,Changed my mind,12596.54,Processing
+ORD827851,U1242,2026-07-11,Item defective/not working,1777.96,Refunded
+ORD359533,U1484,2026-06-30,Product damaged on arrival,697.14,Refunded
+ORD305399,U1082,2026-04-16,Better price found elsewhere,4873.04,Pending Pickup
+ORD523927,U1126,2026-03-31,Better price found elsewhere,9403.75,Processing
+ORD243358,U1497,2026-05-03,Did not match product description,19257.37,Refunded
+ORD704168,U1061,2026-06-08,Wrong item delivered,1199.25,Pending Pickup
+ORD260422,U1446,2026-03-16,Quality not as expected,8017.81,Pending Pickup
+ORD877025,U1131,2026-07-11,Missing parts/accessories,4403.19,Refunded
+ORD113851,U1294,2026-01-27,Item defective/not working,5911.66,Processing
+ORD648421,U1685,2026-04-07,Better price found elsewhere,8993.44,Pending Pickup
+ORD158240,U1182,2026-03-30,Size/fit issue,15367.17,Processing
+ORD365499,U1141,2026-05-01,Changed my mind,6334.85,Processing
+ORD879682,U1226,2026-07-16,Changed my mind,49043.51,Refunded
+ORD972099,U1231,2026-02-27,Wrong item delivered,12044.14,Refunded
+ORD559142,U1588,2026-01-06,Missing parts/accessories,1871.82,Processing
+ORD633447,U1115,2026-04-24,Product damaged on arrival,87.42,Refunded
+ORD708396,U1412,2026-04-01,Did not match product description,1822.75,Refunded
+ORD934891,U1736,2026-05-23,Late delivery - no longer needed,19859.31,Refunded
+ORD372173,U1253,2026-04-15,Changed my mind,11389.47,Pending Pickup
+ORD104968,U1247,2026-03-05,Wrong item delivered,17667.75,Refunded
+ORD568046,U1330,2026-04-12,Changed my mind,3513.83,Pending Pickup
+ORD860863,U1582,2026-06-19,Did not match product description,2910.89,Refunded
+ORD440638,U1337,2026-06-26,Missing parts/accessories,2368.93,Processing
+ORD542983,U1302,2026-02-23,Missing parts/accessories,8660.68,Refunded
+ORD304653,U1740,2026-07-28,Missing parts/accessories,1699.04,Pending Pickup
+ORD280004,U1243,2026-06-17,Item defective/not working,3320.83,Processing
+ORD760387,U1380,2026-01-20,Changed my mind,1775.53,Refunded
+ORD533112,U1530,2026-05-20,Wrong item delivered,968.75,Refunded
+ORD109205,U1037,2026-02-06,Product damaged on arrival,864.9,Processing
+ORD141120,U1100,2026-04-29,Quality not as expected,2855.14,Refunded
+ORD678985,U1521,2026-06-06,Better price found elsewhere,468.69,Processing
+ORD847251,U1207,2026-06-23,Late delivery - no longer needed,237.99,Pending Pickup
+ORD470251,U1168,2026-05-08,Did not match product description,2888.63,Refunded
+ORD998062,U1369,2026-05-07,Product damaged on arrival,1146.37,Refunded
+ORD927550,U1757,2026-02-12,Changed my mind,6469.33,Refunded
+ORD176590,U1020,2026-02-18,Size/fit issue,3518.92,Refunded
+ORD601639,U1548,2026-07-18,Late delivery - no longer needed,6924.77,Processing
+ORD601515,U1647,2026-04-25,Size/fit issue,6051.95,Refunded
+ORD767451,U1272,2026-02-17,Size/fit issue,8220.47,Refunded
+ORD262288,U1280,2026-03-07,Changed my mind,14614.74,Refunded
+ORD582752,U1148,2026-03-22,Late delivery - no longer needed,43292.29,Refunded
+ORD337076,U1695,2026-03-27,Did not match product description,6593.11,Pending Pickup
+ORD667156,U1513,2026-04-21,Did not match product description,896.31,Processing
+ORD100754,U1795,2026-01-12,Wrong item delivered,5719.48,Processing
+ORD334981,U1499,2026-07-21,Late delivery - no longer needed,19072.36,Pending Pickup
+ORD212608,U1129,2026-08-05,Changed my mind,2903.8,Pending Pickup
+ORD103264,U1203,2026-04-28,Wrong item delivered,7836.62,Pending Pickup
+ORD940886,U1361,2026-07-04,Changed my mind,7659.21,Pending Pickup
+ORD508949,U1292,2026-01-24,Wrong item delivered,12786.01,Processing
+ORD556587,U1335,2026-07-14,Quality not as expected,4634.59,Pending Pickup
+ORD831059,U1792,2026-02-12,Better price found elsewhere,17008.32,Processing
+ORD706774,U1676,2026-01-14,Product damaged on arrival,99.82,Refunded
+ORD289540,U1087,2026-02-24,Item defective/not working,10360.85,Processing
+ORD762951,U1466,2026-06-25,Wrong item delivered,874.46,Refunded
+ORD536896,U1352,2026-03-12,Did not match product description,5449.86,Refunded
+ORD105411,U1772,2026-05-13,Wrong item delivered,18505.16,Refunded
+ORD913331,U1402,2026-03-13,Missing parts/accessories,6606.0,Pending Pickup
+ORD639086,U1204,2026-06-02,Did not match product description,10053.56,Processing
+ORD182011,U1234,2026-03-16,Size/fit issue,1079.29,Processing
+ORD476368,U1549,2026-06-21,Did not match product description,2414.39,Processing
+ORD555714,U1101,2026-02-19,Changed my mind,4054.82,Refunded
+ORD110945,U1223,2026-03-19,Wrong item delivered,5132.94,Refunded
+ORD101371,U1740,2026-07-17,Did not match product description,4826.4,Processing
+ORD322333,U1026,2026-01-13,Product damaged on arrival,5613.09,Processing
+ORD824117,U1668,2026-06-01,Size/fit issue,2600.34,Processing
+ORD128962,U1248,2026-05-12,Late delivery - no longer needed,11533.82,Pending Pickup
+ORD236219,U1010,2026-07-15,Item defective/not working,8409.74,Refunded
+ORD460212,U1022,2026-01-12,Missing parts/accessories,684.55,Pending Pickup
+ORD167423,U1352,2026-02-16,Item defective/not working,4904.97,Refunded
+ORD893315,U1392,2026-04-09,Did not match product description,3281.01,Processing
+ORD722476,U1763,2026-06-30,Did not match product description,10506.72,Processing
+ORD189689,U1063,2026-07-08,Changed my mind,95489.17,Pending Pickup
+ORD319275,U1701,2026-05-12,Missing parts/accessories,22619.29,Pending Pickup
+ORD467744,U1629,2026-05-12,Missing parts/accessories,6826.05,Refunded
+ORD245939,U1649,2026-07-10,Wrong item delivered,4873.72,Processing
+ORD510420,U1460,2026-06-18,Better price found elsewhere,1328.33,Pending Pickup
+ORD414849,U1046,2026-02-14,Item defective/not working,389.36,Refunded
+ORD978135,U1170,2026-02-06,Product damaged on arrival,23719.26,Pending Pickup
+ORD979979,U1577,2026-05-30,Quality not as expected,717.48,Refunded
+ORD258051,U1251,2026-02-18,Late delivery - no longer needed,17280.62,Refunded
+ORD782402,U1066,2026-01-25,Item defective/not working,1373.11,Refunded
+ORD209129,U1702,2026-06-28,Size/fit issue,9065.95,Pending Pickup
+ORD261564,U1072,2026-06-05,Wrong item delivered,1235.28,Processing
+ORD217122,U1399,2026-04-01,Wrong item delivered,5358.15,Refunded
+ORD877538,U1408,2026-07-21,Wrong item delivered,12530.14,Pending Pickup
+ORD617383,U1551,2026-08-05,Quality not as expected,4901.65,Refunded
+ORD409745,U1728,2026-03-09,Did not match product description,3242.34,Refunded
+ORD642396,U1428,2026-05-13,Item defective/not working,8360.56,Refunded
+ORD932185,U1209,2026-01-27,Item defective/not working,9661.34,Refunded
+ORD699989,U1527,2026-01-24,Quality not as expected,3561.55,Refunded
+ORD248829,U1448,2026-04-14,Late delivery - no longer needed,6124.69,Refunded
+ORD929601,U1036,2026-04-03,Product damaged on arrival,3957.11,Refunded
+ORD733136,U1432,2026-06-25,Changed my mind,5706.34,Refunded
+ORD742349,U1084,2026-05-14,Wrong item delivered,6164.19,Pending Pickup
+ORD811797,U1080,2026-05-05,Product damaged on arrival,1995.06,Refunded
+ORD271907,U1374,2026-06-01,Product damaged on arrival,7626.15,Pending Pickup
+ORD568787,U1210,2026-02-19,Wrong item delivered,14836.63,Processing
+ORD764743,U1137,2026-08-08,Wrong item delivered,32122.74,Pending Pickup
+ORD330080,U1280,2026-06-28,Did not match product description,3783.15,Pending Pickup
+ORD879682,U1226,2026-07-19,Product damaged on arrival,51679.49,Pending Pickup
+ORD674199,U1106,2026-04-05,Product damaged on arrival,5009.97,Processing
+ORD172187,U1236,2026-03-05,Size/fit issue,3095.51,Refunded
+ORD246580,U1223,2026-03-28,Changed my mind,23287.49,Processing
+ORD253995,U1718,2026-06-02,Wrong item delivered,3568.21,Refunded
+ORD101608,U1778,2026-04-23,Size/fit issue,5857.07,Processing
+ORD319187,U1082,2026-01-30,Changed my mind,1874.98,Pending Pickup
+ORD421505,U1453,2026-07-08,Late delivery - no longer needed,6108.94,Pending Pickup
+ORD606479,U1354,2026-07-09,Did not match product description,4909.68,Processing
+ORD888945,U1131,2026-05-10,Missing parts/accessories,7285.02,Refunded
+ORD968454,U1400,2026-02-21,Changed my mind,966.0,Refunded
+ORD195808,U1401,2026-06-14,Changed my mind,4568.18,Refunded
+ORD287619,U1049,2026-07-11,Wrong item delivered,43767.04,Refunded
+ORD387590,U1164,2026-04-11,Did not match product description,1855.51,Refunded
+ORD937444,U1281,2026-03-13,Missing parts/accessories,4048.3,Refunded
+ORD437516,U1759,2026-02-22,Item defective/not working,11574.02,Refunded
+ORD760548,U1205,2026-05-01,Missing parts/accessories,7677.88,Refunded
+ORD158696,U1264,2026-02-03,Product damaged on arrival,5023.07,Refunded
+ORD983731,U1732,2026-06-30,Late delivery - no longer needed,3771.03,Processing
+ORD947606,U1661,2026-05-08,Quality not as expected,16624.68,Processing
+ORD788320,U1251,2026-03-08,Wrong item delivered,18806.22,Pending Pickup
+ORD210636,U1180,2026-07-18,Better price found elsewhere,636.21,Pending Pickup
+ORD864670,U1024,2026-07-27,Product damaged on arrival,5610.07,Refunded
+ORD311012,U1162,2026-06-24,Did not match product description,704.23,Refunded
+ORD296487,U1023,2026-06-12,Late delivery - no longer needed,372.94,Pending Pickup
+ORD197376,U1067,2026-07-02,Changed my mind,10328.33,Processing
+ORD527191,U1390,2026-02-07,Changed my mind,61011.94,Pending Pickup
+ORD591638,U1467,2026-07-19,Missing parts/accessories,9799.6,Processing
+ORD954158,U1410,2026-04-14,Item defective/not working,5903.11,Refunded
+ORD513046,U1594,2026-06-07,Changed my mind,7561.19,Refunded
+ORD920236,U1355,2026-04-28,Missing parts/accessories,955.11,Processing
+ORD932185,U1209,2026-01-29,Product damaged on arrival,10193.98,Pending Pickup
+ORD492213,U1595,2026-07-18,Changed my mind,982.08,Refunded
+ORD261156,U1339,2026-06-13,Late delivery - no longer needed,5598.6,Pending Pickup
+ORD640483,U1498,2026-04-11,Quality not as expected,871.57,Refunded
+ORD830008,U1212,2026-07-23,Item defective/not working,5656.25,Refunded
+ORD655781,U1552,2026-02-04,Item defective/not working,178857.32,Refunded
+ORD943409,U1529,2026-05-16,Wrong item delivered,76723.28,Processing
+ORD709775,U1760,2026-02-26,Did not match product description,15211.28,Refunded
+ORD135771,U1244,2026-05-12,Product damaged on arrival,1235.62,Processing
+ORD882702,U1507,2026-06-10,Wrong item delivered,3437.07,Refunded
+ORD521352,U1419,2026-05-24,Missing parts/accessories,10962.07,Processing
+ORD108688,U1746,2026-05-24,Missing parts/accessories,44890.29,Refunded
+ORD743909,U1043,2026-05-14,Better price found elsewhere,1068.6,Pending Pickup
+ORD212180,U1190,2026-05-21,Wrong item delivered,5014.64,Refunded
+ORD166719,U1543,2026-03-12,Wrong item delivered,10496.0,Refunded
+ORD949262,U1478,2026-01-29,Late delivery - no longer needed,2905.11,Refunded
+ORD335364,U1312,2026-02-07,Item defective/not working,11743.72,Refunded
+ORD134191,U1765,2026-02-05,Late delivery - no longer needed,2734.88,Refunded
+ORD458245,U1554,2026-07-28,Late delivery - no longer needed,4729.71,Processing
+ORD911799,U1780,2026-04-29,Late delivery - no longer needed,17333.11,Refunded
+ORD328374,U1764,2026-05-21,Size/fit issue,19805.55,Pending Pickup
+ORD654221,U1592,2026-07-02,Better price found elsewhere,1493.38,Processing
+ORD560997,U1753,2026-03-18,Changed my mind,6187.36,Processing
+ORD812573,U1210,2026-05-17,Item defective/not working,21004.48,Refunded
+ORD601702,U1642,2026-04-27,Item defective/not working,8972.99,Refunded
+ORD553604,U1391,2026-07-28,Size/fit issue,6389.65,Refunded
+ORD135771,U1244,2026-05-12,Quality not as expected,1161.28,Processing
+ORD135188,U1062,2026-02-22,Better price found elsewhere,4994.47,Pending Pickup
+ORD812453,U1333,2026-03-26,Late delivery - no longer needed,5936.67,Refunded
+ORD363626,U1567,2026-05-30,Size/fit issue,57219.07,Refunded
+ORD319275,U1701,2026-05-10,Size/fit issue,26284.47,Refunded
+ORD465925,U1596,2026-05-12,Late delivery - no longer needed,725.02,Refunded
+ORD119024,U1063,2026-02-09,Changed my mind,1820.45,Refunded
+ORD390698,U1700,2026-07-16,Changed my mind,725.06,Refunded
+ORD330080,U1280,2026-06-26,Item defective/not working,3768.66,Refunded
+ORD715968,U1363,2026-03-15,Changed my mind,2641.42,Processing
+ORD814117,U1791,2026-06-15,Quality not as expected,1053.0,Refunded
+ORD582752,U1148,2026-03-10,Quality not as expected,38102.21,Refunded
+ORD115457,U1761,2026-07-24,Changed my mind,9130.13,Pending Pickup
+ORD385742,U1599,2026-07-13,Missing parts/accessories,9196.78,Pending Pickup
+ORD123359,U1090,2026-04-18,Wrong item delivered,2626.64,Processing
+ORD834310,U1664,2026-07-01,Item defective/not working,1929.45,Refunded
+ORD473053,U1110,2026-05-07,Size/fit issue,2238.84,Processing
+ORD408054,U1100,2026-08-02,Late delivery - no longer needed,309.76,Pending Pickup
+ORD221183,U1455,2026-08-03,Wrong item delivered,1070.34,Processing
+ORD219565,U1544,2026-04-10,Late delivery - no longer needed,5874.44,Refunded
+ORD460874,U1093,2026-04-22,Did not match product description,6437.17,Processing
+ORD197471,U1377,2026-05-27,Changed my mind,2251.87,Refunded
+ORD641218,U1693,2026-04-26,Product damaged on arrival,656.08,Processing
+ORD120232,U1080,2026-07-02,Quality not as expected,1801.35,Refunded
+ORD260633,U1013,2026-08-05,Size/fit issue,26978.55,Refunded
+ORD189132,U1268,2026-01-21,Better price found elsewhere,2220.59,Refunded
+ORD183854,U1686,2026-07-15,Wrong item delivered,1735.61,Pending Pickup
+ORD478583,U1265,2026-02-24,Item defective/not working,49833.65,Processing
+ORD504903,U1125,2026-05-17,Late delivery - no longer needed,3379.66,Refunded
+ORD190854,U1272,2026-04-14,Size/fit issue,4363.8,Refunded
+ORD375263,U1724,2026-02-01,Better price found elsewhere,3439.37,Refunded
+ORD870968,U1500,2026-05-27,Late delivery - no longer needed,6562.86,Refunded
+ORD460944,U1751,2026-02-08,Better price found elsewhere,156002.51,Refunded
+ORD796677,U1464,2026-04-09,Quality not as expected,5143.55,Processing
+ORD472283,U1431,2026-06-26,Wrong item delivered,802.63,Refunded
+ORD137731,U1712,2026-08-09,Better price found elsewhere,6711.86,Refunded
+ORD381884,U1355,2026-06-25,Size/fit issue,7124.49,Pending Pickup
+ORD994662,U1105,2026-01-13,Late delivery - no longer needed,4119.42,Refunded
+ORD576919,U1091,2026-08-04,Item defective/not working,1008.42,Pending Pickup
+ORD704856,U1015,2026-04-03,Did not match product description,3066.2,Pending Pickup
+ORD914080,U1208,2026-03-07,Did not match product description,13433.58,Refunded
+ORD858343,U1712,2026-05-26,Better price found elsewhere,7939.58,Processing
+ORD953260,U1307,2026-07-21,Missing parts/accessories,676.89,Refunded
+ORD809647,U1458,2026-07-15,Size/fit issue,1564.76,Refunded
+ORD871081,U1701,2026-02-12,Wrong item delivered,6950.79,Pending Pickup
+ORD727066,U1727,2026-04-09,Item defective/not working,2333.59,Refunded
+ORD240013,U1286,2026-07-21,Quality not as expected,5772.49,Pending Pickup
+ORD950750,U1069,2026-03-02,Missing parts/accessories,2506.97,Refunded
+ORD886343,U1127,2026-07-22,Did not match product description,4685.93,Refunded
+ORD105411,U1772,2026-05-11,Late delivery - no longer needed,19628.37,Processing
+ORD513734,U1479,2026-07-26,Size/fit issue,5965.5,Pending Pickup
+ORD246437,U1132,2026-03-24,Late delivery - no longer needed,1748.1,Pending Pickup
+ORD947026,U1479,2026-01-21,Late delivery - no longer needed,113388.14,Refunded
+ORD651357,U1789,2026-06-13,Product damaged on arrival,4480.41,Refunded
+ORD882086,U1499,2026-06-05,Size/fit issue,1481.29,Refunded
+ORD291961,U1697,2026-03-04,Late delivery - no longer needed,2278.67,Processing
+ORD150768,U1649,2026-02-22,Wrong item delivered,2032.51,Refunded
+ORD207789,U1706,2026-07-15,Did not match product description,8137.27,Pending Pickup
+ORD710384,U1025,2026-01-19,Item defective/not working,7891.29,Refunded
+ORD534038,U1355,2026-02-09,Changed my mind,7329.68,Refunded
+ORD781669,U1007,2026-06-26,Wrong item delivered,1948.4,Refunded
+ORD369601,U1280,2026-03-21,Quality not as expected,2847.02,Pending Pickup
+ORD583906,U1241,2026-03-08,Quality not as expected,234.64,Refunded
+ORD735144,U1539,2026-02-24,Product damaged on arrival,1817.09,Processing
+ORD694919,U1714,2026-02-01,Late delivery - no longer needed,2424.89,Refunded
+ORD698456,U1696,2026-07-09,Item defective/not working,5068.39,Pending Pickup
+ORD158077,U1533,2026-06-15,Wrong item delivered,2236.86,Refunded
+ORD742882,U1589,2026-06-06,Product damaged on arrival,12498.4,Processing
+ORD962596,U1478,2026-02-14,Size/fit issue,12207.79,Refunded
+ORD317445,U1568,2026-06-27,Changed my mind,3383.5,Refunded
+ORD992160,U1290,2026-03-16,Missing parts/accessories,123968.8,Refunded
+ORD957022,U1510,2026-01-31,Product damaged on arrival,23626.26,Processing
+ORD114461,U1316,2026-03-11,Item defective/not working,4229.68,Processing
+ORD279516,U1675,2026-06-03,Product damaged on arrival,6271.39,Processing
+ORD287590,U1761,2026-03-05,Wrong item delivered,2573.22,Refunded
+ORD158716,U1225,2026-06-09,Quality not as expected,3105.98,Refunded
+ORD814029,U1014,2026-03-31,Late delivery - no longer needed,1419.45,Refunded
+ORD547082,U1136,2026-04-24,Did not match product description,3757.5,Refunded
+ORD522135,U1161,2026-04-28,Product damaged on arrival,6527.38,Pending Pickup
+ORD244360,U1046,2026-05-26,Late delivery - no longer needed,20031.37,Refunded
+ORD193277,U1370,2026-04-01,Quality not as expected,1137.39,Refunded
+ORD571103,U1055,2026-02-16,Late delivery - no longer needed,6340.75,Pending Pickup
+ORD123967,U1244,2026-07-27,Size/fit issue,352.17,Processing
+ORD451678,U1255,2026-07-06,Product damaged on arrival,2255.8,Pending Pickup
+ORD697725,U1266,2026-05-20,Late delivery - no longer needed,12595.65,Pending Pickup
+ORD395182,U1691,2026-07-05,Did not match product description,4190.6,Refunded
+ORD325674,U1558,2026-01-26,Missing parts/accessories,12153.38,Pending Pickup
+ORD894936,U1506,2026-06-02,Better price found elsewhere,1508.59,Pending Pickup
+ORD176537,U1018,2026-01-22,Missing parts/accessories,377.07,Refunded
+ORD301170,U1451,2026-02-26,Item defective/not working,9066.56,Refunded
+ORD179826,U1092,2026-07-27,Size/fit issue,8632.29,Refunded
+ORD637673,U1106,2026-03-17,Better price found elsewhere,1912.63,Processing
+ORD392973,U1739,2026-07-29,Late delivery - no longer needed,32817.54,Pending Pickup
+ORD630358,U1066,2026-08-07,Size/fit issue,1072.32,Processing
+ORD198957,U1231,2026-05-05,Wrong item delivered,1309.93,Pending Pickup
+ORD978861,U1277,2026-05-20,Did not match product description,719.36,Refunded
+ORD944601,U1683,2026-01-13,Missing parts/accessories,10284.08,Refunded
+ORD824534,U1746,2026-06-23,Wrong item delivered,1996.03,Processing
+ORD995002,U1478,2026-01-31,Wrong item delivered,5974.58,Refunded
+ORD170955,U1589,2026-04-25,Did not match product description,1752.01,Refunded
+ORD347403,U1784,2026-03-10,Late delivery - no longer needed,5933.42,Pending Pickup
+ORD288668,U1503,2026-01-19,Did not match product description,4256.18,Pending Pickup
+ORD852067,U1632,2026-08-07,Item defective/not working,5716.22,Refunded
+ORD777663,U1432,2026-02-27,Did not match product description,2311.58,Processing
+ORD968932,U1145,2026-04-11,Wrong item delivered,2119.76,Processing
+ORD750527,U1078,2026-06-17,Changed my mind,12018.06,Refunded
+ORD983731,U1732,2026-06-21,Wrong item delivered,3963.86,Pending Pickup
+ORD565463,U1771,2026-02-28,Better price found elsewhere,1235.23,Processing
+ORD197429,U1716,2026-07-02,Better price found elsewhere,280.18,Processing
+ORD369309,U1010,2026-05-28,Product damaged on arrival,7924.3,Pending Pickup
+ORD154855,U1039,2026-01-17,Better price found elsewhere,1764.28,Processing
+ORD305338,U1494,2026-07-04,Did not match product description,98524.67,Refunded
+ORD516721,U1435,2026-07-04,Item defective/not working,5700.26,Refunded
+ORD687367,U1358,2026-07-05,Item defective/not working,5677.71,Refunded
+ORD553154,U1239,2026-07-29,Quality not as expected,1691.8,Refunded
+ORD750160,U1724,2026-04-01,Missing parts/accessories,11411.79,Refunded
+ORD409745,U1728,2026-03-07,Late delivery - no longer needed,2943.18,Pending Pickup
+ORD355729,U1678,2026-07-21,Changed my mind,175277.6,Refunded
+ORD790909,U1534,2026-01-21,Late delivery - no longer needed,16282.36,Pending Pickup
+ORD622577,U1141,2026-03-03,Changed my mind,188.83,Processing
+ORD179038,U1709,2026-01-18,Item defective/not working,2199.25,Refunded
+ORD760827,U1667,2026-05-25,Late delivery - no longer needed,1943.4,Refunded
+ORD843920,U1266,2026-01-17,Product damaged on arrival,5730.79,Refunded
+ORD894424,U1682,2026-06-28,Product damaged on arrival,852.64,Refunded
+ORD699650,U1342,2026-07-13,Product damaged on arrival,793.28,Pending Pickup
+ORD607543,U1758,2026-06-23,Wrong item delivered,2698.4,Refunded
+ORD798181,U1550,2026-06-22,Wrong item delivered,4369.69,Refunded
+ORD671830,U1381,2026-01-22,Missing parts/accessories,1677.5,Refunded
+ORD647673,U1561,2026-06-20,Quality not as expected,249.07,Refunded
+ORD538723,U1384,2026-05-27,Item defective/not working,81142.94,Pending Pickup
+ORD493706,U1587,2026-07-11,Product damaged on arrival,666.55,Processing
+ORD215816,U1496,2026-01-31,Wrong item delivered,14684.7,Pending Pickup
+ORD742987,U1438,2026-07-20,Late delivery - no longer needed,19467.17,Refunded
+ORD117447,U1662,2026-07-17,Size/fit issue,2813.29,Pending Pickup
+ORD662473,U1543,2026-05-31,Did not match product description,567.69,Pending Pickup
+ORD665509,U1056,2026-03-12,Item defective/not working,8550.86,Refunded
+ORD745655,U1316,2026-05-14,Changed my mind,16961.14,Processing
+ORD386089,U1768,2026-01-26,Wrong item delivered,1443.73,Pending Pickup
+ORD471951,U1421,2026-07-05,Size/fit issue,51939.12,Processing
+ORD200757,U1390,2026-04-02,Late delivery - no longer needed,4599.21,Refunded
+ORD953087,U1178,2026-02-12,Wrong item delivered,11974.18,Refunded
+ORD159347,U1272,2026-01-20,Size/fit issue,1638.33,Refunded
+ORD227441,U1125,2026-01-20,Did not match product description,2392.62,Processing
+ORD456637,U1496,2026-07-24,Wrong item delivered,4565.59,Processing
+ORD423406,U1144,2026-04-24,Better price found elsewhere,4329.98,Processing
+ORD518505,U1517,2026-07-18,Quality not as expected,62048.37,Refunded
+ORD868040,U1365,2026-02-13,Item defective/not working,1743.79,Pending Pickup
+ORD481995,U1693,2026-07-17,Changed my mind,10606.99,Pending Pickup
+ORD302635,U1714,2026-04-28,Item defective/not working,4992.27,Processing
+ORD211642,U1026,2026-03-01,Quality not as expected,2420.31,Refunded
+ORD796320,U1752,2026-02-16,Late delivery - no longer needed,458.19,Refunded
+ORD387341,U1775,2026-04-30,Size/fit issue,4461.41,Refunded
+ORD341457,U1340,2026-03-12,Changed my mind,121.79,Processing
+ORD922786,U1213,2026-06-30,Better price found elsewhere,457.16,Refunded
+ORD844758,U1192,2026-01-15,Missing parts/accessories,5434.82,Refunded
+ORD376183,U1513,2026-06-26,Better price found elsewhere,1347.4,Processing
+ORD478227,U1296,2026-02-16,Wrong item delivered,1206.67,Refunded
+ORD749126,U1361,2026-05-04,Did not match product description,538.75,Refunded
+ORD795000,U1376,2026-05-13,Did not match product description,2380.8,Refunded
+ORD338079,U1340,2026-06-18,Better price found elsewhere,12858.88,Refunded
+ORD205389,U1455,2026-01-17,Changed my mind,5853.4,Refunded
+ORD981549,U1661,2026-05-21,Wrong item delivered,3180.06,Refunded
+ORD642442,U1652,2026-04-28,Wrong item delivered,1455.46,Processing
+ORD843890,U1232,2026-08-12,Item defective/not working,10101.66,Refunded
+ORD905292,U1079,2026-05-23,Product damaged on arrival,1214.7,Refunded
+ORD480983,U1447,2026-07-31,Missing parts/accessories,8974.19,Processing
+ORD143247,U1097,2026-01-13,Size/fit issue,19362.16,Refunded
+ORD833839,U1035,2026-05-18,Did not match product description,2819.51,Refunded
+ORD457920,U1031,2026-04-22,Changed my mind,21726.22,Refunded
+ORD245622,U1243,2026-04-20,Product damaged on arrival,198.81,Refunded
+ORD514313,U1408,2026-02-17,Missing parts/accessories,4200.79,Refunded
+ORD769175,U1543,2026-07-10,Did not match product description,2370.82,Refunded
+ORD381261,U1019,2026-05-17,Product damaged on arrival,6714.64,Refunded
+ORD864235,U1703,2026-02-19,Product damaged on arrival,8112.42,Refunded
+ORD722503,U1112,2026-01-22,Quality not as expected,4449.03,Refunded
+ORD872048,U1301,2026-03-09,Did not match product description,2878.03,Refunded
+ORD404893,U1133,2026-05-05,Did not match product description,11006.08,Refunded
+ORD541550,U1501,2026-02-07,Product damaged on arrival,13796.81,Processing
+ORD323011,U1071,2026-08-01,Quality not as expected,17417.12,Refunded
+ORD275855,U1378,2026-05-27,Product damaged on arrival,8596.79,Refunded
+ORD714973,U1466,2026-03-09,Better price found elsewhere,1232.09,Refunded
+ORD365641,U1302,2026-05-05,Wrong item delivered,1583.75,Refunded
+ORD700534,U1117,2026-04-09,Changed my mind,23357.81,Pending Pickup
+ORD420777,U1228,2026-02-04,Product damaged on arrival,8690.08,Refunded
+ORD455584,U1538,2026-06-06,Wrong item delivered,1558.94,Refunded
+ORD325674,U1558,2026-01-23,Product damaged on arrival,11798.48,Refunded
+ORD319187,U1082,2026-01-26,Did not match product description,1772.31,Refunded
+ORD114060,U1677,2026-08-02,Changed my mind,3665.72,Pending Pickup
+ORD304653,U1740,2026-07-19,Better price found elsewhere,1962.94,Pending Pickup
+ORD366054,U1312,2026-04-28,Late delivery - no longer needed,4543.18,Refunded
+ORD564801,U1378,2026-06-15,Quality not as expected,1820.6,Refunded
+ORD203212,U1241,2026-02-27,Size/fit issue,504.65,Refunded
+ORD765189,U1732,2026-07-24,Product damaged on arrival,8627.69,Refunded
+ORD578548,U1342,2026-04-07,Did not match product description,15973.08,Pending Pickup
+ORD758369,U1786,2026-05-02,Item defective/not working,1361.93,Pending Pickup
+ORD278663,U1050,2026-07-10,Late delivery - no longer needed,29299.33,Refunded
+ORD227940,U1713,2026-06-10,Missing parts/accessories,4968.04,Processing
+ORD496065,U1172,2026-07-17,Quality not as expected,968.29,Processing
+ORD502630,U1507,2026-01-15,Size/fit issue,3674.66,Refunded
+ORD834145,U1311,2026-04-13,Changed my mind,2000.97,Refunded
+ORD915556,U1518,2026-07-27,Better price found elsewhere,1090.75,Refunded
+ORD143267,U1384,2026-04-27,Missing parts/accessories,1908.46,Processing
+ORD905635,U1705,2026-05-26,Size/fit issue,1430.29,Refunded
+ORD953943,U1275,2026-03-05,Size/fit issue,2985.09,Refunded
+ORD814117,U1791,2026-06-23,Missing parts/accessories,933.22,Refunded
+ORD619401,U1679,2026-03-28,Size/fit issue,333.91,Processing
+ORD541597,U1770,2026-03-28,Missing parts/accessories,8655.06,Pending Pickup
+ORD224215,U1010,2026-06-20,Product damaged on arrival,140996.49,Refunded
+ORD352067,U1421,2026-06-23,Size/fit issue,8518.83,Refunded
+ORD123359,U1090,2026-04-19,Better price found elsewhere,2385.84,Refunded
+ORD149534,U1695,2026-06-14,Product damaged on arrival,7666.63,Pending Pickup
+ORD211685,U1158,2026-03-13,Item defective/not working,7624.23,Refunded
+ORD249612,U1097,2026-05-11,Late delivery - no longer needed,357359.78,Pending Pickup
+ORD200893,U1617,2026-02-19,Quality not as expected,4634.92,Refunded
+ORD317385,U1338,2026-05-21,Wrong item delivered,19490.26,Refunded
+ORD677403,U1198,2026-06-26,Quality not as expected,2681.8,Refunded
+ORD766959,U1708,2026-02-11,Changed my mind,826.64,Refunded
+ORD545622,U1720,2026-07-21,Did not match product description,10165.95,Pending Pickup
+ORD229469,U1075,2026-02-16,Missing parts/accessories,2203.14,Refunded
+ORD754654,U1610,2026-03-26,Size/fit issue,26203.13,Refunded
+ORD746000,U1174,2026-03-14,Did not match product description,18263.18,Processing
+ORD515277,U1570,2026-05-31,Product damaged on arrival,6083.88,Refunded
+ORD473358,U1489,2026-04-24,Size/fit issue,2892.11,Refunded
+ORD536896,U1352,2026-03-10,Better price found elsewhere,5405.7,Refunded
+ORD258471,U1771,2026-06-01,Changed my mind,1097.77,Processing
+ORD422181,U1276,2026-03-08,Did not match product description,603.16,Refunded
+ORD945574,U1214,2026-07-01,Wrong item delivered,364.32,Refunded
+ORD471197,U1480,2026-05-31,Size/fit issue,16027.26,Refunded
+ORD943692,U1198,2026-05-28,Product damaged on arrival,13510.08,Refunded
+ORD823648,U1717,2026-02-28,Size/fit issue,1426.02,Refunded
+ORD248937,U1092,2026-04-30,Size/fit issue,303.56,Refunded
+ORD702883,U1614,2026-04-21,Late delivery - no longer needed,57550.96,Refunded
+ORD423729,U1279,2026-02-07,Missing parts/accessories,6543.16,Refunded
+ORD274418,U1424,2026-04-22,Wrong item delivered,1999.25,Processing
+ORD772300,U1640,2026-06-12,Late delivery - no longer needed,321.75,Processing
+ORD553214,U1391,2026-02-16,Better price found elsewhere,3888.37,Pending Pickup
+ORD537564,U1283,2026-07-12,Did not match product description,3633.59,Refunded
+ORD238834,U1300,2026-07-18,Missing parts/accessories,76352.47,Refunded
+ORD104359,U1425,2026-04-22,Item defective/not working,1613.56,Pending Pickup
+ORD531907,U1507,2026-03-20,Product damaged on arrival,1641.68,Refunded
+ORD459337,U1054,2026-01-26,Did not match product description,1723.24,Refunded
+ORD912790,U1081,2026-04-18,Item defective/not working,54294.36,Pending Pickup
+ORD541119,U1380,2026-08-01,Did not match product description,58242.1,Processing
+ORD991442,U1632,2026-07-27,Changed my mind,20533.99,Refunded
+ORD802173,U1266,2026-04-29,Wrong item delivered,2457.27,Pending Pickup
+ORD240438,U1271,2026-05-10,Missing parts/accessories,2001.17,Refunded
+ORD194862,U1233,2026-02-28,Late delivery - no longer needed,38434.13,Refunded
+ORD898210,U1420,2026-07-29,Size/fit issue,2993.04,Refunded
+ORD265494,U1747,2026-06-29,Size/fit issue,4136.93,Refunded
+ORD518900,U1742,2026-02-19,Changed my mind,7298.15,Processing
+ORD970420,U1792,2026-06-16,Size/fit issue,80489.84,Pending Pickup
+ORD171303,U1797,2026-05-29,Item defective/not working,9971.77,Refunded
+ORD903868,U1640,2026-07-02,Quality not as expected,11449.55,Refunded
+ORD694919,U1714,2026-02-07,Product damaged on arrival,2307.54,Refunded
+ORD347940,U1171,2026-03-09,Product damaged on arrival,5003.3,Refunded
+ORD147897,U1714,2026-05-22,Quality not as expected,3274.72,Refunded
+ORD256147,U1081,2026-02-12,Missing parts/accessories,2279.97,Refunded
+ORD506265,U1043,2026-02-26,Wrong item delivered,12224.57,Refunded
+ORD773684,U1728,2026-06-02,Product damaged on arrival,58158.69,Refunded
+ORD285221,U1447,2026-07-21,Better price found elsewhere,19791.79,Refunded
+ORD487376,U1406,2026-04-27,Quality not as expected,154457.91,Refunded
+ORD301271,U1770,2026-02-16,Product damaged on arrival,2723.34,Refunded
+ORD265001,U1371,2026-03-16,Quality not as expected,3501.6,Processing
+ORD155119,U1795,2026-03-30,Item defective/not working,4748.46,Pending Pickup
+ORD113129,U1004,2026-02-17,Quality not as expected,1834.7,Refunded
